@@ -17,7 +17,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/blog/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/"/>
@@ -75,7 +75,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/de/blog/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -133,7 +133,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/fr/blog/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -191,7 +191,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/es/blog/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -249,7 +249,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/pt/blog/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -307,7 +307,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/it/blog/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -365,7 +365,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/ru/blog/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -423,7 +423,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/hi/blog/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -6490,6 +6490,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-budget-a-gap-year-without-running-out-of-money/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/blog/how-to-choose-a-household-budget-app-for-your-family/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/haushaltsbudget-app-fur-die-familie-richtig-auswahlen/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/application-de-budget-familial-comment-bien-la-choisir/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/como-elegir-una-app-de-presupuesto-para-tu-familia/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/como-escolher-uma-app-de-orcamento-familiar/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-scegliere-unapp-per-il-budget-familiare/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-vybrat-prilozhenie-dlya-semeynogo-byudzheta/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-choose-a-household-budget-app-for-your-family/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/blog/how-to-budget-for-quarterly-taxes-when-youre-self-employed/</loc>
     <lastmod>2025-10-04</lastmod>
     <changefreq>monthly</changefreq>
@@ -9102,7 +9115,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/de/blog/versandschutz-lohnt-sich-das-ein-3schrittetest/</loc>
-    <lastmod>2026-02-05</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/shipping-protection-is-it-worth-it-a-3-step-test/"/>
@@ -13084,6 +13097,19 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/budget-per-un-anno-sabbatico-come-non-restare-senza-soldi/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/byudzhet-na-gep-yer-kak-ne-ostatsya-bez-deneg/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-budget-a-gap-year-without-running-out-of-money/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/de/blog/haushaltsbudget-app-fur-die-familie-richtig-auswahlen/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-choose-a-household-budget-app-for-your-family/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/application-de-budget-familial-comment-bien-la-choisir/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/como-elegir-una-app-de-presupuesto-para-tu-familia/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/como-escolher-uma-app-de-orcamento-familiar/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-scegliere-unapp-per-il-budget-familiare/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-vybrat-prilozhenie-dlya-semeynogo-byudzheta/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-choose-a-household-budget-app-for-your-family/"/>
   </url>
   <url>
     <loc>https://monee-app.com/de/blog/so-budgetieren-sie-vierteljahrliche-steuern-wenn-sie-selbststandig-sind/</loc>
@@ -19675,6 +19701,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-budget-a-gap-year-without-running-out-of-money/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/fr/blog/application-de-budget-familial-comment-bien-la-choisir/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-choose-a-household-budget-app-for-your-family/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/haushaltsbudget-app-fur-die-familie-richtig-auswahlen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/como-elegir-una-app-de-presupuesto-para-tu-familia/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/como-escolher-uma-app-de-orcamento-familiar/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-scegliere-unapp-per-il-budget-familiare/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-vybrat-prilozhenie-dlya-semeynogo-byudzheta/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-choose-a-household-budget-app-for-your-family/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/fr/blog/comment-budgeter-les-acomptes-trimestriels-dimpot-quand-on-est-independant/</loc>
     <lastmod>2025-10-04</lastmod>
     <changefreq>monthly</changefreq>
@@ -26262,6 +26301,19 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/budget-per-un-anno-sabbatico-come-non-restare-senza-soldi/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/byudzhet-na-gep-yer-kak-ne-ostatsya-bez-deneg/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-budget-a-gap-year-without-running-out-of-money/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/es/blog/como-elegir-una-app-de-presupuesto-para-tu-familia/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-choose-a-household-budget-app-for-your-family/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/haushaltsbudget-app-fur-die-familie-richtig-auswahlen/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/application-de-budget-familial-comment-bien-la-choisir/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/como-escolher-uma-app-de-orcamento-familiar/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-scegliere-unapp-per-il-budget-familiare/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-vybrat-prilozhenie-dlya-semeynogo-byudzheta/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-choose-a-household-budget-app-for-your-family/"/>
   </url>
   <url>
     <loc>https://monee-app.com/es/blog/como-presupuestar-los-impuestos-trimestrales-cuando-trabajas-por-cuenta-propia/</loc>
@@ -32853,6 +32905,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-budget-a-gap-year-without-running-out-of-money/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/pt/blog/como-escolher-uma-app-de-orcamento-familiar/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-choose-a-household-budget-app-for-your-family/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/haushaltsbudget-app-fur-die-familie-richtig-auswahlen/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/application-de-budget-familial-comment-bien-la-choisir/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/como-elegir-una-app-de-presupuesto-para-tu-familia/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-scegliere-unapp-per-il-budget-familiare/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-vybrat-prilozhenie-dlya-semeynogo-byudzheta/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-choose-a-household-budget-app-for-your-family/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/pt/blog/como-planejar-o-orcamento-para-pagamentos-trimestrais-de-impostos-sendo-autonomo/</loc>
     <lastmod>2025-10-04</lastmod>
     <changefreq>monthly</changefreq>
@@ -39440,6 +39505,19 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/orcamento-para-um-ano-sabatico-como-nao-ficar-sem-dinheiro/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/byudzhet-na-gep-yer-kak-ne-ostatsya-bez-deneg/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-budget-a-gap-year-without-running-out-of-money/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/it/blog/come-scegliere-unapp-per-il-budget-familiare/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-choose-a-household-budget-app-for-your-family/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/haushaltsbudget-app-fur-die-familie-richtig-auswahlen/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/application-de-budget-familial-comment-bien-la-choisir/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/como-elegir-una-app-de-presupuesto-para-tu-familia/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/como-escolher-uma-app-de-orcamento-familiar/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-vybrat-prilozhenie-dlya-semeynogo-byudzheta/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-choose-a-household-budget-app-for-your-family/"/>
   </url>
   <url>
     <loc>https://monee-app.com/it/blog/come-pianificare-il-budget-per-le-imposte-trimestrali-quando-sei-autonomo/</loc>
@@ -46031,6 +46109,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-budget-a-gap-year-without-running-out-of-money/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/ru/blog/kak-vybrat-prilozhenie-dlya-semeynogo-byudzheta/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-choose-a-household-budget-app-for-your-family/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/haushaltsbudget-app-fur-die-familie-richtig-auswahlen/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/application-de-budget-familial-comment-bien-la-choisir/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/como-elegir-una-app-de-presupuesto-para-tu-familia/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/como-escolher-uma-app-de-orcamento-familiar/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-scegliere-unapp-per-il-budget-familiare/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-choose-a-household-budget-app-for-your-family/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/ru/blog/kak-planirovat-kvartalnye-nalogi-esli-vy-samozanyatyy/</loc>
     <lastmod>2025-10-04</lastmod>
     <changefreq>monthly</changefreq>
@@ -52607,6 +52698,19 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/orcamento-para-um-ano-sabatico-como-nao-ficar-sem-dinheiro/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/budget-per-un-anno-sabbatico-come-non-restare-senza-soldi/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/byudzhet-na-gep-yer-kak-ne-ostatsya-bez-deneg/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/hi/blog/how-to-choose-a-household-budget-app-for-your-family/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-choose-a-household-budget-app-for-your-family/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/haushaltsbudget-app-fur-die-familie-richtig-auswahlen/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/application-de-budget-familial-comment-bien-la-choisir/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/como-elegir-una-app-de-presupuesto-para-tu-familia/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/como-escolher-uma-app-de-orcamento-familiar/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-scegliere-unapp-per-il-budget-familiare/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-vybrat-prilozhenie-dlya-semeynogo-byudzheta/"/>
   </url>
   <url>
     <loc>https://monee-app.com/hi/blog/how-to-budget-for-quarterly-taxes-when-youre-self-employed/</loc>
