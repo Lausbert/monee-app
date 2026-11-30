@@ -135,6 +135,8 @@ It happens. For a one-time slip, let it go. If it becomes a habit, it's fair to 
 
 If the potluck moves to a restaurant next time, the same rules about shared plates apply. See [how to split restaurant bills fairly when sharing dishes](https://monee-app.com/blog/how-to-split-restaurant-bills-fairly-when-sharing-dishes/). For couples deciding how to split the hosting between them, [how to split date night costs fairly as a couple](https://monee-app.com/blog/how-to-split-date-night-costs-fairly-as-a-couple/) covers the "your treat or mine?" side.
 
+**Related:** [How to Split Party Costs Fairly When Co-Hosting](https://monee-app.com/blog/how-to-split-party-costs-fairly-when-co-hosting/)
+
 ## Quick decision guide
 
 - **Small group, meets often, low stakes:** Method 1 (rotate and even out)

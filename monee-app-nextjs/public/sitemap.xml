@@ -17,7 +17,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/blog/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/"/>
@@ -75,7 +75,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/de/blog/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -133,7 +133,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/fr/blog/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -191,7 +191,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/es/blog/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -249,7 +249,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/pt/blog/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -307,7 +307,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/it/blog/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -365,7 +365,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/ru/blog/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -423,7 +423,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/hi/blog/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -6514,6 +6514,19 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-pianificare-il-budget-per-le-imposte-trimestrali-quando-sei-autonomo/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-planirovat-kvartalnye-nalogi-esli-vy-samozanyatyy/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-budget-for-quarterly-taxes-when-youre-self-employed/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/blog/how-to-set-up-an-expense-management-app-in-your-first-week/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/ausgaben-app-in-der-ersten-woche-einrichten-so-gehts/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/application-de-depenses-la-configurer-en-une-semaine/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/como-configurar-una-app-de-control-de-gastos-en-7-dias/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/como-configurar-uma-app-de-despesas-na-primeira-semana/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-configurare-unapp-per-le-spese-nella-prima-settimana/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-nastroit-prilozhenie-dlya-uchyota-rashodov-za-nedelyu/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-set-up-an-expense-management-app-in-your-first-week/"/>
   </url>
   <url>
     <loc>https://monee-app.com/blog/how-to-budget-when-paydays-dont-match-your-rent/</loc>
@@ -13125,6 +13138,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-budget-for-quarterly-taxes-when-youre-self-employed/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/de/blog/ausgaben-app-in-der-ersten-woche-einrichten-so-gehts/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-set-up-an-expense-management-app-in-your-first-week/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/application-de-depenses-la-configurer-en-une-semaine/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/como-configurar-una-app-de-control-de-gastos-en-7-dias/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/como-configurar-uma-app-de-despesas-na-primeira-semana/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-configurare-unapp-per-le-spese-nella-prima-settimana/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-nastroit-prilozhenie-dlya-uchyota-rashodov-za-nedelyu/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-set-up-an-expense-management-app-in-your-first-week/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/de/blog/so-budgetierst-du-wenn-zahltage-nicht-zu-deiner-miete-passen/</loc>
     <lastmod>2025-10-04</lastmod>
     <changefreq>monthly</changefreq>
@@ -19725,6 +19751,19 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-pianificare-il-budget-per-le-imposte-trimestrali-quando-sei-autonomo/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-planirovat-kvartalnye-nalogi-esli-vy-samozanyatyy/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-budget-for-quarterly-taxes-when-youre-self-employed/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/fr/blog/application-de-depenses-la-configurer-en-une-semaine/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-set-up-an-expense-management-app-in-your-first-week/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/ausgaben-app-in-der-ersten-woche-einrichten-so-gehts/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/como-configurar-una-app-de-control-de-gastos-en-7-dias/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/como-configurar-uma-app-de-despesas-na-primeira-semana/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-configurare-unapp-per-le-spese-nella-prima-settimana/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-nastroit-prilozhenie-dlya-uchyota-rashodov-za-nedelyu/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-set-up-an-expense-management-app-in-your-first-week/"/>
   </url>
   <url>
     <loc>https://monee-app.com/fr/blog/comment-budgeter-quand-les-jours-de-paie-ne-coincident-pas-avec-le-loyer/</loc>
@@ -26329,6 +26368,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-budget-for-quarterly-taxes-when-youre-self-employed/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/es/blog/como-configurar-una-app-de-control-de-gastos-en-7-dias/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-set-up-an-expense-management-app-in-your-first-week/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/ausgaben-app-in-der-ersten-woche-einrichten-so-gehts/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/application-de-depenses-la-configurer-en-une-semaine/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/como-configurar-uma-app-de-despesas-na-primeira-semana/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-configurare-unapp-per-le-spese-nella-prima-settimana/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-nastroit-prilozhenie-dlya-uchyota-rashodov-za-nedelyu/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-set-up-an-expense-management-app-in-your-first-week/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/es/blog/como-presupuestar-cuando-los-dias-de-pago-no-coinciden-con-tu-alquiler/</loc>
     <lastmod>2025-10-04</lastmod>
     <changefreq>monthly</changefreq>
@@ -32929,6 +32981,19 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-pianificare-il-budget-per-le-imposte-trimestrali-quando-sei-autonomo/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-planirovat-kvartalnye-nalogi-esli-vy-samozanyatyy/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-budget-for-quarterly-taxes-when-youre-self-employed/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/pt/blog/como-configurar-uma-app-de-despesas-na-primeira-semana/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-set-up-an-expense-management-app-in-your-first-week/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/ausgaben-app-in-der-ersten-woche-einrichten-so-gehts/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/application-de-depenses-la-configurer-en-une-semaine/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/como-configurar-una-app-de-control-de-gastos-en-7-dias/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-configurare-unapp-per-le-spese-nella-prima-settimana/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-nastroit-prilozhenie-dlya-uchyota-rashodov-za-nedelyu/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-set-up-an-expense-management-app-in-your-first-week/"/>
   </url>
   <url>
     <loc>https://monee-app.com/pt/blog/como-orcamentar-quando-os-dias-de-pagamento-nao-acompanham-a-renda/</loc>
@@ -39533,6 +39598,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-budget-for-quarterly-taxes-when-youre-self-employed/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/it/blog/come-configurare-unapp-per-le-spese-nella-prima-settimana/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-set-up-an-expense-management-app-in-your-first-week/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/ausgaben-app-in-der-ersten-woche-einrichten-so-gehts/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/application-de-depenses-la-configurer-en-une-semaine/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/como-configurar-una-app-de-control-de-gastos-en-7-dias/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/como-configurar-uma-app-de-despesas-na-primeira-semana/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-nastroit-prilozhenie-dlya-uchyota-rashodov-za-nedelyu/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-set-up-an-expense-management-app-in-your-first-week/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/it/blog/come-fare-budget-quando-i-giorni-di-paga-non-coincidono-con-laffitto/</loc>
     <lastmod>2025-10-04</lastmod>
     <changefreq>monthly</changefreq>
@@ -46135,6 +46213,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-budget-for-quarterly-taxes-when-youre-self-employed/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/ru/blog/kak-nastroit-prilozhenie-dlya-uchyota-rashodov-za-nedelyu/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-set-up-an-expense-management-app-in-your-first-week/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/ausgaben-app-in-der-ersten-woche-einrichten-so-gehts/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/application-de-depenses-la-configurer-en-une-semaine/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/como-configurar-una-app-de-control-de-gastos-en-7-dias/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/como-configurar-uma-app-de-despesas-na-primeira-semana/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-configurare-unapp-per-le-spese-nella-prima-settimana/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-set-up-an-expense-management-app-in-your-first-week/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/ru/blog/kak-planirovat-byudzhet-esli-dni-zarplaty-ne-sovpadayut-so-srokom-arendy/</loc>
     <lastmod>2025-10-04</lastmod>
     <changefreq>monthly</changefreq>
@@ -52724,6 +52815,19 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/como-planejar-o-orcamento-para-pagamentos-trimestrais-de-impostos-sendo-autonomo/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-pianificare-il-budget-per-le-imposte-trimestrali-quando-sei-autonomo/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-planirovat-kvartalnye-nalogi-esli-vy-samozanyatyy/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/hi/blog/how-to-set-up-an-expense-management-app-in-your-first-week/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-set-up-an-expense-management-app-in-your-first-week/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/ausgaben-app-in-der-ersten-woche-einrichten-so-gehts/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/application-de-depenses-la-configurer-en-une-semaine/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/como-configurar-una-app-de-control-de-gastos-en-7-dias/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/como-configurar-uma-app-de-despesas-na-primeira-semana/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-configurare-unapp-per-le-spese-nella-prima-settimana/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-nastroit-prilozhenie-dlya-uchyota-rashodov-za-nedelyu/"/>
   </url>
   <url>
     <loc>https://monee-app.com/hi/blog/how-to-budget-when-paydays-dont-match-your-rent/</loc>

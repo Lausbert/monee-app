@@ -15,6 +15,8 @@ First, separate two things: money and effort.
 
 This is where couples get into trouble. One person notices the grocery bill. The other notices the laundry, cleaning, planning, and emotional hosting. Both are real costs.
 
+**Related:** [How to Split Party Costs Fairly When Co-Hosting](https://monee-app.com/blog/how-to-split-party-costs-fairly-when-co-hosting/)
+
 Tom tends to think in practical categories: food, transport, extra household stuff. I notice the invisible jobs: fresh sheets, bathroom rescue missions, making sure nobody is eating cereal out of a saucepan because we ran out of bowls.
 
 A fair split should include both. Not in a dramatic spreadsheet-with-feelings way, but in a “let’s not pretend hosting is free” way.
