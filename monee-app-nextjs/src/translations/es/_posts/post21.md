@@ -68,6 +68,8 @@ Cómo construir tus 10
 5) Mantén dos “huecos de intercambio”. Si te aburres, cambia solo esos dos mientras los otros ocho mantienen la rutina estable.
 6) Haz lote de la base. Cocina arroz extra, asa verdura extra o hierve pasta extra una vez por semana para que dos comidas se conviertan en montajes de 10 minutos.
 
+**Lee también:** [¿Vale la pena una olla de cocción lenta? Costo por comida](https://monee-app.com/es/blog/vale-la-pena-una-olla-de-coccion-lenta-costo-por-comida/)
+
 Notas de presupuesto que realmente ayudan
 - Pon un tope simple. Si te ayuda, prueba un objetivo semanal flexible (p. ej., 25–35 € por persona). Si te estresa, omite las cantidades y cíñete a la lista predeterminada.
 - Compra según tu lista + un capricho. Permite un artículo “divertido” en la cesta para evitar espirales de impulsos. Mantiene la moral alta sin romper el presupuesto.
