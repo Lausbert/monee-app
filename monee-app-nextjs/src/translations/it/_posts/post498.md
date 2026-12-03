@@ -82,7 +82,7 @@ Una domanda utile da porti: **cosa vuoi soprattutto che tuo figlio impari da que
 
 È facile sottovalutare le perdite perché ognuna sembra piccola. Annotarle per qualche mese ti mostra se si tratta di un fastidio da 20 $ o di una vera falla nel budget.
 
-Puoi farlo su un quaderno, in un foglio di calcolo o con un'app per il budget. Con Monee, per esempio, puoi [creare le tue categorie e aggiungere una nota a ogni spesa](https://monee-app.com/), quindi potresti impostare una categoria "Persi e ricomprati" e annotare di quale oggetto si trattava. Monee ti permette anche di invitare i membri della famiglia a gestire le finanze condivise e funziona su iPhone, iPad e Mac.
+Puoi farlo su un quaderno, in un foglio di calcolo o con un'app per il budget. Con Monee, per esempio, puoi [creare le tue categorie e aggiungere una nota a ogni spesa](https://monee-app.com/), quindi potresti impostare una categoria "Persi e ricomprati" e annotare di quale oggetto si trattava. Monee ti permette anche di invitare i membri della famiglia a gestire le finanze condivise e funziona su iPhone, iPad, Mac e Android.
 
 Quando hai i dati di qualche mese, chiediti:
 

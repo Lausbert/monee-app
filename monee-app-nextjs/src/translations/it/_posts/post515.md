@@ -79,7 +79,7 @@ Se il regalo è per la famiglia e devi destreggiarti tra due rami con budget div
 
 Basta una lista con tre colonne: nome, importo, data di ricezione. Comunica al gruppo il totale finale e cosa hai comprato. La trasparenza è ciò che rende le persone felici di partecipare anche la volta successiva.
 
-Se preferisci tenere traccia con un'app, Monee è un'app per budget e spese a inserimento manuale per iPhone, iPad e Mac. Ti permette di [creare conti separati per persone, obiettivi o progetti diversi](https://monee-app.com) e funziona con qualsiasi valuta. Questo significa che puoi creare un conto apposta per il regalo e registrare ogni quota appena arriva. Monee non invia né riceve pagamenti, e non è pensata per saldare debiti tra persone. Consideralo un taccuino ordinato, non uno strumento di pagamento.
+Se preferisci tenere traccia con un'app, Monee è un'app per budget e spese a inserimento manuale per iPhone, iPad, Mac e Android. Ti permette di [creare conti separati per persone, obiettivi o progetti diversi](https://monee-app.com) e funziona con qualsiasi valuta. Questo significa che puoi creare un conto apposta per il regalo e registrare ogni quota appena arriva. Monee non invia né riceve pagamenti, e non è pensata per saldare debiti tra persone. Consideralo un taccuino ordinato, non uno strumento di pagamento.
 
 ## Cosa fare con i soldi avanzati
 

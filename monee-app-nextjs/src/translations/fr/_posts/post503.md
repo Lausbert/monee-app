@@ -101,7 +101,7 @@ Si possible, échangez les rôles tous les quelques mois. Cela permet de partage
 
 Quand chacun tient ses propres notes, les petites différences dégénèrent en disputes. Mettez-vous d'accord sur un système commun : une fiche imprimée sur le réfrigérateur, un tableur partagé ou une application de budget conçue pour plusieurs utilisateurs.
 
-Par exemple, [Monee](https://monee-app.com) présente une fonction de foyer partagé qui permet d'inviter d'autres personnes et de gérer l'argent ensemble. L'application propose aussi des catégories personnalisées, des transactions récurrentes, des filtres selon les personnes concernées et une date de début de mois réglable sur n'importe quel jour, pratique si votre cycle de paie ne commence pas le 1er. Selon son site web, elle fonctionne sur iPhone, iPad et Mac avec synchronisation entre les appareils, et elle est gratuite, sans publicité ni achats intégrés. Quel que soit l'outil choisi, l'essentiel est que tout le monde voie les mêmes chiffres.
+Par exemple, [Monee](https://monee-app.com) présente une fonction de foyer partagé qui permet d'inviter d'autres personnes et de gérer l'argent ensemble. L'application propose aussi des catégories personnalisées, des transactions récurrentes, des filtres selon les personnes concernées et une date de début de mois réglable sur n'importe quel jour, pratique si votre cycle de paie ne commence pas le 1er. Selon son site web, elle fonctionne sur iPhone, iPad, Mac et Android avec synchronisation entre les appareils, et elle est gratuite, sans publicité ni achats intégrés. Quel que soit l'outil choisi, l'essentiel est que tout le monde voie les mêmes chiffres.
 
 ## Étape 9 : organiser un point argent court et régulier
 

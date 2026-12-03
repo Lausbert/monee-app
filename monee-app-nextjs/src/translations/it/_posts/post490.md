@@ -89,7 +89,7 @@ Comprare in anticipo non significa per forza perdersi un'offerta successiva.
 
 Quando i regali vengono acquistati nell'arco di due o tre mesi, è facile perdere il conto di quanto hai speso. Un fondo regali aiuta. Puoi crearlo con qualsiasi strumento di budgeting, oppure fare la stessa cosa su carta.
 
-Se usi Monee, puoi [creare conti separati per persone, obiettivi o progetti diversi](https://monee-app.com), per esempio un conto "Regali di Natale". Puoi anche creare categorie personalizzate, ad esempio una per ogni figlio o parente, e far riportare i saldi residui al mese successivo. È comodo quando i soldi per i regali di ottobre non vengono spesi fino alla Cyber Week. Monee supporta anche la gestione condivisa della famiglia, così anche il partner può registrare gli acquisti ed evitate di comprare due volte lo stesso regalo. È gratuita ed è attualmente disponibile su iPhone, iPad e Mac.
+Se usi Monee, puoi [creare conti separati per persone, obiettivi o progetti diversi](https://monee-app.com), per esempio un conto "Regali di Natale". Puoi anche creare categorie personalizzate, ad esempio una per ogni figlio o parente, e far riportare i saldi residui al mese successivo. È comodo quando i soldi per i regali di ottobre non vengono spesi fino alla Cyber Week. Monee supporta anche la gestione condivisa della famiglia, così anche il partner può registrare gli acquisti ed evitate di comprare due volte lo stesso regalo. È gratuita ed è disponibile su iPhone, iPad, Mac e Android.
 
 ## In conclusione
 

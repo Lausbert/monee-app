@@ -101,7 +101,7 @@ Si es posible, rotad los roles cada pocos meses. Así el conocimiento se reparte
 
 Cuando cada persona lleva sus propias notas, las pequeñas diferencias acaban en disputas. Acuerden un sistema compartido. Puede ser una hoja impresa en la nevera, una hoja de cálculo compartida o una aplicación de presupuestos pensada para varios usuarios.
 
-Por ejemplo, [Monee](https://monee-app.com) describe una función de hogar compartido que permite invitar a otras personas y gestionar el dinero juntos. También ofrece categorías personalizadas, transacciones recurrentes, filtros por las personas implicadas y una fecha de inicio de mes configurable en cualquier día, algo útil si tu ciclo de cobro no empieza el día 1. Según su sitio web, funciona en iPhone, iPad y Mac con sincronización entre dispositivos, y es gratuita, sin anuncios ni compras dentro de la aplicación. Sea cual sea la herramienta que elijas, lo importante es que todos vean las mismas cifras.
+Por ejemplo, [Monee](https://monee-app.com) describe una función de hogar compartido que permite invitar a otras personas y gestionar el dinero juntos. También ofrece categorías personalizadas, transacciones recurrentes, filtros por las personas implicadas y una fecha de inicio de mes configurable en cualquier día, algo útil si tu ciclo de cobro no empieza el día 1. Según su sitio web, funciona en iPhone, iPad, Mac y Android con sincronización entre dispositivos, y es gratuita, sin anuncios ni compras dentro de la aplicación. Sea cual sea la herramienta que elijas, lo importante es que todos vean las mismas cifras.
 
 ## Paso 9: Hagan una revisión financiera breve y periódica
 

@@ -101,7 +101,7 @@ Se possível, troquem de papel a cada poucos meses. Isso espalha o conhecimento,
 
 Quando cada pessoa mantém as próprias anotações, pequenas diferenças viram discussões. Combinem um único sistema compartilhado. Pode ser uma planilha impressa na porta da geladeira, uma planilha compartilhada on-line ou um aplicativo de orçamento feito para mais de um usuário.
 
-Por exemplo, o [Monee](https://monee-app.com) descreve um recurso de casa compartilhada que permite convidar outras pessoas e administrar o dinheiro em conjunto. Ele também oferece categorias personalizadas, transações recorrentes, filtros pelas pessoas envolvidas e uma data de início do mês que pode ser definida para qualquer dia, o que é útil se o seu ciclo de pagamento não começa no dia 1º. Segundo o site, ele funciona no iPhone, iPad e Mac, com sincronização entre os dispositivos, e é gratuito, sem anúncios nem compras dentro do app. Seja qual for a ferramenta escolhida, o que importa é que todos vejam os mesmos números.
+Por exemplo, o [Monee](https://monee-app.com) descreve um recurso de casa compartilhada que permite convidar outras pessoas e administrar o dinheiro em conjunto. Ele também oferece categorias personalizadas, transações recorrentes, filtros pelas pessoas envolvidas e uma data de início do mês que pode ser definida para qualquer dia, o que é útil se o seu ciclo de pagamento não começa no dia 1º. Segundo o site, ele funciona no iPhone, iPad, Mac e Android, com sincronização entre os dispositivos, e é gratuito, sem anúncios nem compras dentro do app. Seja qual for a ferramenta escolhida, o que importa é que todos vejam os mesmos números.
 
 ## Passo 9: façam uma conversa curta e regular sobre dinheiro
 

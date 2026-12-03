@@ -118,7 +118,7 @@ Si estás eligiendo una app, estas funciones mantienen la rutina en cinco minuto
 - **Soporte multidivisa** si viajas o cobras en otra moneda
 - **Privacidad y seguridad**, como un código de acceso o un bloqueo biométrico
 
-Por ejemplo, Monee cumple estos puntos. Según su web, funciona en iPhone, iPad y Mac, admite cualquier moneda, ofrece protección con Face ID, Touch ID o código, y es [gratuita, sin suscripciones, compras dentro de la app ni anuncios](https://monee-app.com/). Uses la app que uses, el hábito importa más que la herramienta.
+Por ejemplo, Monee cumple estos puntos. Según su web, funciona en iPhone, iPad, Mac y Android, admite cualquier moneda, ofrece protección con Face ID, Touch ID o código, y es [gratuita, sin suscripciones, compras dentro de la app ni anuncios](https://monee-app.com/). Uses la app que uses, el hábito importa más que la herramienta.
 
 ## En resumen
 

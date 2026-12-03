@@ -70,7 +70,7 @@ A veces sí, pero no cuentes con ello. Cada tienda fija su propia política de d
 
 Lleva la cuenta durante un mes. Anota cuántos artículos acabaron en tu lista nocturna y cuántos compraste realmente por la mañana. La diferencia entre ambas cifras es, más o menos, lo que te ha ahorrado la regla.
 
-Para controlar lo que *sí* compraste, te ayudará una app sencilla de control de gastos. [Monee](https://monee-app.com/) te permite añadir una nota breve a cada gasto y crear tus propias categorías. Podrías etiquetar las compras que salieron de tu lista nocturna y compararlas con el tiempo. Según su web, es gratuita, no tiene anuncios ni rastreo y funciona en iPhone, iPad y Mac.
+Para controlar lo que *sí* compraste, te ayudará una app sencilla de control de gastos. [Monee](https://monee-app.com/) te permite añadir una nota breve a cada gasto y crear tus propias categorías. Podrías etiquetar las compras que salieron de tu lista nocturna y compararlas con el tiempo. Según su web, es gratuita, no tiene anuncios ni rastreo y funciona en iPhone, iPad, Mac y Android.
 
 Si quieres ir más allá, prueba esta [prueba sencilla para ver si comprar con menos frecuencia ahorra dinero](https://monee-app.com/es/blog/comprar-menos-veces-ahorra-una-prueba-simple/). Combina muy bien con una regla matinal.
 

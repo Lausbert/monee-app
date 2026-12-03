@@ -79,7 +79,7 @@ Se o presente for para a família e você estiver conciliando os dois lados com 
 
 Uma lista com três colunas resolve: nome, valor e data de recebimento. Compartilhe com o grupo o total final e o que foi comprado. A transparência é o que deixa as pessoas felizes em contribuir da próxima vez.
 
-Se preferir controlar tudo em um aplicativo, o Monee é um app de orçamento e controle de despesas manual para iPhone, iPad e Mac. Ele permite [criar contas separadas para diferentes pessoas, metas ou projetos](https://monee-app.com) e funciona com qualquer moeda. Ou seja, você pode criar uma conta só para o presente e registrar cada contribuição à medida que ela chega. O Monee não envia nem recebe pagamentos, e não foi feito para acertar dívidas entre pessoas. Pense nele como um caderno organizado, não como uma ferramenta de pagamento.
+Se preferir controlar tudo em um aplicativo, o Monee é um app de orçamento e controle de despesas manual para iPhone, iPad, Mac e Android. Ele permite [criar contas separadas para diferentes pessoas, metas ou projetos](https://monee-app.com) e funciona com qualquer moeda. Ou seja, você pode criar uma conta só para o presente e registrar cada contribuição à medida que ela chega. O Monee não envia nem recebe pagamentos, e não foi feito para acertar dívidas entre pessoas. Pense nele como um caderno organizado, não como uma ferramenta de pagamento.
 
 ## O que fazer com o dinheiro que sobrar
 

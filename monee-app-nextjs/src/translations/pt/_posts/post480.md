@@ -70,7 +70,7 @@ Uma regra funciona melhor quando o atalho fica um pouco mais difícil de pegar:
 
 Faça as contas durante um mês. Conte quantos itens entraram na sua lista noturna e quantos você realmente comprou de manhã. A diferença entre os dois é, aproximadamente, o que a regra fez você economizar.
 
-Para acompanhar o que você *de fato* comprou, um controle de gastos simples ajuda. O [Monee](https://monee-app.com/) permite adicionar uma nota curta a cada despesa e criar suas próprias categorias. Você pode marcar as compras que vieram da sua lista noturna e compará-las ao longo do tempo. Segundo o site do aplicativo, ele é gratuito, não tem anúncios nem rastreamento e funciona no iPhone, no iPad e no Mac.
+Para acompanhar o que você *de fato* comprou, um controle de gastos simples ajuda. O [Monee](https://monee-app.com/) permite adicionar uma nota curta a cada despesa e criar suas próprias categorias. Você pode marcar as compras que vieram da sua lista noturna e compará-las ao longo do tempo. Segundo o site do aplicativo, ele é gratuito, não tem anúncios nem rastreamento e funciona no iPhone, no iPad, no Mac e no Android.
 
 Se quiser ir além, experimente este [teste simples para ver se comprar com menos frequência economiza dinheiro](https://monee-app.com/pt/blog/comprar-menos-vezes-poupa-dinheiro-um-teste-simples/). Ele combina bem com a regra da manhã.
 

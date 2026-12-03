@@ -118,7 +118,7 @@ If you're choosing an app, these features keep the routine at five minutes:
 - **Multi-currency support** if you travel or earn in another currency
 - **Privacy and security**, such as a passcode or biometric lock
 
-As one example, Monee covers these points. According to its website, it runs on iPhone, iPad and Mac, supports any currency, offers Face ID, Touch ID or passcode protection, and is [free with no subscriptions, in-app purchases or ads](https://monee-app.com/). Whichever app you use, the habit matters more than the tool.
+As one example, Monee covers these points. According to its website, it runs on iPhone, iPad, Mac and Android, supports any currency, offers Face ID, Touch ID or passcode protection, and is [free with no subscriptions, in-app purchases or ads](https://monee-app.com/). Whichever app you use, the habit matters more than the tool.
 
 ## The bottom line
 

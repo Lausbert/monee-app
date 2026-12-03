@@ -70,7 +70,7 @@ A volte sì, ma non contarci troppo. Le politiche di reso sono stabilite da ogni
 
 Tieni il conto per un mese. Conta quanti articoli sono finiti nella tua lista notturna e quanti ne hai effettivamente comprati al mattino. La differenza tra i due numeri corrisponde più o meno a quanto ti ha fatto risparmiare la regola.
 
-Per tenere traccia di ciò che *hai* comprato, è utile una semplice app per monitorare le spese. [Monee](https://monee-app.com/) ti permette di aggiungere una breve nota a ogni spesa e di creare categorie personalizzate. Potresti contrassegnare gli acquisti provenienti dalla lista notturna e confrontarli nel tempo. Secondo il suo sito web, è gratuita, non ha pubblicità né tracciamento e funziona su iPhone, iPad e Mac.
+Per tenere traccia di ciò che *hai* comprato, è utile una semplice app per monitorare le spese. [Monee](https://monee-app.com/) ti permette di aggiungere una breve nota a ogni spesa e di creare categorie personalizzate. Potresti contrassegnare gli acquisti provenienti dalla lista notturna e confrontarli nel tempo. Secondo il suo sito web, è gratuita, non ha pubblicità né tracciamento e funziona su iPhone, iPad, Mac e Android.
 
 Se vuoi andare oltre, prova questo [semplice test per capire se fare acquisti meno spesso fa risparmiare](https://monee-app.com/it/blog/fare-acquisti-meno-spesso-fa-risparmiare-test-semplice/). Si abbina bene alla regola del mattino.
 

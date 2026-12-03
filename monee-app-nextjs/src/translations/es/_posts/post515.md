@@ -79,7 +79,7 @@ Si el regalo es para la familia y estás haciendo malabares entre dos lados con 
 
 Basta con una lista de tres columnas: nombre, cantidad y fecha de recepción. Comparte con el grupo el total final y lo que compraste. La transparencia es lo que hace que la gente quiera participar la próxima vez.
 
-Si prefieres llevar el control en una aplicación, Monee es un gestor manual de presupuestos y gastos para iPhone, iPad y Mac. Te permite [crear cuentas separadas para distintas personas, metas o proyectos](https://monee-app.com) y funciona con cualquier moneda. Eso significa que podrías crear una cuenta solo para el regalo y registrar cada aportación a medida que llega. Monee no envía ni recibe pagos, y no está pensado para saldar deudas entre personas. Piensa en él como un cuaderno ordenado, no como una herramienta de pago.
+Si prefieres llevar el control en una aplicación, Monee es un gestor manual de presupuestos y gastos para iPhone, iPad, Mac y Android. Te permite [crear cuentas separadas para distintas personas, metas o proyectos](https://monee-app.com) y funciona con cualquier moneda. Eso significa que podrías crear una cuenta solo para el regalo y registrar cada aportación a medida que llega. Monee no envía ni recibe pagos, y no está pensado para saldar deudas entre personas. Piensa en él como un cuaderno ordenado, no como una herramienta de pago.
 
 ## Qué hacer con el dinero sobrante
 

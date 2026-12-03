@@ -89,7 +89,7 @@ Acheter tôt ne signifie pas forcément passer à côté d'une promo ultérieure
 
 Quand les cadeaux sont achetés sur deux ou trois mois, on perd facilement le fil de ce qu'on a dépensé. Une cagnotte cadeaux aide. Vous pouvez en créer une dans n'importe quel outil de budget, ou faire de même sur papier.
 
-Si vous utilisez Monee, vous pouvez [créer des comptes distincts pour différentes personnes, différents objectifs ou projets](https://monee-app.com), comme un compte « Cadeaux de Noël ». Vous pouvez aussi créer vos propres catégories, par exemple une par enfant ou par proche, et reporter les soldes restants sur le mois suivant. C'est pratique quand l'argent des cadeaux d'octobre n'est dépensé qu'à la Cyber Week. Monee prend aussi en charge les foyers partagés : votre partenaire peut enregistrer ses achats également, ce qui vous évite d'acheter deux fois le même cadeau. L'application est gratuite et actuellement disponible sur iPhone, iPad et Mac.
+Si vous utilisez Monee, vous pouvez [créer des comptes distincts pour différentes personnes, différents objectifs ou projets](https://monee-app.com), comme un compte « Cadeaux de Noël ». Vous pouvez aussi créer vos propres catégories, par exemple une par enfant ou par proche, et reporter les soldes restants sur le mois suivant. C'est pratique quand l'argent des cadeaux d'octobre n'est dépensé qu'à la Cyber Week. Monee prend aussi en charge les foyers partagés : votre partenaire peut enregistrer ses achats également, ce qui vous évite d'acheter deux fois le même cadeau. L'application est gratuite et disponible sur iPhone, iPad, Mac et Android.
 
 ## En résumé
 

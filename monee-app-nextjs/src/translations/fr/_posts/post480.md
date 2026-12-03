@@ -70,7 +70,7 @@ Parfois, mais n'y comptez pas trop. Les conditions de retour sont fixées par ch
 
 Faites le compte pendant un mois. Notez combien d'articles se sont retrouvés sur votre liste du soir et combien vous en avez réellement achetés le matin. L'écart entre les deux correspond à peu près à ce que la règle vous a fait économiser.
 
-Pour suivre ce que vous avez *effectivement* acheté, une application simple de suivi des dépenses est utile. [Monee](https://monee-app.com/) permet d'ajouter une courte note à chaque dépense et de créer vos propres catégories. Vous pourriez étiqueter les achats issus de votre liste du soir et les comparer au fil du temps. D'après son site, l'application est gratuite, sans publicité ni pistage, et fonctionne sur iPhone, iPad et Mac.
+Pour suivre ce que vous avez *effectivement* acheté, une application simple de suivi des dépenses est utile. [Monee](https://monee-app.com/) permet d'ajouter une courte note à chaque dépense et de créer vos propres catégories. Vous pourriez étiqueter les achats issus de votre liste du soir et les comparer au fil du temps. D'après son site, l'application est gratuite, sans publicité ni pistage, et fonctionne sur iPhone, iPad, Mac et Android.
 
 Pour aller plus loin, essayez ce [test simple pour savoir si faire ses achats moins souvent permet d'économiser](https://monee-app.com/fr/blog/faire-moins-souvent-ses-courses-un-test-simple/). Il se combine bien avec la règle du matin.
 

@@ -101,7 +101,7 @@ Se potete, scambiatevi i ruoli ogni pochi mesi. In questo modo le conoscenze si 
 
 Quando ognuno tiene i propri appunti, le piccole differenze si trasformano in discussioni. Concordate un unico sistema condiviso. Può essere un modulo stampato attaccato al frigorifero, un foglio di calcolo condiviso o un'app per il budget pensata per più utenti.
 
-Per esempio, [Monee](https://monee-app.com) descrive una funzione per la gestione domestica condivisa che permette di invitare altre persone e gestire i soldi insieme. Offre anche categorie personalizzate, transazioni ricorrenti, filtri per le persone coinvolte e una data di inizio del mese impostabile su qualsiasi giorno, utile se il vostro ciclo di stipendio non parte il primo del mese. Secondo il suo sito web, funziona su iPhone, iPad e Mac con sincronizzazione tra i dispositivi, ed è gratuita, senza pubblicità né acquisti in-app. Qualunque strumento scegliate, ciò che conta è che tutti possano vedere gli stessi numeri.
+Per esempio, [Monee](https://monee-app.com) descrive una funzione per la gestione domestica condivisa che permette di invitare altre persone e gestire i soldi insieme. Offre anche categorie personalizzate, transazioni ricorrenti, filtri per le persone coinvolte e una data di inizio del mese impostabile su qualsiasi giorno, utile se il vostro ciclo di stipendio non parte il primo del mese. Secondo il suo sito web, funziona su iPhone, iPad, Mac e Android con sincronizzazione tra i dispositivi, ed è gratuita, senza pubblicità né acquisti in-app. Qualunque strumento scegliate, ciò che conta è che tutti possano vedere gli stessi numeri.
 
 ## Passo 9: fate un breve incontro regolare sui soldi
 

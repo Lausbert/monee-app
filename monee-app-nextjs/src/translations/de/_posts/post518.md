@@ -126,7 +126,7 @@ Wenn du in mehreren Währungen zahlst, hilft dir eine App. Die Haushaltsbuch-App
 - Du kannst jede Währung nutzen.
 - Du legst deine Kategorien selbst an.
 - Du kannst wiederkehrende Ausgaben einrichten.
-- Die Daten synchronisieren sich zwischen iPhone, iPad und Mac.
+- Die Daten synchronisieren sich zwischen iPhone, iPad, Mac und Android.
 - Du kannst andere Personen einladen, zum Beispiel wenn ihr zu zweit reist.
 - Ein Bankkonto wird nicht verbunden. Du trägst alles von Hand ein.
 

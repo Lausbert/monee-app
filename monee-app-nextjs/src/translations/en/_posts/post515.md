@@ -79,7 +79,7 @@ If the gift is for family and you're juggling two sides with different budgets, 
 
 A list with three columns does the job: name, amount, date received. Share the final total and what you bought with the group. Transparency is what makes people happy to chip in next time.
 
-If you'd rather track it in an app, Monee is a manual budget and expense tracker for iPhone, iPad, and Mac. It lets you [create separate accounts for different people, goals, or projects](https://monee-app.com) and works with any currency. That means you could set up an account just for the gift and log each contribution as it arrives. Monee doesn't send or collect payments, and it isn't built for settling debts between people. Think of it as a tidy notebook, not a payment tool.
+If you'd rather track it in an app, Monee is a manual budget and expense tracker for iPhone, iPad, Mac, and Android. It lets you [create separate accounts for different people, goals, or projects](https://monee-app.com) and works with any currency. That means you could set up an account just for the gift and log each contribution as it arrives. Monee doesn't send or collect payments, and it isn't built for settling debts between people. Think of it as a tidy notebook, not a payment tool.
 
 ## What to do with leftover money
 

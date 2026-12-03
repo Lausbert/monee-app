@@ -82,7 +82,7 @@ Una pregunta útil que puedes hacerte: **¿Qué es lo que más quieres que tu hi
 
 Es fácil subestimar las pérdidas porque cada una parece pequeña. Anotarlas durante unos meses te muestra si se trata de una molestia de 20 $ o de una auténtica fuga en el presupuesto.
 
-Puedes hacerlo en un cuaderno, en una hoja de cálculo o en una aplicación de presupuestos. Con Monee, por ejemplo, puedes [crear tus propias categorías y añadir una nota a cada gasto](https://monee-app.com/), así que podrías crear una categoría «Perdido y repuesto» y anotar de qué objeto se trataba. Monee también te permite invitar a miembros de la familia a gestionar las finanzas compartidas, y funciona en iPhone, iPad y Mac.
+Puedes hacerlo en un cuaderno, en una hoja de cálculo o en una aplicación de presupuestos. Con Monee, por ejemplo, puedes [crear tus propias categorías y añadir una nota a cada gasto](https://monee-app.com/), así que podrías crear una categoría «Perdido y repuesto» y anotar de qué objeto se trataba. Monee también te permite invitar a miembros de la familia a gestionar las finanzas compartidas, y funciona en iPhone, iPad, Mac y Android.
 
 Cuando tengas datos de unos cuantos meses, pregúntate:
 

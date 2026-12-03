@@ -123,7 +123,7 @@ Once rent is covered, a simple structure for the rest is enough:
 - **Flex:** cafés, takeout, social plans, study extras. Don't cut them out of guilt; just pause when you reach your cap.
 - **Small sinking funds:** for repeating costs such as semester fees or annual subscriptions, set a little aside from each paycheck. Give these categories clear names ([retire the "miscellaneous" category](https://monee-app.com/blog/retire-the-miscellaneous-category-rename-your-budget-to-match-real-life/)).
 
-A simple tracker helps you see all of this at a glance. Monee, for example, is a free budgeting app for iPhone, iPad and Mac. It can track recurring expenses like rent automatically, lets you invite others to a shared budget, and has no ads or bank linking ([Monee](https://monee-app.com/)). Use whatever tool keeps you consistent.
+A simple tracker helps you see all of this at a glance. Monee, for example, is a free budgeting app for iPhone, iPad, Mac and Android. It can track recurring expenses like rent automatically, lets you invite others to a shared budget, and has no ads or bank linking ([Monee](https://monee-app.com/)). Use whatever tool keeps you consistent.
 
 ## Quick troubleshooting
 

@@ -82,7 +82,7 @@ Uma pergunta útil para fazer a si mesmo: **o que você mais quer que seu filho 
 
 É fácil subestimar as perdas porque cada uma parece pequena. Anotá-las por alguns meses mostra se isso é um incômodo de US$ 20 ou um verdadeiro vazamento no orçamento.
 
-Você pode fazer isso em um caderno, uma planilha ou um aplicativo de orçamento. Com o Monee, por exemplo, você pode [criar suas próprias categorias e adicionar uma nota a cada despesa](https://monee-app.com/), então dá para criar uma categoria "Perdidos e repostos" e anotar qual era o item. O Monee também permite convidar membros da família para gerenciar as finanças compartilhadas e funciona no iPhone, iPad e Mac.
+Você pode fazer isso em um caderno, uma planilha ou um aplicativo de orçamento. Com o Monee, por exemplo, você pode [criar suas próprias categorias e adicionar uma nota a cada despesa](https://monee-app.com/), então dá para criar uma categoria "Perdidos e repostos" e anotar qual era o item. O Monee também permite convidar membros da família para gerenciar as finanças compartilhadas e funciona no iPhone, iPad, Mac e Android.
 
 Depois de alguns meses de dados, pergunte:
 

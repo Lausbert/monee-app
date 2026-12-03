@@ -79,7 +79,7 @@ Si le cadeau est destiné à la famille et que vous jonglez entre deux familles 
 
 Une liste à trois colonnes suffit : nom, montant, date de réception. Communiquez au groupe le total final et ce que vous avez acheté. C'est la transparence qui donne envie aux gens de participer la fois suivante.
 
-Si vous préférez faire le suivi dans une application, Monee est une application de budget et de suivi des dépenses à saisie manuelle pour iPhone, iPad et Mac. Elle permet de [créer des comptes distincts pour différentes personnes, différents objectifs ou projets](https://monee-app.com) et fonctionne avec n'importe quelle devise. Vous pourriez donc créer un compte dédié au cadeau et y enregistrer chaque participation à mesure qu'elle arrive. Monee n'envoie ni ne collecte de paiements, et n'est pas conçue pour régler des dettes entre personnes. Voyez-la comme un carnet bien rangé, pas comme un outil de paiement.
+Si vous préférez faire le suivi dans une application, Monee est une application de budget et de suivi des dépenses à saisie manuelle pour iPhone, iPad, Mac et Android. Elle permet de [créer des comptes distincts pour différentes personnes, différents objectifs ou projets](https://monee-app.com) et fonctionne avec n'importe quelle devise. Vous pourriez donc créer un compte dédié au cadeau et y enregistrer chaque participation à mesure qu'elle arrive. Monee n'envoie ni ne collecte de paiements, et n'est pas conçue pour régler des dettes entre personnes. Voyez-la comme un carnet bien rangé, pas comme un outil de paiement.
 
 ## Que faire de l'argent en trop
 
