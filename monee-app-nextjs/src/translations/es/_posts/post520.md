@@ -27,7 +27,7 @@ Si todavía no has elegido una app, resuelve primero dos preguntas.
 
 **¿Uso individual o compartido?** Si compartes dinero con tu pareja, tu familia o tus compañeros de piso, asegúrate de que la app lo permita antes de dedicarle una semana. Esta guía sobre [cómo elegir una app de presupuesto doméstico para tu familia](https://monee-app.com/es/blog/como-elegir-una-app-de-presupuesto-para-tu-familia/) explica qué tener en cuenta.
 
-Como referencia, Monee es una app de registro manual. Su web indica que es gratuita, "sin suscripciones ni compras dentro de la app". No requiere registro, no tiene anuncios y funciona en iPhone, iPad y Mac ([Monee](https://monee-app.com/)), además de en Android ([Google Play](https://play.google.com/store/apps/details?id=app.monee)). Según Monee, las cuentas compartidas también funcionan entre iPhone y Android.
+Como referencia, Monee es una app de registro manual. Su web indica que es gratuita, "sin suscripciones ni compras dentro de la app". No requiere registro, no tiene anuncios y funciona en iPhone, iPad y Mac ([Monee](https://monee-app.com/)), además de en Android ([Google Play](https://play.google.com/store/apps/details?id=app.monee)). Las cuentas compartidas también funcionan entre iPhone y Android.
 
 Una vez instalada la app:
 

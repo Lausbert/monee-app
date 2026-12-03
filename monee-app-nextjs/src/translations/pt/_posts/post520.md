@@ -27,7 +27,7 @@ Se ainda não escolheu uma app, responda primeiro a duas perguntas.
 
 **Sozinho ou partilhado?** Se partilha dinheiro com um parceiro, a família ou colegas de casa, confirme que a app suporta essa funcionalidade antes de lhe dedicar uma semana. Este guia sobre [como escolher uma app de orçamento familiar](https://monee-app.com/pt/blog/como-escolher-uma-app-de-orcamento-familiar/) explica o que deve procurar.
 
-Para referência, a Monee é uma app de registo manual. O site indica que é gratuita, "sem subscrições, sem compras dentro da app". Não exige registo, não tem anúncios e funciona em iPhone, iPad e Mac ([Monee](https://monee-app.com/)), bem como em Android ([Google Play](https://play.google.com/store/apps/details?id=app.monee)). Segundo a Monee, as contas partilhadas também funcionam entre iPhone e Android.
+Para referência, a Monee é uma app de registo manual. O site indica que é gratuita, "sem subscrições, sem compras dentro da app". Não exige registo, não tem anúncios e funciona em iPhone, iPad e Mac ([Monee](https://monee-app.com/)), bem como em Android ([Google Play](https://play.google.com/store/apps/details?id=app.monee)). As contas partilhadas também funcionam entre iPhone e Android.
 
 Depois de instalar a app:
 

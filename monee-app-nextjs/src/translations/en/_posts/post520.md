@@ -27,7 +27,7 @@ If you haven't picked an app yet, settle two questions first.
 
 **Solo or shared?** If you share money with a partner, family or roommates, make sure the app supports that before you put a week into it. This guide on [choosing a household budget app for your family](https://monee-app.com/blog/how-to-choose-a-household-budget-app-for-your-family/) covers what to look for.
 
-For reference, Monee is a manual-entry app. Its website says it's free with "no subscriptions, no in-app purchases." It needs no sign-up, has no ads, and runs on iPhone, iPad and Mac ([Monee](https://monee-app.com/)) as well as on Android ([Google Play](https://play.google.com/store/apps/details?id=app.monee)). According to Monee, shared accounts also work between iPhone and Android.
+For reference, Monee is a manual-entry app. Its website says it's free with "no subscriptions, no in-app purchases." It needs no sign-up, has no ads, and runs on iPhone, iPad and Mac ([Monee](https://monee-app.com/)) as well as on Android ([Google Play](https://play.google.com/store/apps/details?id=app.monee)). Shared accounts also work between iPhone and Android.
 
 Once the app is installed:
 
