@@ -135,7 +135,7 @@ Check in about once a week. It doesn't need to be more often.
 
 Log what you spent, compare it with that phase's budget and see where you're drifting. A budgeting app helps if you're spending in more than one currency.
 
-For example, [Monee's App Store listing](https://apps.apple.com/us/app/-/id1617877213) says the app supports any currency. You can make custom categories, set budgets for one or several categories over different time periods, and carry a surplus or shortfall into the next period. Those features fit a phase-by-phase gap-year budget well. The listing also says the app is free with no subscriptions.
+For example, [Monee](https://apps.apple.com/us/app/-/id1617877213) supports any currency. You can make custom categories, set budgets for one or several categories over different time periods, and carry a surplus or shortfall into the next period. Those features fit a phase-by-phase gap-year budget well. The app is also free, with no subscriptions.
 
 If a phase keeps running over, you don't need to blame yourself. Take one category, like eating out or activities, and set a simple cap for a few weeks. The ideas in [making a low-buy year you'll actually stick with](https://monee-app.com/blog/how-to-make-a-lowbuy-year-youll-actually-stick-with/) work just as well for a shorter stretch.
 

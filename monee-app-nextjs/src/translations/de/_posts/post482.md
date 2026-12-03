@@ -49,7 +49,7 @@ Arbeitet dein Teenager in Schichten oder mit wechselnden Stunden, schwankt das E
 
 „Etwas sparen“ motiviert kaum. „In acht Monaten 960 Euro für die Fahrstunden“ dagegen schon. Hilf deinem Teenager, das Ziel in eine Monatsrate umzurechnen und den Fortschritt sichtbar zu machen, zum Beispiel mit einem Unterkonto oder einer Budget-App.
 
-Eine Möglichkeit ist [Monee](https://monee-app.com/de/). Laut Anbieter lassen sich dort eigene Kategorien anlegen, wiederkehrende Einnahmen und Ausgaben erfassen und Restbeträge in den nächsten Monat übernehmen. Die App ist kostenlos und braucht kein Konto. Sie läuft auf iPhone, iPad und Mac und ist auch [bei Google Play](https://play.google.com/store/apps/details?id=app.monee) für Android erhältlich. Es gibt auch einen gemeinsamen Haushaltsmodus, der auch zwischen iPhone und Android funktioniert. Sprich aber vorher ab, ob dein Teenager seine Ausgaben überhaupt mit dir teilen möchte. Ein eigener Bereich, den nur er sieht, kann mehr Verantwortung fördern als Kontrolle.
+Eine Möglichkeit ist [Monee](https://monee-app.com/de/). Dort lassen sich eigene Kategorien anlegen, wiederkehrende Einnahmen und Ausgaben erfassen und Restbeträge in den nächsten Monat übernehmen. Die App ist kostenlos und braucht kein Konto. Sie läuft auf iPhone, iPad und Mac und ist auch [bei Google Play](https://play.google.com/store/apps/details?id=app.monee) für Android erhältlich. Es gibt auch einen gemeinsamen Haushaltsmodus, der auch zwischen iPhone und Android funktioniert. Sprich aber vorher ab, ob dein Teenager seine Ausgaben überhaupt mit dir teilen möchte. Ein eigener Bereich, den nur er sieht, kann mehr Verantwortung fördern als Kontrolle.
 
 ## Schritt 5: Über Wünsche reden, nicht über Verbote
 

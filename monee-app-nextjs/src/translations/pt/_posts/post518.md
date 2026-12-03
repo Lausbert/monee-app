@@ -135,7 +135,7 @@ Faça um ponto de situação cerca de uma vez por semana. Não precisa de ser co
 
 Registe o que gastou, compare com o orçamento dessa fase e veja onde se está a desviar. Uma app de orçamento ajuda se estiver a gastar em mais do que uma moeda.
 
-Por exemplo, a [página da Monee na App Store](https://apps.apple.com/us/app/-/id1617877213) indica que a app suporta qualquer moeda. Pode criar categorias personalizadas, definir orçamentos para uma ou várias categorias em diferentes períodos e transitar um excedente ou défice para o período seguinte. Estas funcionalidades adequam-se bem a um orçamento de ano sabático feito fase a fase. A página indica também que a app é gratuita e sem subscrições.
+Por exemplo, a [Monee](https://apps.apple.com/us/app/-/id1617877213) suporta qualquer moeda. Pode criar categorias personalizadas, definir orçamentos para uma ou várias categorias em diferentes períodos e transitar um excedente ou défice para o período seguinte. Estas funcionalidades adequam-se bem a um orçamento de ano sabático feito fase a fase. Além disso, a app é gratuita e sem subscrições.
 
 Se uma fase continuar a ultrapassar o orçamento, não precisa de se culpar. Escolha uma categoria, como refeições fora ou atividades, e defina um limite simples durante algumas semanas. As ideias de [como fazer um ano de compras reduzidas que consiga mesmo cumprir](https://monee-app.com/pt/blog/como-criar-um-ano-lowbuy-que-voce-realmente-vai-manter/) funcionam igualmente bem para um período mais curto.
 

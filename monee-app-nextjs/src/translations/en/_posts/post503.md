@@ -101,7 +101,7 @@ Swap roles every few months if you can. This spreads knowledge around, so the ho
 
 When each person keeps their own notes, small differences turn into disputes. Agree on one shared system. That could be a printed worksheet on the fridge, a shared spreadsheet or a budgeting app built for more than one user.
 
-For example, [Monee](https://monee-app.com) describes a shared household feature that lets you invite others and manage money together. It also offers custom categories, recurring transactions, filters by the people involved, and a monthly start date you can set to any day, which is useful if your pay cycle doesn't begin on the 1st. According to its website, it runs on iPhone, iPad, Mac and Android with syncing between devices, and it's free with no ads or in-app purchases. Whatever tool you pick, what counts is that everyone can see the same numbers.
+For example, [Monee](https://monee-app.com) has a shared household feature that lets you invite others and manage money together. It also offers custom categories, recurring transactions, filters by the people involved, and a monthly start date you can set to any day, which is useful if your pay cycle doesn't begin on the 1st. It runs on iPhone, iPad, Mac and Android with syncing between devices, and it's free with no ads or in-app purchases. Whatever tool you pick, what counts is that everyone can see the same numbers.
 
 ## Step 9: Hold a short, regular money check-in
 

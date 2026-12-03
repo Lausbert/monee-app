@@ -125,7 +125,7 @@ Ohne Liste verliert man spätestens am zweiten Tag den Überblick. Das muss nich
 - **Jede Ausgabe** wird sofort notiert: wer, was, wie viel. Belege fotografieren hilft.
 - **Am Ende** wird einmal abgerechnet und nicht nach jedem Einkauf.
 
-Eine Haushaltsbuch-App wie Monee kann dabei helfen. Laut Monee können mehrere Personen in einem gemeinsamen Haushalt Ausgaben eintragen. Über „Konten“ lässt sich festhalten, wer bezahlt hat, und mit Filtern oder einem Export lassen sich die Anteile auswerten ([Monee](https://monee-app.com/de/blog/ausgaben-einfach-teilen-gemeinsame-haushalte-in-monee/)). Wichtig: Monee rechnet die Aufteilung laut eigener Beschreibung nicht automatisch aus. Den Ausgleich macht ihr selbst, zum Beispiel mit der Tabelle oben. Wie das konkret funktioniert, steht im Artikel [Ausgaben einfach teilen: Gemeinsame Haushalte in Monee](https://monee-app.com/de/blog/ausgaben-einfach-teilen-gemeinsame-haushalte-in-monee/).
+Eine Haushaltsbuch-App wie Monee kann dabei helfen. In Monee können mehrere Personen in einem gemeinsamen Haushalt Ausgaben eintragen. Über „Konten“ lässt sich festhalten, wer bezahlt hat, und mit Filtern oder einem Export lassen sich die Anteile auswerten ([Monee](https://monee-app.com/de/blog/ausgaben-einfach-teilen-gemeinsame-haushalte-in-monee/)). Wichtig: Monee rechnet die Aufteilung nicht automatisch aus. Den Ausgleich macht ihr selbst, zum Beispiel mit der Tabelle oben. Wie das konkret funktioniert, steht im Artikel [Ausgaben einfach teilen: Gemeinsame Haushalte in Monee](https://monee-app.com/de/blog/ausgaben-einfach-teilen-gemeinsame-haushalte-in-monee/).
 
 ## Kurze Checkliste vor dem nächsten Familientreffen
 

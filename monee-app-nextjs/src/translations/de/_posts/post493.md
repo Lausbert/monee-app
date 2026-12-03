@@ -94,7 +94,7 @@ Eine Wunschliste hilft nicht nur gegen doppelte Geschenke. Sie macht auch planba
 
 Wenn du die Preise auf der Liste siehst, kannst du früh entscheiden, wie viel du für wen ausgeben willst. Ob du dann sofort kaufst oder auf Angebote wartest, kannst du mit dem [Budget-Timing-Test für Geschenke](https://monee-app.com/de/blog/geschenke-fruh-kaufen-oder-warten-der-budget-timing-test/) abwägen.
 
-Falls du deine Ausgaben ohnehin festhältst, kannst du Geschenke in einer eigenen Kategorie sammeln. In der Budget-App Monee kannst du zum Beispiel eigene Kategorien anlegen, Ausgaben nach beteiligten Personen filtern und über „Gemeinsamer Haushalt“ andere zur gemeinsamen Verwaltung einladen ([Monee](https://monee-app.com/de/)). Eine Wunschlisten-Funktion bietet Monee laut eigener Website nicht. Die Liste selbst führst du also separat.
+Falls du deine Ausgaben ohnehin festhältst, kannst du Geschenke in einer eigenen Kategorie sammeln. In der Budget-App Monee kannst du zum Beispiel eigene Kategorien anlegen, Ausgaben nach beteiligten Personen filtern und über „Gemeinsamer Haushalt“ andere zur gemeinsamen Verwaltung einladen ([Monee](https://monee-app.com/de/)). Die Wunschliste selbst führst du am besten separat.
 
 Und wenn rund um die Feiertage noch Besuche anstehen, hilft dir dieser Überblick: [Wie viel solltest du beim Familienbesuch ausgeben?](https://monee-app.com/de/blog/wie-viel-solltest-du-beim-familienbesuch-ausgeben/)
 

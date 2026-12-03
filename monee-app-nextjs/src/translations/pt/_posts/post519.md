@@ -74,12 +74,12 @@ Se a resposta à primeira pergunta for não, a app não é a mais indicada, por 
 
 ## Exemplo: como fica com uma app concreta
 
-Para mostrar como a lista funciona na prática, eis como a [Monee](https://monee-app.com/) se posiciona, de acordo com o seu próprio site:
+Para mostrar como a lista funciona na prática, eis como a [Monee](https://monee-app.com/) se posiciona:
 
 - **Acesso partilhado:** Pode convidar outras pessoas para gerir finanças partilhadas e criar contas separadas para diferentes pessoas, objetivos ou projetos.
-- **Método de registo:** Foi pensada para registar receitas e despesas manualmente. O site não menciona a ligação a contas bancárias.
+- **Método de registo:** Foi pensada para registar receitas e despesas manualmente, sem ligação a contas bancárias.
 - **Privacidade:** Sem anúncios nem rastreio de dados, sem necessidade de registo, e com bloqueio por Face ID, Touch ID ou código.
-- **Custo:** Todas as funcionalidades são indicadas como gratuitas, sem subscrições nem compras dentro da app.
+- **Custo:** Todas as funcionalidades são gratuitas, sem subscrições nem compras dentro da app.
 - **Dispositivos e moedas:** Sincroniza entre iPhone, iPad e Mac e também está [disponível no Google Play](https://play.google.com/store/apps/details?id=app.monee) para Android. As contas partilhadas também funcionam entre iPhone e Android, por isso uma família com os dois tipos de telemóvel pode gerir o orçamento em conjunto. Pode usar qualquer moeda.
 
 Outras apps terão resultados diferentes. O que importa é submeter todas as opções às mesmas cinco verificações.

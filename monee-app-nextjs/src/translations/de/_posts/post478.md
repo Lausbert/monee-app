@@ -65,7 +65,7 @@ Und wenn das Limit doch einmal gerissen wird: Lacht drüber, tragt es ein und gl
 
 ## Ausgaben unterwegs festhalten
 
-Ein Tageslimit funktioniert nur, wenn du weißt, wie viel schon weg ist. Ein Notizzettel reicht, eine Tabelle oder eine App ist bequemer. Die Budget-App [Monee](https://monee-app.com/de/) lässt dich zum Beispiel eigene Kategorien anlegen, etwa „Staycation“. Außerdem kannst du andere Personen einladen, um Finanzen gemeinsam zu verwalten. Laut Anbieter läuft sie auf iPhone, iPad, Mac und Android und funktioniert ohne Konto und ohne Tracking. Ein eigenes Tageslimit-Feature beschreibt die Website nicht. Das Tageslimit rechnest du also selbst aus und vergleichst es mit den eingetragenen Ausgaben.
+Ein Tageslimit funktioniert nur, wenn du weißt, wie viel schon weg ist. Ein Notizzettel reicht, eine Tabelle oder eine App ist bequemer. Die Budget-App [Monee](https://monee-app.com/de/) lässt dich zum Beispiel eigene Kategorien anlegen, etwa „Staycation“. Außerdem kannst du andere Personen einladen, um Finanzen gemeinsam zu verwalten. Sie läuft auf iPhone, iPad, Mac und Android und funktioniert ohne Konto und ohne Tracking. Ein eigenes Tageslimit-Feature beschreibt die Website nicht. Das Tageslimit rechnest du also selbst aus und vergleichst es mit den eingetragenen Ausgaben.
 
 Egal welches Werkzeug du nutzt: Trag Ausgaben am besten direkt ein und nicht erst am Abend. Sonst fragt ihr euch vor dem Schlafengehen gemeinsam, ob die 7,80 Euro jetzt Eis oder Parkautomat waren.
 

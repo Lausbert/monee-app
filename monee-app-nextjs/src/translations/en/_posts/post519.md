@@ -74,12 +74,12 @@ If the answer to the first question is no, the app isn't the right fit, however 
 
 ## Example: what this looks like with one app
 
-To show how the checklist works in practice, here's how [Monee](https://monee-app.com/) measures up according to its own website:
+To show how the checklist works in practice, here's how [Monee](https://monee-app.com/) measures up:
 
 - **Shared access:** You can invite others to manage shared finances and create separate accounts for different people, goals or projects.
-- **Entry method:** It's built around logging income and expenses yourself. The site doesn't list bank account linking.
+- **Entry method:** It's built around logging income and expenses yourself, without linking a bank account.
 - **Privacy:** No ads and no data tracking, no sign-up required, and Face ID, Touch ID or passcode lock.
-- **Cost:** All features are listed as free, with no subscriptions or in-app purchases.
+- **Cost:** All features are free, with no subscriptions or in-app purchases.
 - **Devices and currencies:** It syncs across iPhone, iPad and Mac, and it's also [available on Google Play](https://play.google.com/store/apps/details?id=app.monee) for Android. Shared accounts work between iPhone and Android too, so a family with both kinds of phones can budget together. Any currency can be used.
 
 Other apps will score differently. What matters is putting every option through the same five checks.

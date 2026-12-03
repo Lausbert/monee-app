@@ -65,9 +65,9 @@ Damit fünf Minuten wirklich reichen, sollte die App vor allem schnell sein. Ach
 - Eine Monatsübersicht, die zeigt, wohin dein Geld geht
 - Möglichkeit, die Daten zu exportieren
 
-Die App [Monee](https://monee-app.com/de/) deckt diese Punkte laut Hersteller ab. Du trägst Ein- und Ausgaben mit Betrag, Kategorie und optionaler Notiz ein. Kategorien legst du selbst an, wiederkehrende Buchungen laufen automatisch, und Monatsübersichten zeigen, wohin dein Geld fließt. Laut Monee kannst du außerdem selbst festlegen, an welchem Tag dein Finanzmonat beginnt, zum Beispiel am Zahltag. Du kannst jede Währung nutzen, einen Haushalt mit anderen teilen und deine Daten jederzeit exportieren.
+Die App [Monee](https://monee-app.com/de/) deckt diese Punkte ab. Du trägst Ein- und Ausgaben mit Betrag, Kategorie und optionaler Notiz ein. Kategorien legst du selbst an, wiederkehrende Buchungen laufen automatisch, und Monatsübersichten zeigen, wohin dein Geld fließt. Außerdem kannst du selbst festlegen, an welchem Tag dein Finanzmonat beginnt, zum Beispiel am Zahltag. Du kannst jede Währung nutzen, einen Haushalt mit anderen teilen und deine Daten jederzeit exportieren.
 
-Monee verbindet sich nicht mit deinem Bankkonto. Du trägst alles selbst ein. Das kostet ein paar Sekunden mehr, aber genau dabei merkst du dir deine Ausgaben besser. Die App läuft laut Hersteller auf iPhone, iPad und Mac und ist auch [bei Google Play](https://play.google.com/store/apps/details?id=app.monee) für Android erhältlich. Sie ist kostenlos, ohne Abo, ohne In-App-Käufe, ohne Werbung und ohne Tracking. Eine Registrierung brauchst du nicht, und du kannst die App per Face ID, Touch ID oder Code sperren.
+Monee verbindet sich nicht mit deinem Bankkonto. Du trägst alles selbst ein. Das kostet ein paar Sekunden mehr, aber genau dabei merkst du dir deine Ausgaben besser. Die App läuft auf iPhone, iPad und Mac und ist auch [bei Google Play](https://play.google.com/store/apps/details?id=app.monee) für Android erhältlich. Sie ist kostenlos, ohne Abo, ohne In-App-Käufe, ohne Werbung und ohne Tracking. Eine Registrierung brauchst du nicht, und du kannst die App per Face ID, Touch ID oder Code sperren.
 
 ## Fünf Minuten, die sich summieren
 

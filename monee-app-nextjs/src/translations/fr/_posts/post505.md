@@ -118,7 +118,7 @@ Si vous choisissez une appli, ces fonctionnalités permettent de garder la routi
 - **La prise en charge de plusieurs devises** si vous voyagez ou êtes payé dans une autre monnaie
 - **Confidentialité et sécurité**, avec par exemple un code d'accès ou un verrouillage biométrique
 
-À titre d'exemple, Monee coche ces cases. D'après son site, elle fonctionne sur iPhone, iPad, Mac et Android, prend en charge toutes les devises, propose une protection par Face ID, Touch ID ou code d'accès, et elle est [gratuite, sans abonnement, sans achats intégrés et sans publicité](https://monee-app.com/). Quelle que soit l'appli que vous utilisez, l'habitude compte plus que l'outil.
+À titre d'exemple, Monee coche ces cases. Elle fonctionne sur iPhone, iPad, Mac et Android, prend en charge toutes les devises, propose une protection par Face ID, Touch ID ou code d'accès, et elle est [gratuite, sans abonnement, sans achats intégrés et sans publicité](https://monee-app.com/). Quelle que soit l'appli que vous utilisez, l'habitude compte plus que l'outil.
 
 ## En résumé
 

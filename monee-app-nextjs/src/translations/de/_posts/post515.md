@@ -85,7 +85,7 @@ Und falls doch jemand nachträglich zahlen will, obwohl schon bestellt ist: Das 
 
 Bei kleinen Runden reicht eine Liste im Chat. Wenn du öfter sammelst, etwa für Kita, Verein oder Kolleginnen, oder wenn ihr als Paar oder Familie regelmäßig gemeinsam schenkt, lohnt sich eine Übersicht darüber, was ihr wofür ausgebt.
 
-Mit der Haushaltsbuch-App [Monee](https://monee-app.com/de/) kannst du laut Anbieter Ausgaben manuell erfassen, einen gemeinsamen Haushalt mit anderen Personen führen und nach beteiligten Personen filtern. Geld einsammeln oder Zahlungen abwickeln kann die App nicht. Dafür brauchst du weiterhin einen der oben genannten Wege. Monee hilft dir dabei, nachzuhalten, wie viel über das Jahr für Geschenke draufgeht. Das ist vor allem rund um Weihnachten hilfreich, wenn ihr zum Beispiel [das Weihnachtsbudget zwischen beiden Familien aufteilen](https://monee-app.com/de/blog/weihnachtsbudget-fair-zwischen-beiden-familien-aufteilen/) wollt.
+Mit der Haushaltsbuch-App [Monee](https://monee-app.com/de/) kannst du Ausgaben manuell erfassen, einen gemeinsamen Haushalt mit anderen Personen führen und nach beteiligten Personen filtern. Geld einsammeln oder Zahlungen abwickeln kann die App nicht. Dafür brauchst du weiterhin einen der oben genannten Wege. Monee hilft dir dabei, nachzuhalten, wie viel über das Jahr für Geschenke draufgeht. Das ist vor allem rund um Weihnachten hilfreich, wenn ihr zum Beispiel [das Weihnachtsbudget zwischen beiden Familien aufteilen](https://monee-app.com/de/blog/weihnachtsbudget-fair-zwischen-beiden-familien-aufteilen/) wollt.
 
 ## Die häufigsten Fehler, durch die du doch vorstreckst
 

@@ -27,7 +27,7 @@ Si todavía no has elegido una app, resuelve primero dos preguntas.
 
 **¿Uso individual o compartido?** Si compartes dinero con tu pareja, tu familia o tus compañeros de piso, asegúrate de que la app lo permita antes de dedicarle una semana. Esta guía sobre [cómo elegir una app de presupuesto doméstico para tu familia](https://monee-app.com/es/blog/como-elegir-una-app-de-presupuesto-para-tu-familia/) explica qué tener en cuenta.
 
-Como referencia, Monee es una app de registro manual. Su web indica que es gratuita, "sin suscripciones ni compras dentro de la app". No requiere registro, no tiene anuncios y funciona en iPhone, iPad y Mac ([Monee](https://monee-app.com/)), además de en Android ([Google Play](https://play.google.com/store/apps/details?id=app.monee)). Las cuentas compartidas también funcionan entre iPhone y Android.
+Como referencia, Monee es una app de registro manual. Es gratuita, sin suscripciones ni compras dentro de la app. No requiere registro, no tiene anuncios y funciona en iPhone, iPad y Mac ([Monee](https://monee-app.com/)), además de en Android ([Google Play](https://play.google.com/store/apps/details?id=app.monee)). Las cuentas compartidas también funcionan entre iPhone y Android.
 
 Una vez instalada la app:
 
@@ -91,7 +91,7 @@ Sáltate este día si gestionas tu dinero tú solo. Aprovecha el tiempo para pon
 
 Si compartes gastos:
 
-1. **Invita a la otra persona.** Monee te permite "invitar a otras personas y gestionar finanzas compartidas", y su web lo sugiere para familias y compañeros de piso.
+1. **Invita a la otra persona.** Monee te permite invitar a otras personas y gestionar finanzas compartidas, algo útil para familias y compañeros de piso.
 2. **Acordad qué cuenta como compartido.** El supermercado y el alquiler suelen estar claros. La comida a domicilio que pidió uno de los dos, o un regalo para la familia de uno, lo están menos. Una regla rápida decidida ahora evita discusiones después. Este [diagrama para decidir si un gasto es compartido o personal](https://monee-app.com/es/blog/como-decidir-si-un-gasto-es-compartido-o-personal-usando-un-diagrama-de-flujo-simple/) puede ayudarte.
 3. **Acordad quién registra qué.** La regla más sencilla: quien paga, lo registra.
 
@@ -121,7 +121,7 @@ Pregúntate:
 
 No fijes presupuestos estrictos todavía. Un mes de datos, como recomienda la CFPB, te da una base mucho mejor para establecer límites que una sola semana. Después puedes usar algo como la [hoja de presupuesto](https://www.consumerfinance.gov/archive/blog/budgeting-how-to-create-a-budget-and-stick-with-it/) de la CFPB para convertir tu registro en un presupuesto útil.
 
-Por último, comprueba que puedes sacar tus datos. Una buena app no debería dejar tus registros atrapados. Monee afirma que puedes "exportar tus datos financieros siempre que lo necesites".
+Por último, comprueba que puedes sacar tus datos. Una buena app no debería dejar tus registros atrapados. Con Monee puedes exportar tus datos financieros siempre que lo necesites.
 
 ## Errores habituales en la primera semana
 

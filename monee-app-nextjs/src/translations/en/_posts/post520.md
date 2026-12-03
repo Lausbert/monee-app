@@ -27,7 +27,7 @@ If you haven't picked an app yet, settle two questions first.
 
 **Solo or shared?** If you share money with a partner, family or roommates, make sure the app supports that before you put a week into it. This guide on [choosing a household budget app for your family](https://monee-app.com/blog/how-to-choose-a-household-budget-app-for-your-family/) covers what to look for.
 
-For reference, Monee is a manual-entry app. Its website says it's free with "no subscriptions, no in-app purchases." It needs no sign-up, has no ads, and runs on iPhone, iPad and Mac ([Monee](https://monee-app.com/)) as well as on Android ([Google Play](https://play.google.com/store/apps/details?id=app.monee)). Shared accounts also work between iPhone and Android.
+For reference, Monee is a manual-entry app. It's free, with no subscriptions and no in-app purchases. It needs no sign-up, has no ads, and runs on iPhone, iPad and Mac ([Monee](https://monee-app.com/)) as well as on Android ([Google Play](https://play.google.com/store/apps/details?id=app.monee)). Shared accounts also work between iPhone and Android.
 
 Once the app is installed:
 
@@ -91,7 +91,7 @@ Skip this day if you manage money alone. Use the time to catch up on missed entr
 
 If you share costs:
 
-1. **Invite the other person.** Monee lets you "invite others and manage shared finances," and its website suggests this for families and roommates.
+1. **Invite the other person.** Monee lets you invite others and manage shared finances, which works well for families and roommates.
 2. **Agree on what counts as shared.** Groceries and rent are usually easy. Takeaway one of you ordered, or a gift for one person's family, is less clear. A quick rule decided now prevents arguments later. This [flowchart for deciding whether an expense is shared or personal](https://monee-app.com/blog/how-to-decide-if-an-expense-is-shared-or-personal-using-a-simple-flowchart/) can help.
 3. **Agree who logs what.** The simplest rule: whoever pays, logs it.
 
@@ -121,7 +121,7 @@ Ask yourself:
 
 Don't set strict budgets yet. A month of data, as the CFPB recommends, gives you a far better base for limits than one week does. You can then use something like the CFPB's [budget worksheet](https://www.consumerfinance.gov/archive/blog/budgeting-how-to-create-a-budget-and-stick-with-it/) to turn your tracking into a working budget.
 
-Finally, check that you can get your data out. A good app shouldn't trap your records. Monee says you can "export your financial data whenever you need it."
+Finally, check that you can get your data out. A good app shouldn't trap your records. With Monee, you can export your financial data whenever you need it.
 
 ## Common first-week mistakes
 

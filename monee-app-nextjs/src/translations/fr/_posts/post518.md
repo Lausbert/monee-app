@@ -135,7 +135,7 @@ Faites le point environ une fois par semaine. Inutile de le faire plus souvent.
 
 Notez ce que vous avez dépensé, comparez avec le budget de la phase en cours et repérez les dérapages. Une application de budget est utile si vous dépensez dans plusieurs devises.
 
-Par exemple, [la fiche App Store de Monee](https://apps.apple.com/us/app/-/id1617877213) indique que l'application prend en charge toutes les devises. Vous pouvez créer des catégories personnalisées, définir des budgets pour une ou plusieurs catégories sur différentes périodes, et reporter un excédent ou un déficit sur la période suivante. Ces fonctionnalités se prêtent bien à un budget d'année sabbatique phase par phase. La fiche précise aussi que l'application est gratuite, sans abonnement.
+Par exemple, [Monee](https://apps.apple.com/us/app/-/id1617877213) prend en charge toutes les devises. Vous pouvez créer des catégories personnalisées, définir des budgets pour une ou plusieurs catégories sur différentes périodes, et reporter un excédent ou un déficit sur la période suivante. Ces fonctionnalités se prêtent bien à un budget d'année sabbatique phase par phase. L'application est en outre gratuite, sans abonnement.
 
 Si une phase dépasse régulièrement son budget, inutile de vous le reprocher. Prenez une catégorie, comme les restaurants ou les activités, et fixez-vous un plafond simple pendant quelques semaines. Les idées de [l'article sur une année « low-buy » à laquelle vous tiendrez vraiment](https://monee-app.com/fr/blog/comment-creer-une-annee-lowbuy-que-vous-pourrez-vraiment-tenir/) fonctionnent tout aussi bien sur une période plus courte.
 

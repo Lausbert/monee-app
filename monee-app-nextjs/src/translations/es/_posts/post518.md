@@ -135,7 +135,7 @@ Revisa tus cuentas más o menos una vez a la semana. No hace falta hacerlo más 
 
 Anota lo que has gastado, compáralo con el presupuesto de esa etapa y observa dónde te estás desviando. Una app de presupuestos ayuda si gastas en más de una moneda.
 
-Por ejemplo, [la ficha de Monee en la App Store](https://apps.apple.com/us/app/-/id1617877213) indica que la app admite cualquier moneda. Puedes crear categorías personalizadas, fijar presupuestos para una o varias categorías en distintos periodos de tiempo y trasladar un excedente o un déficit al periodo siguiente. Estas funciones encajan bien con un presupuesto de año sabático por etapas. La ficha también indica que la app es gratuita y sin suscripciones.
+Por ejemplo, [Monee](https://apps.apple.com/us/app/-/id1617877213) admite cualquier moneda. Puedes crear categorías personalizadas, fijar presupuestos para una o varias categorías en distintos periodos de tiempo y trasladar un excedente o un déficit al periodo siguiente. Estas funciones encajan bien con un presupuesto de año sabático por etapas. Además, la app es gratuita y sin suscripciones.
 
 Si una etapa se sigue pasando de presupuesto, no tienes por qué culparte. Elige una categoría, como comer fuera o las actividades, y fija un tope sencillo durante unas semanas. Las ideas de [cómo hacer un año de compras mínimas que de verdad cumplas](https://monee-app.com/es/blog/como-crear-un-ano-de-lowbuy-con-el-que-realmente-cumpliras/) funcionan igual de bien para un periodo más corto.
 

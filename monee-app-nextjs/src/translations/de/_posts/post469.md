@@ -72,7 +72,7 @@ Hier gibt es zwei vernünftige Wege, beide mit Vor- und Nachteilen:
 
 Ein guter Kompromiss: Legen Sie für jede Kategorie eine Obergrenze fest, zum Beispiel einen halben Monatsbetrag. Was darüber hinausgeht, wird abgeschöpft.
 
-Falls Sie mit einer Budget-App arbeiten: Monee bietet laut eigener Website frei anlegbare Kategorien, monatliche Zusammenfassungen von Einnahmen und Ausgaben und einen Übertrag des Saldos in den nächsten Monat ([Monee](https://monee-app.com/de/)). Damit können Sie die Schwankungen Ihrer Kategorien nachvollziehen. Die Berechnung des Puffers bleibt aber Ihre eigene Entscheidung.
+Falls Sie mit einer Budget-App arbeiten: Monee bietet frei anlegbare Kategorien, monatliche Zusammenfassungen von Einnahmen und Ausgaben und einen Übertrag des Saldos in den nächsten Monat ([Monee](https://monee-app.com/de/)). Damit können Sie die Schwankungen Ihrer Kategorien nachvollziehen. Die Berechnung des Puffers bleibt aber Ihre eigene Entscheidung.
 
 ## Kategorie-Puffer ersetzen keinen Notgroschen
 

@@ -74,12 +74,12 @@ Si la réponse à la première question est non, l'application n'est pas faite p
 
 ## Exemple : ce que cela donne avec une application
 
-Pour illustrer la liste de contrôle en pratique, voici comment [Monee](https://monee-app.com/) se positionne d'après son propre site :
+Pour illustrer la liste de contrôle en pratique, voici comment [Monee](https://monee-app.com/) se positionne :
 
 - **Accès partagé :** vous pouvez inviter d'autres personnes à gérer des finances communes et créer des comptes séparés pour différentes personnes, différents objectifs ou projets.
-- **Mode de saisie :** l'application repose sur l'enregistrement manuel des revenus et des dépenses. Le site ne mentionne pas de connexion aux comptes bancaires.
+- **Mode de saisie :** l'application repose sur l'enregistrement manuel des revenus et des dépenses, sans connexion aux comptes bancaires.
 - **Confidentialité :** pas de publicité ni de suivi des données, aucune inscription requise, et verrouillage par Face ID, Touch ID ou code.
-- **Coût :** toutes les fonctionnalités sont présentées comme gratuites, sans abonnement ni achat intégré.
+- **Coût :** toutes les fonctionnalités sont gratuites, sans abonnement ni achat intégré.
 - **Appareils et devises :** l'application se synchronise entre iPhone, iPad et Mac, et elle est aussi [disponible sur Google Play](https://play.google.com/store/apps/details?id=app.monee) pour Android. Les comptes partagés fonctionnent également entre iPhone et Android, si bien qu'une famille équipée des deux types de téléphones peut gérer son budget ensemble. Toutes les devises peuvent être utilisées.
 
 D'autres applications obtiendront des résultats différents. L'essentiel est de soumettre chaque option aux cinq mêmes vérifications.

@@ -27,7 +27,7 @@ Si vous n'avez pas encore choisi d'application, tranchez d'abord deux questions.
 
 **Seul ou à plusieurs ?** Si vous partagez votre argent avec un ou une partenaire, votre famille ou des colocataires, vérifiez que l'application le permet avant d'y consacrer une semaine. Ce guide sur [le choix d'une application de budget familial](https://monee-app.com/fr/blog/application-de-budget-familial-comment-bien-la-choisir/) détaille les points à examiner.
 
-À titre d'exemple, Monee est une application à saisie manuelle. Son site indique qu'elle est gratuite, « sans abonnement, sans achats intégrés ». Elle ne nécessite aucune inscription, ne contient pas de publicité et fonctionne sur iPhone, iPad et Mac ([Monee](https://monee-app.com/)) ainsi que sur Android ([Google Play](https://play.google.com/store/apps/details?id=app.monee)). Les comptes partagés fonctionnent aussi entre iPhone et Android.
+À titre d'exemple, Monee est une application à saisie manuelle. Elle est gratuite, sans abonnement ni achats intégrés. Elle ne nécessite aucune inscription, ne contient pas de publicité et fonctionne sur iPhone, iPad et Mac ([Monee](https://monee-app.com/)) ainsi que sur Android ([Google Play](https://play.google.com/store/apps/details?id=app.monee)). Les comptes partagés fonctionnent aussi entre iPhone et Android.
 
 Une fois l'application installée :
 
@@ -91,7 +91,7 @@ Sautez cette journée si vous gérez votre argent seul. Profitez-en pour rattrap
 
 Si vous partagez des frais :
 
-1. **Invitez l'autre personne.** Monee permet d'« inviter d'autres personnes et de gérer des finances partagées », et son site le suggère pour les familles et les colocataires.
+1. **Invitez l'autre personne.** Monee permet d'inviter d'autres personnes et de gérer des finances partagées, ce qui convient bien aux familles et aux colocataires.
 2. **Mettez-vous d'accord sur ce qui est partagé.** Les courses et le loyer sont généralement simples. Un plat à emporter commandé par l'un de vous, ou un cadeau pour la famille de l'un des deux, l'est moins. Une règle rapide fixée maintenant évite les disputes plus tard. Cet [organigramme pour déterminer si une dépense est partagée ou personnelle](https://monee-app.com/fr/blog/comment-decider-si-une-depense-est-partagee-ou-personnelle-a-laide-dun-organigramme-simple/) peut vous aider.
 3. **Décidez qui note quoi.** La règle la plus simple : celui qui paie note la dépense.
 
@@ -121,7 +121,7 @@ Posez-vous ces questions :
 
 Ne fixez pas encore de budgets stricts. Un mois de données, comme le recommande le CFPB, offre une bien meilleure base pour définir des limites qu'une seule semaine. Vous pourrez ensuite utiliser un outil comme la [feuille de calcul budgétaire](https://www.consumerfinance.gov/archive/blog/budgeting-how-to-create-a-budget-and-stick-with-it/) du CFPB pour transformer votre suivi en budget opérationnel.
 
-Enfin, vérifiez que vous pouvez récupérer vos données. Une bonne application ne devrait pas retenir vos enregistrements prisonniers. Monee indique que vous pouvez « exporter vos données financières dès que vous en avez besoin ».
+Enfin, vérifiez que vous pouvez récupérer vos données. Une bonne application ne devrait pas retenir vos enregistrements prisonniers. Avec Monee, vous pouvez exporter vos données financières dès que vous en avez besoin.
 
 ## Les erreurs courantes de la première semaine
 

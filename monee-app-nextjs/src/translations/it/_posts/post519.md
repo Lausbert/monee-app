@@ -74,12 +74,12 @@ Se la risposta alla prima domanda è no, l'app non è quella giusta, per quanto 
 
 ## Esempio: come funziona con un'app
 
-Per mostrare come si applica in pratica la checklist, ecco come si comporta [Monee](https://monee-app.com/) secondo il suo stesso sito web:
+Per mostrare come si applica in pratica la checklist, ecco come si comporta [Monee](https://monee-app.com/):
 
 - **Accesso condiviso:** puoi invitare altre persone a gestire le finanze condivise e creare conti separati per persone, obiettivi o progetti diversi.
-- **Metodo di inserimento:** è pensata per registrare entrate e spese manualmente. Il sito non indica il collegamento ai conti bancari.
+- **Metodo di inserimento:** è pensata per registrare entrate e spese manualmente, senza collegare conti bancari.
 - **Privacy:** niente pubblicità né tracciamento dei dati, nessuna registrazione richiesta e blocco con Face ID, Touch ID o codice.
-- **Costo:** tutte le funzioni sono indicate come gratuite, senza abbonamenti né acquisti in-app.
+- **Costo:** tutte le funzioni sono gratuite, senza abbonamenti né acquisti in-app.
 - **Dispositivi e valute:** si sincronizza tra iPhone, iPad e Mac ed è anche [disponibile su Google Play](https://play.google.com/store/apps/details?id=app.monee) per Android. I conti condivisi funzionano anche tra iPhone e Android, quindi una famiglia con entrambi i tipi di telefono può gestire il budget insieme. Si può usare qualsiasi valuta.
 
 Altre app otterranno risultati diversi. Ciò che conta è sottoporre ogni opzione agli stessi cinque controlli.

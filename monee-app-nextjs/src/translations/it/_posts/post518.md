@@ -135,7 +135,7 @@ Fai il punto più o meno una volta a settimana. Non serve farlo più spesso.
 
 Registra quanto hai speso, confrontalo con il budget di quella fase e guarda dove stai sforando. Un'app per il budget aiuta se spendi in più di una valuta.
 
-Per esempio, [la scheda di Monee sull'App Store](https://apps.apple.com/us/app/-/id1617877213) indica che l'app supporta qualsiasi valuta. Puoi creare categorie personalizzate, impostare budget per una o più categorie su periodi di tempo diversi e riportare un avanzo o un disavanzo al periodo successivo. Sono funzioni che si adattano bene a un budget per anno sabbatico organizzato fase per fase. La scheda indica anche che l'app è gratuita e senza abbonamenti.
+Per esempio, [Monee](https://apps.apple.com/us/app/-/id1617877213) supporta qualsiasi valuta. Puoi creare categorie personalizzate, impostare budget per una o più categorie su periodi di tempo diversi e riportare un avanzo o un disavanzo al periodo successivo. Sono funzioni che si adattano bene a un budget per anno sabbatico organizzato fase per fase. Inoltre l'app è gratuita e senza abbonamenti.
 
 Se una fase continua a sforare, non devi colpevolizzarti. Scegli una categoria, come mangiare fuori o le attività, e fissa un tetto semplice per qualche settimana. Le idee di [come fare un anno di acquisti ridotti che riuscirai davvero a rispettare](https://monee-app.com/it/blog/come-creare-un-anno-lowbuy-che-riuscirai-davvero-a-mantenere/) funzionano altrettanto bene per un periodo più breve.
 

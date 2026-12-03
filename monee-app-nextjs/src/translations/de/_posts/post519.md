@@ -68,12 +68,12 @@ Die gemeinsame App bringt nichts, wenn ein Elternteil ein iPhone hat und der and
 
 ## Ein Beispiel: So schneidet Monee bei diesen Kriterien ab
 
-Monee ist eine Budget-App mit manueller Eingabe. Laut [Anbieter-Website](https://monee-app.com/de/) gilt Folgendes:
+[Monee](https://monee-app.com/de/) ist eine Budget-App mit manueller Eingabe. Das bietet sie:
 
 - **Gemeinsam nutzen:** Du kannst andere Personen einladen, um gemeinsam zu budgetieren. Die Daten werden zwischen den Geräten synchronisiert. Ausgaben lassen sich einzelnen Personen zuordnen und nach Personen filtern.
 - **Kein Kontozugriff:** Ausgaben werden von Hand eingetragen, ein Bankkonto wird nicht verbunden.
-- **Datenschutz:** Laut Anbieter gibt es keine Werbung und kein Tracking, und du musst dich nicht registrieren. Die App lässt sich mit Face ID, Touch ID oder einem Code sperren. Ein Datenexport ist möglich.
-- **Kosten:** Laut Anbieter ist die App kostenlos, ohne Abo und ohne In-App-Käufe.
+- **Datenschutz:** Es gibt keine Werbung und kein Tracking, und du musst dich nicht registrieren. Die App lässt sich mit Face ID, Touch ID oder einem Code sperren. Ein Datenexport ist möglich.
+- **Kosten:** Die App ist kostenlos, ohne Abo und ohne In-App-Käufe.
 - **Plattformen:** Die App gibt es für iPhone, iPad und Mac sowie für Android [bei Google Play](https://play.google.com/store/apps/details?id=app.monee). Gemeinsame Konten funktionieren auch zwischen iPhone und Android. Familien, in denen manche ein iPhone und andere ein Android-Handy nutzen, können also zusammen budgetieren.
 - **Weitere Funktionen:** Eigene Kategorien, wiederkehrende Buchungen, Monatsübersichten mit Diagrammen, alle Währungen, ein frei wählbarer Monatsbeginn (zum Beispiel ab dem Zahltag) und die Übertragung von Restbeträgen in den nächsten Monat.
 

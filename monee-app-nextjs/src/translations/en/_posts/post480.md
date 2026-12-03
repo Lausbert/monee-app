@@ -70,7 +70,7 @@ Sometimes, but don't count on it. Return policies are set by each store, and ret
 
 Keep score for a month. Count how many items made it onto your night list and how many you actually bought in the morning. The gap between the two is roughly what the rule saved you.
 
-To track what you *did* buy, a simple expense tracker helps. [Monee](https://monee-app.com/) lets you add a short note to each expense and create your own categories. You could tag purchases that came from your night list and compare them over time. According to its website, it's free, has no ads or tracking, and runs on iPhone, iPad, Mac, and Android.
+To track what you *did* buy, a simple expense tracker helps. [Monee](https://monee-app.com/) lets you add a short note to each expense and create your own categories. You could tag purchases that came from your night list and compare them over time. It's free, has no ads or tracking, and runs on iPhone, iPad, Mac, and Android.
 
 If you want to go further, try this [simple test to see whether shopping less often saves money](https://monee-app.com/blog/does-shopping-less-often-save-money-a-simple-test/). It pairs well with a morning rule.
 

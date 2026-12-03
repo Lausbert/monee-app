@@ -53,7 +53,7 @@ Wenn das Geld knapp ist, sagt ein Monatsbudget wenig darüber aus, wie viel du h
 - **Mittagessen für die ersten Wochen planen:** Die Kantine oder der Bäcker neben dem Büro kosten in der ersten Zeit oft mehr als gedacht.
 - **Kinderkosten vorher einplanen:** Ausflüge, Geld für die Klassenkasse oder Geburtstagsgeschenke kommen selten mit Vorwarnung. Leg dafür einen kleinen festen Betrag zur Seite.
 
-**Praktisch umsetzen:** In der Budget-App Monee kannst du laut [Anbieter](https://monee-app.com/de/) den Tag, an dem dein Finanzmonat beginnt, frei wählen und einen Restbetrag in den nächsten Monat mitnehmen. Du kannst deinen Monat also auf den neuen Zahltag umstellen, statt mit dem Kalendermonat zu rechnen. Wiederkehrende Einnahmen und Ausgaben lassen sich dort automatisch erfassen.
+**Praktisch umsetzen:** In der Budget-App [Monee](https://monee-app.com/de/) kannst du den Tag, an dem dein Finanzmonat beginnt, frei wählen und einen Restbetrag in den nächsten Monat mitnehmen. Du kannst deinen Monat also auf den neuen Zahltag umstellen, statt mit dem Kalendermonat zu rechnen. Wiederkehrende Einnahmen und Ausgaben lassen sich dort automatisch erfassen.
 
 ## Schritt 4: Zahlungstermine verschieben, bevor es eng wird
 

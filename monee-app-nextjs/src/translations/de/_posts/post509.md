@@ -88,7 +88,7 @@ Auch 20 € im Monat sind ein Anfang.
 
 ## Mach deinen Fortschritt sichtbar
 
-Motivation entsteht oft, wenn du siehst, dass sich etwas bewegt. Wenn du deine Finanzen mit einer App wie Monee im Blick behältst, kannst du laut Anbieter [eigene Konten für verschiedene Ziele oder Projekte anlegen](https://monee-app.com/de/) und Kategorien nach deinen Bedürfnissen erstellen. Dein verbleibendes Guthaben kannst du außerdem in den nächsten Monat übertragen. So siehst du genau, wie viel schon wieder in deiner Rücklage liegt.
+Motivation entsteht oft, wenn du siehst, dass sich etwas bewegt. Wenn du deine Finanzen mit einer App wie Monee im Blick behältst, kannst du [eigene Konten für verschiedene Ziele oder Projekte anlegen](https://monee-app.com/de/) und Kategorien nach deinen Bedürfnissen erstellen. Dein verbleibendes Guthaben kannst du außerdem in den nächsten Monat übertragen. So siehst du genau, wie viel schon wieder in deiner Rücklage liegt.
 
 Ein einfaches Notizbuch oder eine Tabelle funktioniert genauso. Wichtig ist nur, dass du regelmäßig draufschaust, zum Beispiel einmal im Monat nach dem Zahltag.
 

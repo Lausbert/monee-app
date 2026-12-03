@@ -18,7 +18,7 @@ Ausgaben-Apps arbeiten grob auf zwei Arten:
 
 Beide Wege sind in Ordnung. Wenn Sie vor allem verstehen wollen, *warum* das Geld weg ist, hilft die manuelle Erfassung oft mehr, weil Sie jede Ausgabe einmal bewusst ansehen. Das Prinzip dahinter erklärt der Beitrag [warum es sinnvoll ist, jede Ausgabe zu tracken](https://monee-app.com/de/blog/warum-es-2025-wichtig-ist-jede-ausgabe-zu-tracken/).
 
-Ein Beispiel für die manuelle Variante ist Monee. Laut Anbieter tippen Sie Betrag und Kategorie ein und fügen bei Bedarf eine Notiz hinzu. Ein Bankkonto wird nicht verbunden. Die App funktioniert ohne Registrierung, zeigt keine Werbung und verzichtet auf Tracking. Sie ist kostenlos und hat weder Abo noch In-App-Käufe. Verfügbar ist sie für iPhone, iPad und Mac ([Monee](https://monee-app.com/de/)) sowie für Android über [Google Play](https://play.google.com/store/apps/details?id=app.monee). Gemeinsame Konten funktionieren auch zwischen iPhone und Android. Wenn mehrere Personen mitmachen sollen, lohnt sich vorher ein Blick auf die [Auswahl einer Haushaltsbudget-App für die Familie](https://monee-app.com/de/blog/haushaltsbudget-app-fur-die-familie-richtig-auswahlen/).
+Ein Beispiel für die manuelle Variante ist Monee. Sie tippen Betrag und Kategorie ein und fügen bei Bedarf eine Notiz hinzu. Ein Bankkonto wird nicht verbunden. Die App funktioniert ohne Registrierung, zeigt keine Werbung und verzichtet auf Tracking. Sie ist kostenlos und hat weder Abo noch In-App-Käufe. Verfügbar ist sie für iPhone, iPad und Mac ([Monee](https://monee-app.com/de/)) sowie für Android über [Google Play](https://play.google.com/store/apps/details?id=app.monee). Gemeinsame Konten funktionieren auch zwischen iPhone und Android. Wenn mehrere Personen mitmachen sollen, lohnt sich vorher ein Blick auf die [Auswahl einer Haushaltsbudget-App für die Familie](https://monee-app.com/de/blog/haushaltsbudget-app-fur-die-familie-richtig-auswahlen/).
 
 ## Tag 1: Unterlagen sammeln und die App installieren
 
@@ -30,7 +30,7 @@ Legen Sie sich bereit:
 
 Diese Liste deckt sich mit der Empfehlung der Verbraucherzentrale ([Verbraucherzentrale](https://www.verbraucherzentrale.de/aktuelle-meldungen/geld-versicherungen/haushaltsbuch-ueberblick-behalten-und-geld-sparen-13357)). Installieren Sie die App und richten Sie direkt die Sperre ein, falls die App eine anbietet, zum Beispiel per Face ID, Touch ID oder Code. Finanzdaten sind sensibel, auch auf dem eigenen Handy.
 
-Prüfen Sie außerdem, ob sich der **Start Ihres Finanzmonats** einstellen lässt. Wer am 27. Gehalt bekommt, plant besser vom 27. bis zum 26. als vom 1. bis zum 31. Monee bietet diese Einstellung laut Anbieter an ([Monee](https://monee-app.com/de/)).
+Prüfen Sie außerdem, ob sich der **Start Ihres Finanzmonats** einstellen lässt. Wer am 27. Gehalt bekommt, plant besser vom 27. bis zum 26. als vom 1. bis zum 31. Monee bietet diese Einstellung an ([Monee](https://monee-app.com/de/)).
 
 ## Tag 2: Wenige Kategorien anlegen
 
@@ -51,7 +51,7 @@ Unterteilen können Sie später immer noch. Eine Unterkategorie ergibt erst Sinn
 
 Tragen Sie Ihre verlässlichen Einnahmen ein. Laut Verbraucherzentrale gehören dazu nur regelmäßige Beträge wie Lohn oder Kindergeld, nicht aber Geldgeschenke oder einmalige Boni ([Verbraucherzentrale](https://www.verbraucherzentrale.de/aktuelle-meldungen/geld-versicherungen/haushaltsbuch-ueberblick-behalten-und-geld-sparen-13357)).
 
-Danach folgen die Fixkosten. Legen Sie sie als **wiederkehrende Buchungen** an, wenn die App das kann (Monee kann es laut Anbieter). So müssen Sie Miete oder Handyvertrag nicht jeden Monat neu eintippen.
+Danach folgen die Fixkosten. Legen Sie sie als **wiederkehrende Buchungen** an, wenn die App das kann (Monee kann das). So müssen Sie Miete oder Handyvertrag nicht jeden Monat neu eintippen.
 
 Ein Sonderfall sind jährliche oder halbjährliche Zahlungen wie Kfz-Versicherung oder Kfz-Steuer. Die Verbraucherzentrale empfiehlt, diese Beträge auf einen Monatswert umzurechnen und als Rücklage einzuplanen ([Verbraucherzentrale](https://www.verbraucherzentrale.de/aktuelle-meldungen/geld-versicherungen/haushaltsbuch-ueberblick-behalten-und-geld-sparen-13357)). *Hypothetisches Beispiel:* Eine Versicherung kostet 360 € im Jahr. Dann planen Sie 30 € pro Monat dafür ein.
 
@@ -74,7 +74,7 @@ Wenn Sie mit Partner, Familie oder WG wirtschaften, klären Sie jetzt die Spielr
 - Welche Ausgaben gelten als gemeinsam, welche als persönlich?
 - Werden gemeinsame Kosten 50:50 geteilt oder nach Einkommen?
 
-Manche Apps erlauben es, andere Personen einzuladen und Ausgaben einzelnen Personen zuzuordnen. Monee bietet das laut Anbieter an ([Monee](https://monee-app.com/de/)). Bei Grenzfällen hilft das [Flussdiagramm für gemeinsame oder persönliche Ausgaben](https://monee-app.com/de/blog/so-entscheiden-sie-mit-einem-einfachen-flussdiagramm-ob-eine-ausgabe-gemeinsam-oder-personlich-ist/).
+Manche Apps erlauben es, andere Personen einzuladen und Ausgaben einzelnen Personen zuzuordnen. Monee bietet das an ([Monee](https://monee-app.com/de/)). Bei Grenzfällen hilft das [Flussdiagramm für gemeinsame oder persönliche Ausgaben](https://monee-app.com/de/blog/so-entscheiden-sie-mit-einem-einfachen-flussdiagramm-ob-eine-ausgabe-gemeinsam-oder-personlich-ist/).
 
 Wer allein wirtschaftet, nutzt diesen Tag, um Lücken nachzutragen. Fehlen Fixkosten? Gibt es Abos, die Sie vergessen haben?
 

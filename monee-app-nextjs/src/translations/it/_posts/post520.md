@@ -27,7 +27,7 @@ Se non hai ancora scelto un'app, rispondi prima a due domande.
 
 **Da solo o in condivisione?** Se condividi le spese con il partner, la famiglia o i coinquilini, assicurati che l'app lo supporti prima di dedicarle una settimana. Questa guida su [come scegliere un'app per il budget familiare](https://monee-app.com/it/blog/come-scegliere-unapp-per-il-budget-familiare/) spiega cosa cercare.
 
-Per riferimento, Monee è un'app a inserimento manuale. Il suo sito dichiara che è gratuita, "senza abbonamenti e senza acquisti in-app". Non richiede registrazione, non ha pubblicità e funziona su iPhone, iPad e Mac ([Monee](https://monee-app.com/)) oltre che su Android ([Google Play](https://play.google.com/store/apps/details?id=app.monee)). I conti condivisi funzionano anche tra iPhone e Android.
+Per riferimento, Monee è un'app a inserimento manuale. È gratuita, senza abbonamenti e senza acquisti in-app. Non richiede registrazione, non ha pubblicità e funziona su iPhone, iPad e Mac ([Monee](https://monee-app.com/)) oltre che su Android ([Google Play](https://play.google.com/store/apps/details?id=app.monee)). I conti condivisi funzionano anche tra iPhone e Android.
 
 Una volta installata l'app:
 
@@ -91,7 +91,7 @@ Salta questo giorno se gestisci il denaro da solo e usa il tempo per recuperare 
 
 Se condividi le spese:
 
-1. **Invita l'altra persona.** Monee ti permette di "invitare altre persone e gestire le finanze condivise", e il suo sito lo consiglia per famiglie e coinquilini.
+1. **Invita l'altra persona.** Monee ti permette di invitare altre persone e gestire le finanze condivise, una soluzione adatta a famiglie e coinquilini.
 2. **Stabilite cosa conta come spesa condivisa.** Spesa alimentare e affitto di solito sono facili. Il cibo da asporto ordinato da uno dei due, o un regalo per la famiglia di uno solo, è meno chiaro. Una regola veloce decisa adesso evita discussioni in futuro. Questo [diagramma di flusso per capire se una spesa è condivisa o personale](https://monee-app.com/it/blog/come-decidere-se-una-spesa-e-condivisa-o-personale-con-un-semplice-diagramma-di-flusso/) può aiutarti.
 3. **Stabilite chi registra cosa.** La regola più semplice: chi paga, registra.
 
@@ -121,7 +121,7 @@ Chiediti:
 
 Non fissare ancora budget rigidi. Un mese di dati, come raccomanda il CFPB, ti offre una base per i limiti molto migliore di una sola settimana. Potrai poi usare uno strumento come il [foglio di lavoro per il budget](https://www.consumerfinance.gov/archive/blog/budgeting-how-to-create-a-budget-and-stick-with-it/) del CFPB per trasformare il tuo monitoraggio in un budget funzionante.
 
-Infine, verifica di poter esportare i tuoi dati. Una buona app non dovrebbe tenere in ostaggio i tuoi registri. Monee afferma che puoi "esportare i tuoi dati finanziari ogni volta che ne hai bisogno".
+Infine, verifica di poter esportare i tuoi dati. Una buona app non dovrebbe tenere in ostaggio i tuoi registri. Con Monee puoi esportare i tuoi dati finanziari ogni volta che ne hai bisogno.
 
 ## Errori comuni della prima settimana
 

@@ -46,7 +46,7 @@ Eine Mannschaftskasse funktioniert nur, wenn jemand Buch führt. Bestimmt eine P
 - wie viel,
 - wofür.
 
-Dafür reicht eine geteilte Tabelle. Wer lieber eine App nutzt: Mit dem Haushaltsbuch Monee könnt ihr laut Anbieter [andere einladen und Finanzen gemeinsam verwalten](https://monee-app.com/de/), eigene Kategorien anlegen und Einträge nach beteiligten Personen filtern. Eine automatische Berechnung, wer wem wie viel schuldet, nennt die Website nicht. Den Ausgleich rechnet ihr also selbst aus, wie im folgenden Beispiel.
+Dafür reicht eine geteilte Tabelle. Wer lieber eine App nutzt: Mit dem Haushaltsbuch Monee könnt ihr [andere einladen und Finanzen gemeinsam verwalten](https://monee-app.com/de/), eigene Kategorien anlegen und Einträge nach beteiligten Personen filtern. Eine automatische Berechnung, wer wem wie viel schuldet, nennt die Website nicht. Den Ausgleich rechnet ihr also selbst aus, wie im folgenden Beispiel.
 
 ## Rechenbeispiel: So sieht eine faire Abrechnung aus
 

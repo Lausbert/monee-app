@@ -121,7 +121,7 @@ Ein Budget hilft dir nur, wenn du es unterwegs mit der Realität vergleichst. Da
 2. Vergleich sie mit dem Wochenbudget deiner aktuellen Etappe.
 3. Liegst du drüber? Dann pass gleich die nächste Woche an und nicht erst am Monatsende.
 
-Wenn du in mehreren Währungen zahlst, hilft dir eine App. Die Haushaltsbuch-App [Monee](https://monee-app.com/de/) funktioniert laut Anbieter so:
+Wenn du in mehreren Währungen zahlst, hilft dir eine App. Die Haushaltsbuch-App [Monee](https://monee-app.com/de/) funktioniert so:
 
 - Du kannst jede Währung nutzen.
 - Du legst deine Kategorien selbst an.

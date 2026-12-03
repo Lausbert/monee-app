@@ -87,7 +87,7 @@ Macht das Monatsgespräch zu etwas Angenehmem, mit Tee und ohne Vorwürfe. Es ge
 
 Ob Papier, Tabelle oder App: Das beste Werkzeug ist das, das alle tatsächlich benutzen. Ein gedrucktes Haushaltsbuch hat den Vorteil, dass keine sensiblen Daten online liegen. Digitale Lösungen machen es leichter, wenn mehrere Personen eintragen.
 
-Eine Möglichkeit ist die Haushaltsbuch-App **Monee**. Laut Anbieter ist sie kostenlos, ohne Abo, ohne In-App-Käufe, ohne Werbung und ohne Tracking. Mehrere Personen können gemeinsam Geld verwalten, was die App für Familien oder WGs eignet. Wiederkehrende Einnahmen und Ausgaben werden automatisch berücksichtigt. Es gibt keine Bankanbindung, alle Einträge macht ihr selbst ([Monee](https://monee-app.com/de/)). Ob das ein Vor- oder Nachteil ist, hängt von euch ab: Manuelles Eintragen kostet etwas Zeit, sorgt aber oft für ein bewussteres Gefühl beim Ausgeben.
+Eine Möglichkeit ist die Haushaltsbuch-App **Monee**. Sie ist kostenlos, ohne Abo, ohne In-App-Käufe, ohne Werbung und ohne Tracking. Mehrere Personen können gemeinsam Geld verwalten, was die App für Familien oder WGs eignet. Wiederkehrende Einnahmen und Ausgaben werden automatisch berücksichtigt. Es gibt keine Bankanbindung, alle Einträge macht ihr selbst ([Monee](https://monee-app.com/de/)). Ob das ein Vor- oder Nachteil ist, hängt von euch ab: Manuelles Eintragen kostet etwas Zeit, sorgt aber oft für ein bewussteres Gefühl beim Ausgeben.
 
 ## Wenn es mal nicht klappt
 

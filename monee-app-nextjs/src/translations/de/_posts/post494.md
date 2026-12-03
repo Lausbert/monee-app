@@ -93,7 +93,7 @@ Damit sich mehrere Wünsche nicht gegenseitig blockieren, kannst du eine [Kaufwa
 
 ## Fortschritt im Blick behalten
 
-Sparen fällt leichter, wenn du siehst, dass es vorangeht. In der Budget-App Monee kannst du laut Anbieter beliebig viele Konten anlegen, auch für einzelne Ziele oder Projekte. Wiederkehrende Einnahmen und Ausgaben werden automatisch erfasst, und den Starttag deines Finanzmonats legst du selbst fest ([Monee](https://monee-app.com/de/)). Ein eigenes Konto für deinen Wunschkauf zeigt dir also jederzeit den aktuellen Stand. Genauso gut funktioniert eine einfache Tabelle oder ein Unterkonto bei deiner Bank. Wichtig ist nur, dass du regelmäßig draufschaust.
+Sparen fällt leichter, wenn du siehst, dass es vorangeht. In der Budget-App Monee kannst du beliebig viele Konten anlegen, auch für einzelne Ziele oder Projekte. Wiederkehrende Einnahmen und Ausgaben werden automatisch erfasst, und den Starttag deines Finanzmonats legst du selbst fest ([Monee](https://monee-app.com/de/)). Ein eigenes Konto für deinen Wunschkauf zeigt dir also jederzeit den aktuellen Stand. Genauso gut funktioniert eine einfache Tabelle oder ein Unterkonto bei deiner Bank. Wichtig ist nur, dass du regelmäßig draufschaust.
 
 Bleibt am Monatsende etwas übrig, kannst du damit dein Ziel schneller erreichen. Mehr Ideen dazu findest du im Artikel [was du mit Geld tun kannst, das am Monatsende übrig ist](https://monee-app.com/de/blog/was-tun-mit-geld-das-am-monatsende-ubrig-ist/).
 

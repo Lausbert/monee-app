@@ -27,7 +27,7 @@ Se ainda não escolheu uma app, responda primeiro a duas perguntas.
 
 **Sozinho ou partilhado?** Se partilha dinheiro com um parceiro, a família ou colegas de casa, confirme que a app suporta essa funcionalidade antes de lhe dedicar uma semana. Este guia sobre [como escolher uma app de orçamento familiar](https://monee-app.com/pt/blog/como-escolher-uma-app-de-orcamento-familiar/) explica o que deve procurar.
 
-Para referência, a Monee é uma app de registo manual. O site indica que é gratuita, "sem subscrições, sem compras dentro da app". Não exige registo, não tem anúncios e funciona em iPhone, iPad e Mac ([Monee](https://monee-app.com/)), bem como em Android ([Google Play](https://play.google.com/store/apps/details?id=app.monee)). As contas partilhadas também funcionam entre iPhone e Android.
+Para referência, a Monee é uma app de registo manual. É gratuita, sem subscrições nem compras dentro da app. Não exige registo, não tem anúncios e funciona em iPhone, iPad e Mac ([Monee](https://monee-app.com/)), bem como em Android ([Google Play](https://play.google.com/store/apps/details?id=app.monee)). As contas partilhadas também funcionam entre iPhone e Android.
 
 Depois de instalar a app:
 
@@ -91,7 +91,7 @@ Salte este dia se gere o dinheiro sozinho. Aproveite o tempo para pôr em dia os
 
 Se partilha despesas:
 
-1. **Convide a outra pessoa.** A Monee permite "convidar outras pessoas e gerir finanças partilhadas", e o site sugere esta opção para famílias e colegas de casa.
+1. **Convide a outra pessoa.** A Monee permite convidar outras pessoas e gerir finanças partilhadas, o que é útil para famílias e colegas de casa.
 2. **Combinem o que conta como partilhado.** As compras de supermercado e a renda costumam ser fáceis. O take-away que só um de vocês pediu, ou um presente para a família de um dos dois, já é menos claro. Uma regra rápida definida agora evita discussões mais tarde. Este [fluxograma para decidir se uma despesa é partilhada ou pessoal](https://monee-app.com/pt/blog/como-decidir-se-uma-despesa-e-compartilhada-ou-pessoal-usando-um-fluxograma-simples/) pode ajudar.
 3. **Combinem quem regista o quê.** A regra mais simples: quem paga, regista.
 
@@ -121,7 +121,7 @@ Pergunte a si mesmo:
 
 Não defina ainda orçamentos rígidos. Um mês de dados, como recomenda o CFPB, dá-lhe uma base muito melhor para definir limites do que uma semana. Depois, pode usar algo como a [folha de orçamento](https://www.consumerfinance.gov/archive/blog/budgeting-how-to-create-a-budget-and-stick-with-it/) do CFPB para transformar o seu registo num orçamento funcional.
 
-Por fim, confirme que consegue exportar os seus dados. Uma boa app não deve prender os seus registos. A Monee diz que pode "exportar os seus dados financeiros sempre que precisar".
+Por fim, confirme que consegue exportar os seus dados. Uma boa app não deve prender os seus registos. Com a Monee, pode exportar os seus dados financeiros sempre que precisar.
 
 ## Erros comuns na primeira semana
 
