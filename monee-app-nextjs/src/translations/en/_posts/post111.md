@@ -76,6 +76,8 @@ Safety check (non‑negotiable for perishables):
 - Keep hot foods at or above 140°F.
 - Discard perishables after 2 hours at room temperature (sooner in heat).
 
+**Related:** [Is an Electric Blanket Cheaper Than Turning Up the Heat?](https://monee-app.com/blog/is-an-electric-blanket-cheaper-than-turning-up-the-heat/)
+
 How to score Nutrition (1–5):
 - 5 = Meets or exceeds NSLP‑style components, with low added sugars and mindful sodium.
 - 3 = Good components but gaps (e.g., lacks veg or uses sugary beverages).

@@ -17,7 +17,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/blog/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/"/>
@@ -75,7 +75,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/de/blog/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -133,7 +133,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/fr/blog/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -191,7 +191,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/es/blog/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -249,7 +249,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/pt/blog/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -307,7 +307,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/it/blog/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -365,7 +365,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/ru/blog/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -423,7 +423,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/hi/blog/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -6553,6 +6553,19 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/cose-la-garanzia-di-prezzo-5-controlli-prima-di-comprare/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/garantiya-luchshey-tseny-5-proverok-pered-pokupkoy/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/what-is-a-price-guarantee-5-checks-before-you-buy/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/blog/how-to-spot-hidden-water-leaks-before-they-raise-your-bill/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/versteckte-wasserlecks-erkennen-bevor-die-rechnung-steigt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/fuites-deau-cachees-comment-les-reperer-avant-la-facture/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/fugas-de-agua-ocultas-como-detectarlas-antes-de-pagar-mas/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/fugas-de-agua-ocultas-como-deteta-las-antes-da-fatura/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/perdite-dacqua-nascoste-come-trovarle-prima-che-costino/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/skrytye-utechki-vody-kak-nayti-ih-do-rosta-schetov/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-spot-hidden-water-leaks-before-they-raise-your-bill/"/>
   </url>
   <url>
     <loc>https://monee-app.com/blog/how-to-budget-when-paydays-dont-match-your-rent/</loc>
@@ -13203,6 +13216,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/what-is-a-price-guarantee-5-checks-before-you-buy/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/de/blog/versteckte-wasserlecks-erkennen-bevor-die-rechnung-steigt/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-spot-hidden-water-leaks-before-they-raise-your-bill/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/fuites-deau-cachees-comment-les-reperer-avant-la-facture/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/fugas-de-agua-ocultas-como-detectarlas-antes-de-pagar-mas/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/fugas-de-agua-ocultas-como-deteta-las-antes-da-fatura/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/perdite-dacqua-nascoste-come-trovarle-prima-che-costino/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/skrytye-utechki-vody-kak-nayti-ih-do-rosta-schetov/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-spot-hidden-water-leaks-before-they-raise-your-bill/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/de/blog/so-budgetierst-du-wenn-zahltage-nicht-zu-deiner-miete-passen/</loc>
     <lastmod>2025-10-04</lastmod>
     <changefreq>monthly</changefreq>
@@ -19842,6 +19868,19 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/cose-la-garanzia-di-prezzo-5-controlli-prima-di-comprare/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/garantiya-luchshey-tseny-5-proverok-pered-pokupkoy/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/what-is-a-price-guarantee-5-checks-before-you-buy/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/fr/blog/fuites-deau-cachees-comment-les-reperer-avant-la-facture/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-spot-hidden-water-leaks-before-they-raise-your-bill/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/versteckte-wasserlecks-erkennen-bevor-die-rechnung-steigt/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/fugas-de-agua-ocultas-como-detectarlas-antes-de-pagar-mas/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/fugas-de-agua-ocultas-como-deteta-las-antes-da-fatura/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/perdite-dacqua-nascoste-come-trovarle-prima-che-costino/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/skrytye-utechki-vody-kak-nayti-ih-do-rosta-schetov/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-spot-hidden-water-leaks-before-they-raise-your-bill/"/>
   </url>
   <url>
     <loc>https://monee-app.com/fr/blog/comment-budgeter-quand-les-jours-de-paie-ne-coincident-pas-avec-le-loyer/</loc>
@@ -26485,6 +26524,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/what-is-a-price-guarantee-5-checks-before-you-buy/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/es/blog/fugas-de-agua-ocultas-como-detectarlas-antes-de-pagar-mas/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-spot-hidden-water-leaks-before-they-raise-your-bill/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/versteckte-wasserlecks-erkennen-bevor-die-rechnung-steigt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/fuites-deau-cachees-comment-les-reperer-avant-la-facture/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/fugas-de-agua-ocultas-como-deteta-las-antes-da-fatura/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/perdite-dacqua-nascoste-come-trovarle-prima-che-costino/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/skrytye-utechki-vody-kak-nayti-ih-do-rosta-schetov/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-spot-hidden-water-leaks-before-they-raise-your-bill/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/es/blog/como-presupuestar-cuando-los-dias-de-pago-no-coinciden-con-tu-alquiler/</loc>
     <lastmod>2025-10-04</lastmod>
     <changefreq>monthly</changefreq>
@@ -33124,6 +33176,19 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/cose-la-garanzia-di-prezzo-5-controlli-prima-di-comprare/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/garantiya-luchshey-tseny-5-proverok-pered-pokupkoy/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/what-is-a-price-guarantee-5-checks-before-you-buy/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/pt/blog/fugas-de-agua-ocultas-como-deteta-las-antes-da-fatura/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-spot-hidden-water-leaks-before-they-raise-your-bill/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/versteckte-wasserlecks-erkennen-bevor-die-rechnung-steigt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/fuites-deau-cachees-comment-les-reperer-avant-la-facture/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/fugas-de-agua-ocultas-como-detectarlas-antes-de-pagar-mas/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/perdite-dacqua-nascoste-come-trovarle-prima-che-costino/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/skrytye-utechki-vody-kak-nayti-ih-do-rosta-schetov/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-spot-hidden-water-leaks-before-they-raise-your-bill/"/>
   </url>
   <url>
     <loc>https://monee-app.com/pt/blog/como-orcamentar-quando-os-dias-de-pagamento-nao-acompanham-a-renda/</loc>
@@ -39767,6 +39832,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/what-is-a-price-guarantee-5-checks-before-you-buy/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/it/blog/perdite-dacqua-nascoste-come-trovarle-prima-che-costino/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-spot-hidden-water-leaks-before-they-raise-your-bill/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/versteckte-wasserlecks-erkennen-bevor-die-rechnung-steigt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/fuites-deau-cachees-comment-les-reperer-avant-la-facture/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/fugas-de-agua-ocultas-como-detectarlas-antes-de-pagar-mas/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/fugas-de-agua-ocultas-como-deteta-las-antes-da-fatura/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/skrytye-utechki-vody-kak-nayti-ih-do-rosta-schetov/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-spot-hidden-water-leaks-before-they-raise-your-bill/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/it/blog/come-fare-budget-quando-i-giorni-di-paga-non-coincidono-con-laffitto/</loc>
     <lastmod>2025-10-04</lastmod>
     <changefreq>monthly</changefreq>
@@ -46408,6 +46486,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/what-is-a-price-guarantee-5-checks-before-you-buy/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/ru/blog/skrytye-utechki-vody-kak-nayti-ih-do-rosta-schetov/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-spot-hidden-water-leaks-before-they-raise-your-bill/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/versteckte-wasserlecks-erkennen-bevor-die-rechnung-steigt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/fuites-deau-cachees-comment-les-reperer-avant-la-facture/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/fugas-de-agua-ocultas-como-detectarlas-antes-de-pagar-mas/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/fugas-de-agua-ocultas-como-deteta-las-antes-da-fatura/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/perdite-dacqua-nascoste-come-trovarle-prima-che-costino/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-spot-hidden-water-leaks-before-they-raise-your-bill/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/ru/blog/kak-planirovat-byudzhet-esli-dni-zarplaty-ne-sovpadayut-so-srokom-arendy/</loc>
     <lastmod>2025-10-04</lastmod>
     <changefreq>monthly</changefreq>
@@ -53036,6 +53127,19 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/o-que-e-garantia-de-preco-5-cuidados-antes-de-comprar/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/cose-la-garanzia-di-prezzo-5-controlli-prima-di-comprare/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/garantiya-luchshey-tseny-5-proverok-pered-pokupkoy/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/hi/blog/how-to-spot-hidden-water-leaks-before-they-raise-your-bill/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-spot-hidden-water-leaks-before-they-raise-your-bill/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/versteckte-wasserlecks-erkennen-bevor-die-rechnung-steigt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/fuites-deau-cachees-comment-les-reperer-avant-la-facture/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/fugas-de-agua-ocultas-como-detectarlas-antes-de-pagar-mas/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/fugas-de-agua-ocultas-como-deteta-las-antes-da-fatura/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/perdite-dacqua-nascoste-come-trovarle-prima-che-costino/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/skrytye-utechki-vody-kak-nayti-ih-do-rosta-schetov/"/>
   </url>
   <url>
     <loc>https://monee-app.com/hi/blog/how-to-budget-when-paydays-dont-match-your-rent/</loc>

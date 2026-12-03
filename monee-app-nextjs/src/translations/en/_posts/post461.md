@@ -68,6 +68,8 @@ If you normally buy whole wheat or bakery bread, you'll save more per loaf and b
 
 **Could you just use your oven?** Yes, and you'd skip the machine cost completely. But a UK Energy Saving Trust estimate from 2008 put an electric oven at about 1.6 kWh per bake, compared with roughly 0.36 kWh for a bread machine ([Real Bread Campaign](https://www.sustainweb.org/realbread/bread_machines/)). You'd also be kneading by hand.
 
+**Related:** [Is an Electric Blanket Cheaper Than Turning Up the Heat?](https://monee-app.com/blog/is-an-electric-blanket-cheaper-than-turning-up-the-heat/)
+
 **What about extras?** Replacement paddles or pans and specialty flours all add to the cost. Fancy mix-ins like seeds, nuts, or cheese can push a loaf's cost close to the store price.
 
 ## So, should you buy one?

@@ -33,6 +33,8 @@ That means:
 
 Your rate could be much higher or lower than that. Check your electric bill for the price per kWh where you live. In New England and Hawaii, for example, rates run well above the national average.
 
+**Related:** [Is an Electric Blanket Cheaper Than Turning Up the Heat?](https://monee-app.com/blog/is-an-electric-blanket-cheaper-than-turning-up-the-heat/)
+
 ## Slow cooker vs. oven: the energy comparison
 
 Ovens use much more power. A table from Seattle City Light lists an [electric oven at 350°F using about 2 kWh per hour](https://seattle.gov/light/recipe/flipbook2017/inc/html/3.html).
