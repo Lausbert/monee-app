@@ -80,7 +80,7 @@ To show how the checklist works in practice, here's how [Monee](https://monee-ap
 - **Entry method:** It's built around logging income and expenses yourself. The site doesn't list bank account linking.
 - **Privacy:** No ads and no data tracking, no sign-up required, and Face ID, Touch ID or passcode lock.
 - **Cost:** All features are listed as free, with no subscriptions or in-app purchases.
-- **Devices and currencies:** It syncs across iPhone, iPad and Mac, and Android is marked as coming soon on Google Play. Any currency can be used.
+- **Devices and currencies:** It syncs across iPhone, iPad and Mac, and it's also [available on Google Play](https://play.google.com/store/apps/details?id=app.monee) for Android. Shared accounts work between iPhone and Android too, so a family with both kinds of phones can budget together. Any currency can be used.
 
 Other apps will score differently. What matters is putting every option through the same five checks.
 

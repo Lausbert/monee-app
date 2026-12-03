@@ -80,7 +80,7 @@ Pour illustrer la liste de contrôle en pratique, voici comment [Monee](https://
 - **Mode de saisie :** l'application repose sur l'enregistrement manuel des revenus et des dépenses. Le site ne mentionne pas de connexion aux comptes bancaires.
 - **Confidentialité :** pas de publicité ni de suivi des données, aucune inscription requise, et verrouillage par Face ID, Touch ID ou code.
 - **Coût :** toutes les fonctionnalités sont présentées comme gratuites, sans abonnement ni achat intégré.
-- **Appareils et devises :** l'application se synchronise entre iPhone, iPad et Mac, et la version Android est annoncée comme bientôt disponible sur Google Play. Toutes les devises peuvent être utilisées.
+- **Appareils et devises :** l'application se synchronise entre iPhone, iPad et Mac, et elle est aussi [disponible sur Google Play](https://play.google.com/store/apps/details?id=app.monee) pour Android. Les comptes partagés fonctionnent également entre iPhone et Android, si bien qu'une famille équipée des deux types de téléphones peut gérer son budget ensemble. Toutes les devises peuvent être utilisées.
 
 D'autres applications obtiendront des résultats différents. L'essentiel est de soumettre chaque option aux cinq mêmes vérifications.
 

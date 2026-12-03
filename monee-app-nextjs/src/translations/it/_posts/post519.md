@@ -80,7 +80,7 @@ Per mostrare come si applica in pratica la checklist, ecco come si comporta [Mon
 - **Metodo di inserimento:** è pensata per registrare entrate e spese manualmente. Il sito non indica il collegamento ai conti bancari.
 - **Privacy:** niente pubblicità né tracciamento dei dati, nessuna registrazione richiesta e blocco con Face ID, Touch ID o codice.
 - **Costo:** tutte le funzioni sono indicate come gratuite, senza abbonamenti né acquisti in-app.
-- **Dispositivi e valute:** si sincronizza tra iPhone, iPad e Mac, e la versione Android è indicata come in arrivo su Google Play. Si può usare qualsiasi valuta.
+- **Dispositivi e valute:** si sincronizza tra iPhone, iPad e Mac ed è anche [disponibile su Google Play](https://play.google.com/store/apps/details?id=app.monee) per Android. I conti condivisi funzionano anche tra iPhone e Android, quindi una famiglia con entrambi i tipi di telefono può gestire il budget insieme. Si può usare qualsiasi valuta.
 
 Altre app otterranno risultati diversi. Ciò che conta è sottoporre ogni opzione agli stessi cinque controlli.
 

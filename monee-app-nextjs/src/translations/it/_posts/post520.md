@@ -27,7 +27,7 @@ Se non hai ancora scelto un'app, rispondi prima a due domande.
 
 **Da solo o in condivisione?** Se condividi le spese con il partner, la famiglia o i coinquilini, assicurati che l'app lo supporti prima di dedicarle una settimana. Questa guida su [come scegliere un'app per il budget familiare](https://monee-app.com/it/blog/come-scegliere-unapp-per-il-budget-familiare/) spiega cosa cercare.
 
-Per riferimento, Monee è un'app a inserimento manuale. Il suo sito dichiara che è gratuita, "senza abbonamenti e senza acquisti in-app". Non richiede registrazione, non ha pubblicità e funziona su iPhone, iPad e Mac, mentre Android è indicato come "in arrivo" ([Monee](https://monee-app.com/)).
+Per riferimento, Monee è un'app a inserimento manuale. Il suo sito dichiara che è gratuita, "senza abbonamenti e senza acquisti in-app". Non richiede registrazione, non ha pubblicità e funziona su iPhone, iPad e Mac ([Monee](https://monee-app.com/)) oltre che su Android ([Google Play](https://play.google.com/store/apps/details?id=app.monee)). Secondo Monee, i conti condivisi funzionano anche tra iPhone e Android.
 
 Una volta installata l'app:
 

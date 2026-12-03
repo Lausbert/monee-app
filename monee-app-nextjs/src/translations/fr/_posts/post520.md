@@ -27,7 +27,7 @@ Si vous n'avez pas encore choisi d'application, tranchez d'abord deux questions.
 
 **Seul ou à plusieurs ?** Si vous partagez votre argent avec un ou une partenaire, votre famille ou des colocataires, vérifiez que l'application le permet avant d'y consacrer une semaine. Ce guide sur [le choix d'une application de budget familial](https://monee-app.com/fr/blog/application-de-budget-familial-comment-bien-la-choisir/) détaille les points à examiner.
 
-À titre d'exemple, Monee est une application à saisie manuelle. Son site indique qu'elle est gratuite, « sans abonnement, sans achats intégrés ». Elle ne nécessite aucune inscription, ne contient pas de publicité et fonctionne sur iPhone, iPad et Mac, la version Android étant annoncée comme « bientôt disponible » ([Monee](https://monee-app.com/)).
+À titre d'exemple, Monee est une application à saisie manuelle. Son site indique qu'elle est gratuite, « sans abonnement, sans achats intégrés ». Elle ne nécessite aucune inscription, ne contient pas de publicité et fonctionne sur iPhone, iPad et Mac ([Monee](https://monee-app.com/)) ainsi que sur Android ([Google Play](https://play.google.com/store/apps/details?id=app.monee)). Selon Monee, les comptes partagés fonctionnent aussi entre iPhone et Android.
 
 Une fois l'application installée :
 

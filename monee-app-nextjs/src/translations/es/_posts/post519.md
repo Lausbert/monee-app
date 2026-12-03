@@ -80,7 +80,7 @@ Para mostrar cómo funciona la lista de comprobación en la práctica, así sale
 - **Método de registro:** Está pensada para que registres tú mismo los ingresos y los gastos. El sitio no menciona la vinculación con cuentas bancarias.
 - **Privacidad:** Sin anuncios ni rastreo de datos, sin necesidad de registrarse, y con bloqueo mediante Face ID, Touch ID o código.
 - **Costo:** Todas las funciones figuran como gratuitas, sin suscripciones ni compras dentro de la app.
-- **Dispositivos y monedas:** Se sincroniza entre iPhone, iPad y Mac, y la versión para Android aparece como próximamente en Google Play. Se puede usar cualquier moneda.
+- **Dispositivos y monedas:** Se sincroniza entre iPhone, iPad y Mac, y también está [disponible en Google Play](https://play.google.com/store/apps/details?id=app.monee) para Android. Las cuentas compartidas también funcionan entre iPhone y Android, así que una familia con ambos tipos de teléfono puede llevar el presupuesto en común. Se puede usar cualquier moneda.
 
 Otras apps obtendrán resultados distintos. Lo importante es someter todas las opciones a las mismas cinco comprobaciones.
 

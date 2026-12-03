@@ -73,7 +73,7 @@ Most people forget to log because it feels like a chore. Here's how to make it s
 - **Keep categories simple.** "Food," "Transport," "Fun," and "Other" are enough to start with.
 - **Use a short note instead of a full description.** "Coffee w/ Sam" is enough.
 
-A manual tracker can help here because cash never appears in a bank feed anyway. With [Monee](https://monee-app.com/), for example, you type an amount, pick a category, and add an optional note. Monee works without linking a bank account, which is why it's [a simpler way to track spending](https://monee-app.com/blog/track-spending-without-linking-your-bank-a-simpler-way-with-monee/), and you can re-categorize entries later. That's useful when you finally remember what that "unaccounted" $45 was. According to Monee's site, it runs on iPhone, iPad, and Mac, supports any currency, and has an Android version listed as coming soon.
+A manual tracker can help here because cash never appears in a bank feed anyway. With [Monee](https://monee-app.com/), for example, you type an amount, pick a category, and add an optional note. Monee works without linking a bank account, which is why it's [a simpler way to track spending](https://monee-app.com/blog/track-spending-without-linking-your-bank-a-simpler-way-with-monee/), and you can re-categorize entries later. That's useful when you finally remember what that "unaccounted" $45 was. According to Monee's site, it runs on iPhone, iPad, and Mac and supports any currency, and it's also [available for Android on Google Play](https://play.google.com/store/apps/details?id=app.monee).
 
 ## Step 5: Do a weekly five-minute check
 

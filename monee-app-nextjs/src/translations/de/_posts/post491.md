@@ -68,7 +68,7 @@ Ein bestimmtes Fach im Portemonnaie, in das *alle* Bons kommen. Beim Wochen-Chec
 
 ### Direkt nach dem Bezahlen eintragen, aber schnell
 
-Je weniger Schritte das Eintragen braucht, desto eher machst du es. In Apps wie [Monee](https://monee-app.com/de/) gibst du laut Anbieter Betrag und Kategorie ein, auf Wunsch noch eine Notiz, und bist in Sekunden fertig. Eine Bankverbindung braucht es dafür nicht, was für Bargeld ohnehin keine Rolle spielt. Mehr dazu findest du unter [Ausgaben verfolgen, ohne die Bank zu verknüpfen](https://monee-app.com/de/blog/ausgaben-verfolgen-ohne-die-bank-zu-verknupfen-ein-einfacherer-weg-mit-monee/). Laut Website ist Monee kostenlos und derzeit für iPhone, iPad und Mac erhältlich, eine Android-Version ist angekündigt.
+Je weniger Schritte das Eintragen braucht, desto eher machst du es. In Apps wie [Monee](https://monee-app.com/de/) gibst du laut Anbieter Betrag und Kategorie ein, auf Wunsch noch eine Notiz, und bist in Sekunden fertig. Eine Bankverbindung braucht es dafür nicht, was für Bargeld ohnehin keine Rolle spielt. Mehr dazu findest du unter [Ausgaben verfolgen, ohne die Bank zu verknüpfen](https://monee-app.com/de/blog/ausgaben-verfolgen-ohne-die-bank-zu-verknupfen-ein-einfacherer-weg-mit-monee/). Laut Website ist Monee kostenlos und für iPhone, iPad und Mac erhältlich. Für Android gibt es die App [bei Google Play](https://play.google.com/store/apps/details?id=app.monee).
 
 ### Bargeld vorab verplanen
 

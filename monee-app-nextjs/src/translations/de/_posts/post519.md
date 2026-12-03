@@ -74,7 +74,7 @@ Monee ist eine Budget-App mit manueller Eingabe. Laut [Anbieter-Website](https:/
 - **Kein Kontozugriff:** Ausgaben werden von Hand eingetragen, ein Bankkonto wird nicht verbunden.
 - **Datenschutz:** Laut Anbieter gibt es keine Werbung und kein Tracking, und du musst dich nicht registrieren. Die App lässt sich mit Face ID, Touch ID oder einem Code sperren. Ein Datenexport ist möglich.
 - **Kosten:** Laut Anbieter ist die App kostenlos, ohne Abo und ohne In-App-Käufe.
-- **Plattformen:** Die App gibt es für iPhone, iPad und Mac. Die Android-Version ist als „demnächst“ angekündigt. Für Familien mit Android-Handys ist das derzeit eine Einschränkung.
+- **Plattformen:** Die App gibt es für iPhone, iPad und Mac sowie für Android [bei Google Play](https://play.google.com/store/apps/details?id=app.monee). Gemeinsame Konten funktionieren auch zwischen iPhone und Android. Familien, in denen manche ein iPhone und andere ein Android-Handy nutzen, können also zusammen budgetieren.
 - **Weitere Funktionen:** Eigene Kategorien, wiederkehrende Buchungen, Monatsübersichten mit Diagrammen, alle Währungen, ein frei wählbarer Monatsbeginn (zum Beispiel ab dem Zahltag) und die Übertragung von Restbeträgen in den nächsten Monat.
 
 ## Teste die App im Alltag, bevor du dich festlegst
