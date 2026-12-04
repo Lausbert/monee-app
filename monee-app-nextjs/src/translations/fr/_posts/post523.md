@@ -85,6 +85,8 @@ Beaucoup de réparations se font facilement soi-même, comme remplacer un clapet
 
 Avant de prendre rendez-vous, demandez un devis écrit et ce qu'il comprend, pour éviter les surprises sur la facture finale. Les conseils de [comment repérer et éviter les frais cachés avant de payer](https://monee-app.com/fr/blog/comment-reperer-et-eviter-les-frais-abusifs-avant-de-payer/) s'appliquent aussi aux devis de réparation.
 
+**À lire aussi :** [Que dire si une facture dépasse le devis](https://monee-app.com/fr/blog/que-dire-si-une-facture-depasse-le-devis/)
+
 ## Si une fuite a déjà fait grimper la facture
 
 Si vous découvrez une fuite après avoir reçu une grosse facture, contactez votre service des eaux. Certains distributeurs, notamment aux États-Unis, accordent un ajustement ponctuel ou un avoir pour fuite sur présentation d'une preuve de réparation, comme une facture de plombier ou un ticket de magasin de bricolage. Les règles varient beaucoup selon le distributeur et le pays : renseignez-vous sur ce que propose le vôtre.
