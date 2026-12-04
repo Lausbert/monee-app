@@ -86,7 +86,6 @@ Other apps will score differently. What matters is putting every option through 
 
 ## Red flags to watch for
 
-- A free app with no clear explanation of how it makes money
 - Asking for permissions it doesn't need, such as contacts or location, for basic budgeting
 - Sharing a budget with your partner only on a paid tier
 - No way to export your data

@@ -86,7 +86,6 @@ Otras apps obtendrán resultados distintos. Lo importante es someter todas las o
 
 ## Señales de alerta
 
-- Una app gratuita que no explica claramente cómo gana dinero
 - Que pida permisos que no necesita para un presupuesto básico, como los contactos o la ubicación
 - Que solo permita compartir el presupuesto con tu pareja en un plan de pago
 - Que no haya forma de exportar tus datos

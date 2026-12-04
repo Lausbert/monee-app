@@ -86,7 +86,6 @@ Altre app otterranno risultati diversi. Ciò che conta è sottoporre ogni opzion
 
 ## Campanelli d'allarme
 
-- Un'app gratuita senza una spiegazione chiara di come guadagna
 - Richiesta di autorizzazioni non necessarie per un budget di base, come contatti o posizione
 - Condivisione del budget con il partner solo nel piano a pagamento
 - Nessun modo di esportare i tuoi dati

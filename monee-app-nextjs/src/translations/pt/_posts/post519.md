@@ -86,7 +86,6 @@ Outras apps terão resultados diferentes. O que importa é submeter todas as op�
 
 ## Sinais de alerta
 
-- Uma app gratuita sem uma explicação clara de como ganha dinheiro
 - Pedidos de permissões de que não precisa para um orçamento básico, como contactos ou localização
 - Partilha do orçamento com o parceiro apenas num plano pago
 - Nenhuma forma de exportar os seus dados

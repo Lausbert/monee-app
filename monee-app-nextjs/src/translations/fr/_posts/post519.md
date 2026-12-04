@@ -86,7 +86,6 @@ D'autres applications obtiendront des résultats différents. L'essentiel est de
 
 ## Signaux d'alerte à surveiller
 
-- Une application gratuite sans explication claire sur sa façon de gagner de l'argent
 - Des demandes d'autorisations inutiles pour un simple budget, comme l'accès aux contacts ou à la localisation
 - Un partage du budget avec votre partenaire réservé à une formule payante
 - Aucun moyen d'exporter vos données
