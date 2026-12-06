@@ -17,6 +17,8 @@ Most birthday-bill tension comes from people having different ideas about this o
 
 The Emily Post Institute [draws a clear line](https://emilypost.com/advice/group-restaurant-invitations) between hosting and coordinating. "Once you issue an invitation, you are the host, which means you are paying, even at a restaurant." If you're only organizing, you need to "make it clear that you are the coordinator, not the host." A casual "want to meet us at the Italian place Friday?" signals that people pay their own way. "We're hosting a dinner for Sam" signals that dinner is on you.
 
+**Related:** [How Much Should You Spend on a Dinner Party Host Gift?](https://monee-app.com/blog/how-much-should-you-spend-on-a-dinner-party-host-gift/)
+
 Here's how the common setups usually play out:
 
 | Situation | Who usually pays |

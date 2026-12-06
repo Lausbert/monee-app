@@ -1,72 +1,79 @@
 ---
 title: "How Much Should I Spend on Hobbies? A Simple Cap"
-excerpt: "A simple way to set a hobby spending cap without guilt, stress, or complicated budgeting. If hobbies help you feel like yourself, this gentle rule can keep them fun and financially calm."
-keywords: "hobby budget, spending on hobbies, simple budget cap, fun money, guilt-free spending, personal finance habits, emotional spending, hobby expenses"
+excerpt: "How much should you spend on hobbies? Here's a simple cap built from money you actually have left over, plus what Americans spend on average and how to handle big hobby purchases."
+keywords: "how much to spend on hobbies, hobby budget, spending money on hobbies, average cost of hobbies, hobby spending per year, fun money cap, guilt-free spending"
+seoTitle: "How Much to Spend on Hobbies: A Simple Cap (2026)"
+metaDescription: "How much to spend on hobbies? Start with a slice of your leftover money after essentials and savings. See average hobby costs and set a monthly cap."
+modified: "2026-12-06"
 ---
-That little rush of wanting something for your hobby can turn into guilt so fast, and a simple cap helps more than a perfect budget ever will.
+**Short answer:** spend on hobbies only from money that's left after your essentials, bills, debt payments and savings are covered. Then give your hobbies a fixed slice of that leftover money each month. A common starting point is a quarter to a third of it. Many people end up somewhere around 5–10% of take-home pay. That range is a rule of thumb, not an official standard. The right cap is one you can spend in full without the rest of the month feeling tight. It also shouldn't be so strict that you ignore it.
 
-If you're wondering how much you should spend on hobbies, here's the short answer: set a cap you can enjoy without feeling stressed about it later. Not a cap based on what other people spend. Not a cap based on who you wish you were. Just a small, steady amount or percentage that still lets your future self breathe. The best hobby budget is the one that keeps joy in your life without creating that awful pit in your stomach afterward.
+For reference, Americans in one 2024 survey said they spend about **$98 a month on their favorite hobby**. That's roughly $1,176 a year ([Self Financial](https://self.inc/info/spend-favorite-hobbies)). The figures below can help you see where you stand. Your own cap should still come from your own numbers, not from what other people spend.
 
-I had to learn this the hard way.
+## How much do people spend on hobbies?
 
-There were times when I told myself I "deserved" one more thing because life felt heavy and I needed something nice to look forward to. And honestly, sometimes that was true. Hobbies can be grounding. They can pull you back into yourself when everything feels like work, chores, and stress.
+No official statistic tracks "hobby spending" alone. The two most useful data points are a survey of hobby spending and the U.S. government's broader entertainment figures.
 
-But the problem was never the hobby.
+**Spending on a favorite hobby (U.S. survey).** Self Financial surveyed 1,059 U.S. adults in October 2024. It's a company survey, not government data ([Self Financial](https://self.inc/info/spend-favorite-hobbies)). Key findings:
 
-It was the spiral after. The second-guessing. Avoiding my bank app. Telling myself I'd be more careful next month. That kind of spending doesn't feel fun for long.
+- Average spend on a favorite hobby: **$98 per month**
+- Most common range: **$50–$100 per month** (36.5% of respondents)
+- About **one in four** spend more than $100 a month
+- 18% spend under $20 a month
+- **59.3%** said they find it hard to afford their favorite hobby. That figure was 69.8% among people earning $10,001–$25,000 and 21.3% among people earning over $100,000.
 
-What helped me was making hobbies their own lane.
+Average monthly spend by hobby in the same survey:
 
-Not mixed in with groceries. Not hidden in random card charges. Just a simple cap: a set amount of my flexible money that was allowed to go toward books, craft supplies, classes, gaming, plants, whatever that season of life looked like. Once I had that cap, I stopped asking, "Can I justify this?" and started asking, "Does this fit inside the space I already gave myself?"
+| Hobby | Average per month | Roughly per year* |
+|---|---|---|
+| Making music | $174 | $2,088 |
+| Cars/vehicles | $171 | $2,052 |
+| Traveling | $143 | $1,716 |
+| Video gaming | $70 | $840 |
+| Reading | $66 | $792 |
+| Gardening and plants | $65 | $780 |
 
-That question feels so much calmer.
+*Annual figures are the monthly averages × 12 (our calculation).
 
-A good hobby cap should do three things.
+**Household entertainment spending (U.S. government data).** The U.S. Bureau of Labor Statistics' Consumer Expenditure Survey shows average households spent **$4,084 on entertainment in 2025**, or about $340 a month. That was up from $3,609 in 2024. BLS notes the change was not statistically significant ([BLS, October 29, 2026](https://www.bls.gov/news.release/cesan.nr0.htm)). The category is much broader than hobbies and covers the whole household. It works out to about 5% of the $81,905 an average household spent in 2025 (our calculation from the same release).
 
-It should feel safe.
+The takeaway: around $100 a month for one main hobby is typical in the U.S. Music, cars and travel usually cost more, while reading, gardening and gaming usually cost less.
 
-It should feel realistic.
+## How to set your hobby cap in four steps
 
-And it should be small enough that if you forgot about it for a week, it wouldn't wreck anything important.
+**1. Find your real leftover money.** Start with your monthly take-home pay. Subtract essentials (housing, food, utilities, transport), regular bills and subscriptions, minimum debt payments, and whatever you put toward savings. What remains is your flexible money. Only count money that's actually free, not money you hope will still be there at the end of the month.
 
-That's really the whole idea.
+**2. Take a slice, not all of it.** Your flexible money also has to cover eating out, gifts, clothes and surprises. A quarter to a third of it is a reasonable first hobby cap. If you use the 50/30/20 rule (50% needs, 30% wants, 20% savings, from after-tax income), hobbies come out of the 30% "wants" share, alongside entertainment and travel ([Fortune](https://fortune.com/article/how-to-budget-50-30-20-rule/)).
 
-If your hobby spending makes the rest of the month feel tight, the cap is too high. If the cap is so strict that you instantly ignore it, it's too low. You're looking for the middle ground where you get to enjoy being a person, not just a bill-paying machine.
+*Hypothetical example:* say your take-home pay is $3,500 a month. After essentials, bills, debt payments and savings, $600 is left. A quarter of that gives a hobby cap of $150 a month, a little above the $98 survey average. A third would give $200.
 
-One simple way to find your cap is this: only use money that's truly left after essentials, regular obligations, and the basic cushion that helps you feel okay. Not the money you hope will still be there. Not the money you're pretending doesn't have another job. The real leftover.
+**3. Test it for one month.** If spending your full cap makes the rest of the month feel tight, lower it. If you blew past it in the first week and stopped paying attention, it was probably too strict. Raise it slightly, or cut costs somewhere else.
 
-Then take just a slice of that for hobbies.
+**4. Let it move with your income.** If your leftover money changes from month to month, your cap can change too. Tighter months get a smaller cap and roomier months a bigger one. A flexible cap still works because the limit is set before you shop, not after.
 
-Not all your extra money. Just a slice.
+## Ongoing costs vs. big purchases
 
-That matters, because hobbies are important, but so is peace. When the cap is smaller than your impulse wants, it can feel annoying at first. I get that. But it also protects you from turning something joyful into another source of anxiety.
+Hobby costs usually come in two kinds, and they need different handling:
 
-And if your leftover money changes month to month, your hobby cap can change too.
+- **Ongoing costs** such as supplies, memberships, class fees, game subscriptions and plants come out of your monthly cap. Recurring ones (a gym, a streaming service for gaming, a club membership) belong in the cap first, because they use up part of it before you buy anything else.
+- **Big one-off purchases** such as an instrument, a camera, a bike or a new console shouldn't be squeezed into one month. Set aside part of your cap each month until you've saved enough. For example, putting $50 a month toward a $600 purchase gets you there in a year without going into debt. Unspent cap money can roll forward the same way. Our guide to [using a weekly rollover cap](https://monee-app.com/blog/how-to-use-a-weekly-rollover-cap-to-control-spending/) explains how.
 
-It doesn't have to be the same all year. Some months are tighter. Some months have more room. A simple cap can still be flexible. The point isn't perfection. The point is removing the all-or-nothing feeling.
+If your hobby is travel, give it its own budget instead of sharing one hobby cap. The approach in [How Much Should I Spend on Holidays?](https://monee-app.com/blog/how-much-should-i-spend-on-holidays-a-simple-cap/) works well for that.
 
-If you're someone who either spends freely or tries to cut out all fun entirely, this is especially helpful.
+## Why a cap beats cutting hobbies entirely
 
-Because cutting hobbies completely usually doesn't last.
+If you tend to swing between spending freely and cutting out all fun, a cap is the middle ground. Banning hobby spending completely rarely lasts. When something that keeps you calm or creative disappears, one rough day can turn into several purchases at once. A cap gives you permission without letting spending drift. It also changes the question from "Can I justify this?" to "Does this fit inside the amount I already set aside?"
 
-You might manage it for a little while, especially if you're scared or trying to "get back on track." But if your hobby is one of the few things that helps you feel calm, creative, or connected, taking it away can backfire. Then one rough day comes along, and suddenly you're buying three things at once because you've been deprived for weeks.
+Some months you might spend none of it, and some months all of it. Both are fine. If you want to reset after a heavy month, a [no-spend weekend](https://monee-app.com/blog/how-to-run-a-no-spend-weekend-without-feeling-deprived/) or [no-spend streaks](https://monee-app.com/blog/how-to-use-nospend-streaks-to-curb-everyday-impulse-buys/) can help without cutting hobbies out for good.
 
-A cap is gentler than a ban.
+## Keep tracking light
 
-It gives you permission without letting things drift.
+A cap only works if you can see how much of it is left without doing math in your head. In [Monee](https://monee-app.com), you can create a "Hobbies" category, or one per hobby, and log each purchase in seconds with an amount, a category and an optional note. The monthly overview shows how much has gone to hobbies so far. Recurring transactions handle memberships and subscriptions automatically. You can start your financial month on payday, and carry your remaining balance into the next month if you want unspent money to roll over. If you share hobby costs with a partner or roommate, the shared household feature lets you track them together. Monee is free, with no ads, no sign-up and no in-app purchases, and it runs on iPhone, iPad, Mac and Android.
 
-And if you struggle with tracking, keep it as easy as possible. When I couldn't face my bank app, what helped was having one place where I could quickly see what I'd already spent in my "fun" category so I didn't have to keep doing mental math. That took away so much low-level stress. If you use an app like Monee for that, it can feel like one less thing to think about, not another task to manage.
+**Where to start:** pick one hobby, give it one fixed monthly amount from your real leftover money, and check after a month whether it felt comfortable.
 
-Also, your hobby cap does not need to prove your discipline.
+## References
 
-It just needs to help you stay honest.
-
-Some months you might spend none of it. Some months you might use all of it and feel good about that. Both are fine. The goal is not to spend perfectly. The goal is to enjoy your hobby without dragging guilt into it.
-
-That's why I like a simple cap so much.
-
-It turns the question from "Am I being irresponsible?" into "Is this within the kind, realistic limit I already chose?"
-
-That shift matters more than people think.
-
-Start here if this feels hard: pick one hobby, give it one small spending lane for this month, and let that be enough.
+- [Self Financial: How much do people spend on their favorite hobbies?](https://self.inc/info/spend-favorite-hobbies)
+- [U.S. Bureau of Labor Statistics: Consumer Expenditures – 2025 (released October 29, 2026)](https://www.bls.gov/news.release/cesan.nr0.htm)
+- [Fortune: How to budget with the 50/30/20 rule](https://fortune.com/article/how-to-budget-50-30-20-rule/)

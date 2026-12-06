@@ -17,7 +17,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/blog/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/"/>
@@ -75,7 +75,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/de/blog/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -133,7 +133,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/fr/blog/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -191,7 +191,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/es/blog/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -249,7 +249,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/pt/blog/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -307,7 +307,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/it/blog/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -365,7 +365,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/ru/blog/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -423,7 +423,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/hi/blog/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -3117,7 +3117,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/blog/how-much-should-i-spend-on-hobbies-a-simple-cap/</loc>
-    <lastmod>2026-03-20</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/wie-viel-fur-hobbys-ein-einfaches-limit/"/>
@@ -6598,6 +6598,19 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/want-need-wear-read-la-regola-dei-4-regali-per-bambini/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/pravilo-4-podarkov-dlya-detey-hochu-nuzhno-nosit-chitat/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-use-the-want-need-wear-read-rule-for-kids-gifts/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/blog/how-to-stop-always-picking-up-the-tab-without-awkwardness/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/nicht-immer-die-rechnung-zahlen-ohne-peinlichen-moment/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/comment-arreter-de-toujours-payer-laddition-sans-gene/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/como-dejar-de-pagar-siempre-la-cuenta-sin-incomodidad/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/como-parar-de-pagar-sempre-a-conta-sem-constrangimento/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-smettere-di-pagare-sempre-il-conto-senza-imbarazzo/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-perestat-vsegda-platit-za-vseh-bez-nelovkosti/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-stop-always-picking-up-the-tab-without-awkwardness/"/>
   </url>
   <url>
     <loc>https://monee-app.com/blog/how-to-budget-when-paydays-dont-match-your-rent/</loc>
@@ -13287,6 +13300,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-use-the-want-need-wear-read-rule-for-kids-gifts/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/de/blog/nicht-immer-die-rechnung-zahlen-ohne-peinlichen-moment/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-stop-always-picking-up-the-tab-without-awkwardness/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/comment-arreter-de-toujours-payer-laddition-sans-gene/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/como-dejar-de-pagar-siempre-la-cuenta-sin-incomodidad/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/como-parar-de-pagar-sempre-a-conta-sem-constrangimento/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-smettere-di-pagare-sempre-il-conto-senza-imbarazzo/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-perestat-vsegda-platit-za-vseh-bez-nelovkosti/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-stop-always-picking-up-the-tab-without-awkwardness/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/de/blog/so-budgetierst-du-wenn-zahltage-nicht-zu-deiner-miete-passen/</loc>
     <lastmod>2025-10-04</lastmod>
     <changefreq>monthly</changefreq>
@@ -19965,6 +19991,19 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/want-need-wear-read-la-regola-dei-4-regali-per-bambini/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/pravilo-4-podarkov-dlya-detey-hochu-nuzhno-nosit-chitat/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-use-the-want-need-wear-read-rule-for-kids-gifts/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/fr/blog/comment-arreter-de-toujours-payer-laddition-sans-gene/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-stop-always-picking-up-the-tab-without-awkwardness/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/nicht-immer-die-rechnung-zahlen-ohne-peinlichen-moment/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/como-dejar-de-pagar-siempre-la-cuenta-sin-incomodidad/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/como-parar-de-pagar-sempre-a-conta-sem-constrangimento/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-smettere-di-pagare-sempre-il-conto-senza-imbarazzo/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-perestat-vsegda-platit-za-vseh-bez-nelovkosti/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-stop-always-picking-up-the-tab-without-awkwardness/"/>
   </url>
   <url>
     <loc>https://monee-app.com/fr/blog/comment-budgeter-quand-les-jours-de-paie-ne-coincident-pas-avec-le-loyer/</loc>
@@ -26647,6 +26686,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-use-the-want-need-wear-read-rule-for-kids-gifts/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/es/blog/como-dejar-de-pagar-siempre-la-cuenta-sin-incomodidad/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-stop-always-picking-up-the-tab-without-awkwardness/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/nicht-immer-die-rechnung-zahlen-ohne-peinlichen-moment/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/comment-arreter-de-toujours-payer-laddition-sans-gene/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/como-parar-de-pagar-sempre-a-conta-sem-constrangimento/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-smettere-di-pagare-sempre-il-conto-senza-imbarazzo/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-perestat-vsegda-platit-za-vseh-bez-nelovkosti/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-stop-always-picking-up-the-tab-without-awkwardness/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/es/blog/como-presupuestar-cuando-los-dias-de-pago-no-coinciden-con-tu-alquiler/</loc>
     <lastmod>2025-10-04</lastmod>
     <changefreq>monthly</changefreq>
@@ -33325,6 +33377,19 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/want-need-wear-read-la-regola-dei-4-regali-per-bambini/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/pravilo-4-podarkov-dlya-detey-hochu-nuzhno-nosit-chitat/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-use-the-want-need-wear-read-rule-for-kids-gifts/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/pt/blog/como-parar-de-pagar-sempre-a-conta-sem-constrangimento/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-stop-always-picking-up-the-tab-without-awkwardness/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/nicht-immer-die-rechnung-zahlen-ohne-peinlichen-moment/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/comment-arreter-de-toujours-payer-laddition-sans-gene/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/como-dejar-de-pagar-siempre-la-cuenta-sin-incomodidad/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-smettere-di-pagare-sempre-il-conto-senza-imbarazzo/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-perestat-vsegda-platit-za-vseh-bez-nelovkosti/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-stop-always-picking-up-the-tab-without-awkwardness/"/>
   </url>
   <url>
     <loc>https://monee-app.com/pt/blog/como-orcamentar-quando-os-dias-de-pagamento-nao-acompanham-a-renda/</loc>
@@ -40007,6 +40072,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-use-the-want-need-wear-read-rule-for-kids-gifts/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/it/blog/come-smettere-di-pagare-sempre-il-conto-senza-imbarazzo/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-stop-always-picking-up-the-tab-without-awkwardness/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/nicht-immer-die-rechnung-zahlen-ohne-peinlichen-moment/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/comment-arreter-de-toujours-payer-laddition-sans-gene/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/como-dejar-de-pagar-siempre-la-cuenta-sin-incomodidad/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/como-parar-de-pagar-sempre-a-conta-sem-constrangimento/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-perestat-vsegda-platit-za-vseh-bez-nelovkosti/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-stop-always-picking-up-the-tab-without-awkwardness/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/it/blog/come-fare-budget-quando-i-giorni-di-paga-non-coincidono-con-laffitto/</loc>
     <lastmod>2025-10-04</lastmod>
     <changefreq>monthly</changefreq>
@@ -46687,6 +46765,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-use-the-want-need-wear-read-rule-for-kids-gifts/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/ru/blog/kak-perestat-vsegda-platit-za-vseh-bez-nelovkosti/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-stop-always-picking-up-the-tab-without-awkwardness/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/nicht-immer-die-rechnung-zahlen-ohne-peinlichen-moment/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/comment-arreter-de-toujours-payer-laddition-sans-gene/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/como-dejar-de-pagar-siempre-la-cuenta-sin-incomodidad/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/como-parar-de-pagar-sempre-a-conta-sem-constrangimento/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-smettere-di-pagare-sempre-il-conto-senza-imbarazzo/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-stop-always-picking-up-the-tab-without-awkwardness/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/ru/blog/kak-planirovat-byudzhet-esli-dni-zarplaty-ne-sovpadayut-so-srokom-arendy/</loc>
     <lastmod>2025-10-04</lastmod>
     <changefreq>monthly</changefreq>
@@ -53354,6 +53445,19 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/regra-dos-4-presentes-para-criancas-como-aplica-la/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/want-need-wear-read-la-regola-dei-4-regali-per-bambini/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/pravilo-4-podarkov-dlya-detey-hochu-nuzhno-nosit-chitat/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/hi/blog/how-to-stop-always-picking-up-the-tab-without-awkwardness/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-stop-always-picking-up-the-tab-without-awkwardness/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/nicht-immer-die-rechnung-zahlen-ohne-peinlichen-moment/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/comment-arreter-de-toujours-payer-laddition-sans-gene/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/como-dejar-de-pagar-siempre-la-cuenta-sin-incomodidad/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/como-parar-de-pagar-sempre-a-conta-sem-constrangimento/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-smettere-di-pagare-sempre-il-conto-senza-imbarazzo/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-perestat-vsegda-platit-za-vseh-bez-nelovkosti/"/>
   </url>
   <url>
     <loc>https://monee-app.com/hi/blog/how-to-budget-when-paydays-dont-match-your-rent/</loc>
