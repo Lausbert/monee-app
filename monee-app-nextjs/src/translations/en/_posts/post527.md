@@ -76,6 +76,8 @@ Keep it short. A long explanation makes it sound like you're asking permission. 
 
 If speaking up about money feels hard in general, the approach in [how to push back on self-checkout fees without awkwardness](https://monee-app.com/blog/how-to-push-back-on-self-checkout-fees-and-card-only-lanes-without-awkwardness/) works in social settings too: be calm, be brief, and don't over-explain.
 
+**Related:** [How to Ask for a Partial Refund Without Awkwardness](https://monee-app.com/blog/how-to-ask-for-a-partial-refund-without-awkwardness/)
+
 ## Step 5: Don't apologize or explain your budget
 
 You don't owe anyone a breakdown of your bank account.

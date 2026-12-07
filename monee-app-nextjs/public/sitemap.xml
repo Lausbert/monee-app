@@ -17,7 +17,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/blog/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/"/>
@@ -75,7 +75,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/de/blog/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -133,7 +133,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/fr/blog/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -191,7 +191,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/es/blog/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -249,7 +249,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/pt/blog/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -307,7 +307,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/it/blog/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -365,7 +365,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/ru/blog/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -423,7 +423,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/hi/blog/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -6611,6 +6611,19 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-smettere-di-pagare-sempre-il-conto-senza-imbarazzo/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-perestat-vsegda-platit-za-vseh-bez-nelovkosti/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-stop-always-picking-up-the-tab-without-awkwardness/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/blog/how-to-split-school-run-carpool-costs-between-families/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/fahrgemeinschaft-zur-schule-kosten-fair-aufteilen/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/covoiturage-scolaire-partager-les-frais-entre-familles/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/como-repartir-los-gastos-del-coche-compartido-al-colegio/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/como-dividir-os-custos-das-boleias-para-a-escola/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/carpooling-scolastico-come-dividere-le-spese-tra-famiglie/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-delit-rashody-na-sovmestnye-poezdki-detey-v-shkolu/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-split-school-run-carpool-costs-between-families/"/>
   </url>
   <url>
     <loc>https://monee-app.com/blog/how-to-budget-when-paydays-dont-match-your-rent/</loc>
@@ -13313,6 +13326,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-stop-always-picking-up-the-tab-without-awkwardness/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/de/blog/fahrgemeinschaft-zur-schule-kosten-fair-aufteilen/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-split-school-run-carpool-costs-between-families/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/covoiturage-scolaire-partager-les-frais-entre-familles/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/como-repartir-los-gastos-del-coche-compartido-al-colegio/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/como-dividir-os-custos-das-boleias-para-a-escola/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/carpooling-scolastico-come-dividere-le-spese-tra-famiglie/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-delit-rashody-na-sovmestnye-poezdki-detey-v-shkolu/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-split-school-run-carpool-costs-between-families/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/de/blog/so-budgetierst-du-wenn-zahltage-nicht-zu-deiner-miete-passen/</loc>
     <lastmod>2025-10-04</lastmod>
     <changefreq>monthly</changefreq>
@@ -17121,7 +17147,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/fr/blog/que-dire-si-une-facture-depasse-le-devis/</loc>
-    <lastmod>2026-05-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/what-to-say-when-a-bill-is-higher-than-quoted/"/>
@@ -20004,6 +20030,19 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-smettere-di-pagare-sempre-il-conto-senza-imbarazzo/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-perestat-vsegda-platit-za-vseh-bez-nelovkosti/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-stop-always-picking-up-the-tab-without-awkwardness/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/fr/blog/covoiturage-scolaire-partager-les-frais-entre-familles/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-split-school-run-carpool-costs-between-families/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/fahrgemeinschaft-zur-schule-kosten-fair-aufteilen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/como-repartir-los-gastos-del-coche-compartido-al-colegio/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/como-dividir-os-custos-das-boleias-para-a-escola/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/carpooling-scolastico-come-dividere-le-spese-tra-famiglie/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-delit-rashody-na-sovmestnye-poezdki-detey-v-shkolu/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-split-school-run-carpool-costs-between-families/"/>
   </url>
   <url>
     <loc>https://monee-app.com/fr/blog/comment-budgeter-quand-les-jours-de-paie-ne-coincident-pas-avec-le-loyer/</loc>
@@ -26699,6 +26738,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-stop-always-picking-up-the-tab-without-awkwardness/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/es/blog/como-repartir-los-gastos-del-coche-compartido-al-colegio/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-split-school-run-carpool-costs-between-families/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/fahrgemeinschaft-zur-schule-kosten-fair-aufteilen/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/covoiturage-scolaire-partager-les-frais-entre-familles/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/como-dividir-os-custos-das-boleias-para-a-escola/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/carpooling-scolastico-come-dividere-le-spese-tra-famiglie/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-delit-rashody-na-sovmestnye-poezdki-detey-v-shkolu/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-split-school-run-carpool-costs-between-families/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/es/blog/como-presupuestar-cuando-los-dias-de-pago-no-coinciden-con-tu-alquiler/</loc>
     <lastmod>2025-10-04</lastmod>
     <changefreq>monthly</changefreq>
@@ -33390,6 +33442,19 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-smettere-di-pagare-sempre-il-conto-senza-imbarazzo/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-perestat-vsegda-platit-za-vseh-bez-nelovkosti/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-stop-always-picking-up-the-tab-without-awkwardness/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/pt/blog/como-dividir-os-custos-das-boleias-para-a-escola/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-split-school-run-carpool-costs-between-families/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/fahrgemeinschaft-zur-schule-kosten-fair-aufteilen/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/covoiturage-scolaire-partager-les-frais-entre-familles/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/como-repartir-los-gastos-del-coche-compartido-al-colegio/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/carpooling-scolastico-come-dividere-le-spese-tra-famiglie/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-delit-rashody-na-sovmestnye-poezdki-detey-v-shkolu/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-split-school-run-carpool-costs-between-families/"/>
   </url>
   <url>
     <loc>https://monee-app.com/pt/blog/como-orcamentar-quando-os-dias-de-pagamento-nao-acompanham-a-renda/</loc>
@@ -40085,6 +40150,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-stop-always-picking-up-the-tab-without-awkwardness/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/it/blog/carpooling-scolastico-come-dividere-le-spese-tra-famiglie/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-split-school-run-carpool-costs-between-families/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/fahrgemeinschaft-zur-schule-kosten-fair-aufteilen/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/covoiturage-scolaire-partager-les-frais-entre-familles/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/como-repartir-los-gastos-del-coche-compartido-al-colegio/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/como-dividir-os-custos-das-boleias-para-a-escola/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-delit-rashody-na-sovmestnye-poezdki-detey-v-shkolu/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-split-school-run-carpool-costs-between-families/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/it/blog/come-fare-budget-quando-i-giorni-di-paga-non-coincidono-con-laffitto/</loc>
     <lastmod>2025-10-04</lastmod>
     <changefreq>monthly</changefreq>
@@ -46778,6 +46856,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-stop-always-picking-up-the-tab-without-awkwardness/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/ru/blog/kak-delit-rashody-na-sovmestnye-poezdki-detey-v-shkolu/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-split-school-run-carpool-costs-between-families/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/fahrgemeinschaft-zur-schule-kosten-fair-aufteilen/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/covoiturage-scolaire-partager-les-frais-entre-familles/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/como-repartir-los-gastos-del-coche-compartido-al-colegio/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/como-dividir-os-custos-das-boleias-para-a-escola/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/carpooling-scolastico-come-dividere-le-spese-tra-famiglie/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-split-school-run-carpool-costs-between-families/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/ru/blog/kak-planirovat-byudzhet-esli-dni-zarplaty-ne-sovpadayut-so-srokom-arendy/</loc>
     <lastmod>2025-10-04</lastmod>
     <changefreq>monthly</changefreq>
@@ -53458,6 +53549,19 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/como-parar-de-pagar-sempre-a-conta-sem-constrangimento/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-smettere-di-pagare-sempre-il-conto-senza-imbarazzo/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-perestat-vsegda-platit-za-vseh-bez-nelovkosti/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/hi/blog/how-to-split-school-run-carpool-costs-between-families/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-split-school-run-carpool-costs-between-families/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/fahrgemeinschaft-zur-schule-kosten-fair-aufteilen/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/covoiturage-scolaire-partager-les-frais-entre-familles/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/como-repartir-los-gastos-del-coche-compartido-al-colegio/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/como-dividir-os-custos-das-boleias-para-a-escola/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/carpooling-scolastico-come-dividere-le-spese-tra-famiglie/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-delit-rashody-na-sovmestnye-poezdki-detey-v-shkolu/"/>
   </url>
   <url>
     <loc>https://monee-app.com/hi/blog/how-to-budget-when-paydays-dont-match-your-rent/</loc>
