@@ -17,7 +17,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/blog/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/"/>
@@ -75,7 +75,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/de/blog/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -133,7 +133,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/fr/blog/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -191,7 +191,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/es/blog/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -249,7 +249,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/pt/blog/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -307,7 +307,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/it/blog/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -365,7 +365,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/ru/blog/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -423,7 +423,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/hi/blog/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -6624,6 +6624,19 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/carpooling-scolastico-come-dividere-le-spese-tra-famiglie/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-delit-rashody-na-sovmestnye-poezdki-detey-v-shkolu/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-split-school-run-carpool-costs-between-families/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/blog/how-to-save-money-on-houseplants-cuttings-swaps-care/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/geld-sparen-bei-zimmerpflanzen-ableger-tausch-pflege/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/plantes-dinterieur-pas-cheres-boutures-trocs-soins/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/ahorrar-en-plantas-de-interior-esquejes-trueque-y-cuidado/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/economizar-com-plantas-de-interior-mudas-trocas-e-cuidados/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/risparmiare-sulle-piante-da-appartamento-talee-e-scambi/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-sekonomit-na-komnatnyh-rasteniyah-cherenki-obmen-uhod/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-save-money-on-houseplants-cuttings-swaps-care/"/>
   </url>
   <url>
     <loc>https://monee-app.com/blog/how-to-budget-when-paydays-dont-match-your-rent/</loc>
@@ -13339,6 +13352,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-split-school-run-carpool-costs-between-families/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/de/blog/geld-sparen-bei-zimmerpflanzen-ableger-tausch-pflege/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-save-money-on-houseplants-cuttings-swaps-care/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/plantes-dinterieur-pas-cheres-boutures-trocs-soins/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/ahorrar-en-plantas-de-interior-esquejes-trueque-y-cuidado/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/economizar-com-plantas-de-interior-mudas-trocas-e-cuidados/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/risparmiare-sulle-piante-da-appartamento-talee-e-scambi/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-sekonomit-na-komnatnyh-rasteniyah-cherenki-obmen-uhod/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-save-money-on-houseplants-cuttings-swaps-care/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/de/blog/so-budgetierst-du-wenn-zahltage-nicht-zu-deiner-miete-passen/</loc>
     <lastmod>2025-10-04</lastmod>
     <changefreq>monthly</changefreq>
@@ -13457,7 +13483,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/de/blog/so-verfolgen-sie-geschenkkarten-und-store-guthaben-ohne-geld-zu-verlieren/</loc>
-    <lastmod>2025-10-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-track-gift-cards-and-store-credits-without-losing-money/"/>
@@ -20043,6 +20069,19 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/carpooling-scolastico-come-dividere-le-spese-tra-famiglie/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-delit-rashody-na-sovmestnye-poezdki-detey-v-shkolu/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-split-school-run-carpool-costs-between-families/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/fr/blog/plantes-dinterieur-pas-cheres-boutures-trocs-soins/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-save-money-on-houseplants-cuttings-swaps-care/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/geld-sparen-bei-zimmerpflanzen-ableger-tausch-pflege/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/ahorrar-en-plantas-de-interior-esquejes-trueque-y-cuidado/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/economizar-com-plantas-de-interior-mudas-trocas-e-cuidados/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/risparmiare-sulle-piante-da-appartamento-talee-e-scambi/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-sekonomit-na-komnatnyh-rasteniyah-cherenki-obmen-uhod/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-save-money-on-houseplants-cuttings-swaps-care/"/>
   </url>
   <url>
     <loc>https://monee-app.com/fr/blog/comment-budgeter-quand-les-jours-de-paie-ne-coincident-pas-avec-le-loyer/</loc>
@@ -26751,6 +26790,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-split-school-run-carpool-costs-between-families/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/es/blog/ahorrar-en-plantas-de-interior-esquejes-trueque-y-cuidado/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-save-money-on-houseplants-cuttings-swaps-care/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/geld-sparen-bei-zimmerpflanzen-ableger-tausch-pflege/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/plantes-dinterieur-pas-cheres-boutures-trocs-soins/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/economizar-com-plantas-de-interior-mudas-trocas-e-cuidados/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/risparmiare-sulle-piante-da-appartamento-talee-e-scambi/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-sekonomit-na-komnatnyh-rasteniyah-cherenki-obmen-uhod/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-save-money-on-houseplants-cuttings-swaps-care/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/es/blog/como-presupuestar-cuando-los-dias-de-pago-no-coinciden-con-tu-alquiler/</loc>
     <lastmod>2025-10-04</lastmod>
     <changefreq>monthly</changefreq>
@@ -33455,6 +33507,19 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/carpooling-scolastico-come-dividere-le-spese-tra-famiglie/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-delit-rashody-na-sovmestnye-poezdki-detey-v-shkolu/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-split-school-run-carpool-costs-between-families/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/pt/blog/economizar-com-plantas-de-interior-mudas-trocas-e-cuidados/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-save-money-on-houseplants-cuttings-swaps-care/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/geld-sparen-bei-zimmerpflanzen-ableger-tausch-pflege/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/plantes-dinterieur-pas-cheres-boutures-trocs-soins/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/ahorrar-en-plantas-de-interior-esquejes-trueque-y-cuidado/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/risparmiare-sulle-piante-da-appartamento-talee-e-scambi/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-sekonomit-na-komnatnyh-rasteniyah-cherenki-obmen-uhod/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-save-money-on-houseplants-cuttings-swaps-care/"/>
   </url>
   <url>
     <loc>https://monee-app.com/pt/blog/como-orcamentar-quando-os-dias-de-pagamento-nao-acompanham-a-renda/</loc>
@@ -40163,6 +40228,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-split-school-run-carpool-costs-between-families/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/it/blog/risparmiare-sulle-piante-da-appartamento-talee-e-scambi/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-save-money-on-houseplants-cuttings-swaps-care/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/geld-sparen-bei-zimmerpflanzen-ableger-tausch-pflege/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/plantes-dinterieur-pas-cheres-boutures-trocs-soins/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/ahorrar-en-plantas-de-interior-esquejes-trueque-y-cuidado/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/economizar-com-plantas-de-interior-mudas-trocas-e-cuidados/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-sekonomit-na-komnatnyh-rasteniyah-cherenki-obmen-uhod/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-save-money-on-houseplants-cuttings-swaps-care/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/it/blog/come-fare-budget-quando-i-giorni-di-paga-non-coincidono-con-laffitto/</loc>
     <lastmod>2025-10-04</lastmod>
     <changefreq>monthly</changefreq>
@@ -46869,6 +46947,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-split-school-run-carpool-costs-between-families/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/ru/blog/kak-sekonomit-na-komnatnyh-rasteniyah-cherenki-obmen-uhod/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-save-money-on-houseplants-cuttings-swaps-care/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/geld-sparen-bei-zimmerpflanzen-ableger-tausch-pflege/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/plantes-dinterieur-pas-cheres-boutures-trocs-soins/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/ahorrar-en-plantas-de-interior-esquejes-trueque-y-cuidado/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/economizar-com-plantas-de-interior-mudas-trocas-e-cuidados/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/risparmiare-sulle-piante-da-appartamento-talee-e-scambi/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-save-money-on-houseplants-cuttings-swaps-care/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/ru/blog/kak-planirovat-byudzhet-esli-dni-zarplaty-ne-sovpadayut-so-srokom-arendy/</loc>
     <lastmod>2025-10-04</lastmod>
     <changefreq>monthly</changefreq>
@@ -53562,6 +53653,19 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/como-dividir-os-custos-das-boleias-para-a-escola/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/carpooling-scolastico-come-dividere-le-spese-tra-famiglie/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-delit-rashody-na-sovmestnye-poezdki-detey-v-shkolu/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/hi/blog/how-to-save-money-on-houseplants-cuttings-swaps-care/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-save-money-on-houseplants-cuttings-swaps-care/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/geld-sparen-bei-zimmerpflanzen-ableger-tausch-pflege/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/plantes-dinterieur-pas-cheres-boutures-trocs-soins/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/ahorrar-en-plantas-de-interior-esquejes-trueque-y-cuidado/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/economizar-com-plantas-de-interior-mudas-trocas-e-cuidados/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/risparmiare-sulle-piante-da-appartamento-talee-e-scambi/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-sekonomit-na-komnatnyh-rasteniyah-cherenki-obmen-uhod/"/>
   </url>
   <url>
     <loc>https://monee-app.com/hi/blog/how-to-budget-when-paydays-dont-match-your-rent/</loc>
