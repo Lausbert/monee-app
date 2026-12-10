@@ -17,7 +17,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/blog/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/"/>
@@ -75,7 +75,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/de/blog/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -133,7 +133,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/fr/blog/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -191,7 +191,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/es/blog/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -249,7 +249,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/pt/blog/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -307,7 +307,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/it/blog/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -365,7 +365,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/ru/blog/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -423,7 +423,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/hi/blog/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -6663,6 +6663,19 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/conviene-entrare-in-un-piano-condiviso-test-costi-e-fiducia/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/stoit-li-vstupat-v-semeynuyu-podpisku-test-tseny-i-doveriya/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/should-you-join-a-shared-plan-a-cost-and-trust-test/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/blog/how-much-should-you-spend-on-your-own-birthday/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/wie-viel-solltest-du-fur-deinen-eigenen-geburtstag-ausgeben/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/combien-depenser-pour-son-propre-anniversaire/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/cuanto-gastar-en-tu-propio-cumpleanos-un-limite-sensato/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/quanto-gastar-no-proprio-aniversario/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/quanto-spendere-per-il-proprio-compleanno/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/skolko-potratit-na-svoy-den-rozhdeniya-i-ne-uyti-v-minus/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-much-should-you-spend-on-your-own-birthday/"/>
   </url>
   <url>
     <loc>https://monee-app.com/blog/how-to-keep-a-spending-log-as-a-couple-without-micromanaging/</loc>
@@ -13404,6 +13417,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/should-you-join-a-shared-plan-a-cost-and-trust-test/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/de/blog/wie-viel-solltest-du-fur-deinen-eigenen-geburtstag-ausgeben/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-much-should-you-spend-on-your-own-birthday/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/combien-depenser-pour-son-propre-anniversaire/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/cuanto-gastar-en-tu-propio-cumpleanos-un-limite-sensato/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/quanto-gastar-no-proprio-aniversario/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/quanto-spendere-per-il-proprio-compleanno/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/skolko-potratit-na-svoy-den-rozhdeniya-i-ne-uyti-v-minus/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-much-should-you-spend-on-your-own-birthday/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/de/blog/wie-man-als-paar-ein-ausgabenprotokoll-fuhrt-ohne-mikromanagement/</loc>
     <lastmod>2025-10-05</lastmod>
     <changefreq>monthly</changefreq>
@@ -20134,6 +20160,19 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/conviene-entrare-in-un-piano-condiviso-test-costi-e-fiducia/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/stoit-li-vstupat-v-semeynuyu-podpisku-test-tseny-i-doveriya/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/should-you-join-a-shared-plan-a-cost-and-trust-test/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/fr/blog/combien-depenser-pour-son-propre-anniversaire/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-much-should-you-spend-on-your-own-birthday/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/wie-viel-solltest-du-fur-deinen-eigenen-geburtstag-ausgeben/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/cuanto-gastar-en-tu-propio-cumpleanos-un-limite-sensato/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/quanto-gastar-no-proprio-aniversario/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/quanto-spendere-per-il-proprio-compleanno/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/skolko-potratit-na-svoy-den-rozhdeniya-i-ne-uyti-v-minus/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-much-should-you-spend-on-your-own-birthday/"/>
   </url>
   <url>
     <loc>https://monee-app.com/fr/blog/comment-tenir-un-journal-des-depenses-en-couple-sans-microgerer/</loc>
@@ -26868,6 +26907,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/should-you-join-a-shared-plan-a-cost-and-trust-test/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/es/blog/cuanto-gastar-en-tu-propio-cumpleanos-un-limite-sensato/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-much-should-you-spend-on-your-own-birthday/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/wie-viel-solltest-du-fur-deinen-eigenen-geburtstag-ausgeben/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/combien-depenser-pour-son-propre-anniversaire/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/quanto-gastar-no-proprio-aniversario/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/quanto-spendere-per-il-proprio-compleanno/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/skolko-potratit-na-svoy-den-rozhdeniya-i-ne-uyti-v-minus/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-much-should-you-spend-on-your-own-birthday/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/es/blog/como-llevar-un-registro-de-gastos-en-pareja-sin-microgestionar/</loc>
     <lastmod>2025-10-05</lastmod>
     <changefreq>monthly</changefreq>
@@ -33598,6 +33650,19 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/conviene-entrare-in-un-piano-condiviso-test-costi-e-fiducia/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/stoit-li-vstupat-v-semeynuyu-podpisku-test-tseny-i-doveriya/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/should-you-join-a-shared-plan-a-cost-and-trust-test/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/pt/blog/quanto-gastar-no-proprio-aniversario/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-much-should-you-spend-on-your-own-birthday/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/wie-viel-solltest-du-fur-deinen-eigenen-geburtstag-ausgeben/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/combien-depenser-pour-son-propre-anniversaire/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/cuanto-gastar-en-tu-propio-cumpleanos-un-limite-sensato/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/quanto-spendere-per-il-proprio-compleanno/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/skolko-potratit-na-svoy-den-rozhdeniya-i-ne-uyti-v-minus/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-much-should-you-spend-on-your-own-birthday/"/>
   </url>
   <url>
     <loc>https://monee-app.com/pt/blog/como-manter-um-registro-de-gastos-em-casal-sem-microgerenciar/</loc>
@@ -40332,6 +40397,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/should-you-join-a-shared-plan-a-cost-and-trust-test/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/it/blog/quanto-spendere-per-il-proprio-compleanno/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-much-should-you-spend-on-your-own-birthday/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/wie-viel-solltest-du-fur-deinen-eigenen-geburtstag-ausgeben/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/combien-depenser-pour-son-propre-anniversaire/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/cuanto-gastar-en-tu-propio-cumpleanos-un-limite-sensato/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/quanto-gastar-no-proprio-aniversario/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/skolko-potratit-na-svoy-den-rozhdeniya-i-ne-uyti-v-minus/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-much-should-you-spend-on-your-own-birthday/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/it/blog/come-tenere-un-registro-delle-spese-di-coppia-senza-fare-micromanagement/</loc>
     <lastmod>2025-10-05</lastmod>
     <changefreq>monthly</changefreq>
@@ -47064,6 +47142,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/should-you-join-a-shared-plan-a-cost-and-trust-test/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/ru/blog/skolko-potratit-na-svoy-den-rozhdeniya-i-ne-uyti-v-minus/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-much-should-you-spend-on-your-own-birthday/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/wie-viel-solltest-du-fur-deinen-eigenen-geburtstag-ausgeben/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/combien-depenser-pour-son-propre-anniversaire/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/cuanto-gastar-en-tu-propio-cumpleanos-un-limite-sensato/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/quanto-gastar-no-proprio-aniversario/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/quanto-spendere-per-il-proprio-compleanno/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-much-should-you-spend-on-your-own-birthday/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/ru/blog/kak-vesti-obschiy-zhurnal-rashodov-v-pare-bez-mikromenedzhmenta/</loc>
     <lastmod>2025-10-05</lastmod>
     <changefreq>monthly</changefreq>
@@ -53783,6 +53874,19 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/aderir-a-um-plano-partilhado-teste-de-custo-e-confianca/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/conviene-entrare-in-un-piano-condiviso-test-costi-e-fiducia/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/stoit-li-vstupat-v-semeynuyu-podpisku-test-tseny-i-doveriya/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/hi/blog/how-much-should-you-spend-on-your-own-birthday/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-much-should-you-spend-on-your-own-birthday/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/wie-viel-solltest-du-fur-deinen-eigenen-geburtstag-ausgeben/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/combien-depenser-pour-son-propre-anniversaire/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/cuanto-gastar-en-tu-propio-cumpleanos-un-limite-sensato/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/quanto-gastar-no-proprio-aniversario/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/quanto-spendere-per-il-proprio-compleanno/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/skolko-potratit-na-svoy-den-rozhdeniya-i-ne-uyti-v-minus/"/>
   </url>
   <url>
     <loc>https://monee-app.com/hi/blog/how-to-keep-a-spending-log-as-a-couple-without-micromanaging/</loc>
