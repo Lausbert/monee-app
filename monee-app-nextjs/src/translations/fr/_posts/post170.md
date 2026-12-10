@@ -2,6 +2,8 @@
 title: "Comment choisir entre un billet Économie basique et un billet standard avec une matrice frais‑flexibilité"
 excerpt: "Utilisez une matrice de décision pondérée pour comparer les billets Économie basique et standard sur ce qui change vraiment : bagages, sièges, modifications, embarquement et points — afin de choisir l’option la mieux adaptée, pas seulement le tarif affiché le plus bas."
 keywords: "économie basique vs économie standard, cabine principale vs économie basique, frais aériens, frais de sélection de siège, règles des bagages cabine, frais de bagage enregistré, règles de modification et d’annulation, crédits de vol, groupes d’embarquement, placement des familles, règles de remboursement du DOT, matrice de décision"
+seoTitle: "Économie basique ou standard : quel billet choisir ?"
+metaDescription: "Économie basique ou standard ? Comparez bagages, choix des sièges, modifications et embarquement avec une matrice pour choisir selon votre voyage."
 ---
 L’Économie basique n’est pas un « vol moins agréable ». C’est généralement le *même avion et le même type de siège* vendu avec des règles plus strictes — et ces règles peuvent transformer un tarif bon marché en leçon coûteuse si votre voyage a besoin de flexibilité, de places côte à côte ou de bagages. Plusieurs sources présentent l’Économie basique comme un produit « bas prix, fortes contraintes » où le vrai levier financier est constitué par les restrictions sur les changements/annulations, le choix des sièges et les règles de bagages — pas le confort en lui-même ([NerdWallet](https://www.nerdwallet.com/article/travel/basic-economy-vs-main-cabin)).
 

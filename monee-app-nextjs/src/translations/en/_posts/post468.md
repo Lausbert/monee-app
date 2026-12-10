@@ -2,8 +2,8 @@
 title: "How to Request a Refund: A Calm 3-Step Script That Works"
 excerpt: "A calm 3-step script for asking for a refund: say what went wrong, ask for one clear outcome, and get it confirmed in writing. Also covers what to do if the answer is no."
 keywords: "how to request a refund, refund request script, ask for a refund, refund email template, credit card dispute, consumer rights refund, get your money back"
-seoTitle: "How to Request a Refund: Calm 3-Step Script"
-metaDescription: "Learn how to request a refund with a calm 3-step script: state the problem, ask for one clear fix, and get it in writing. Includes US, UK and EU rights."
+seoTitle: "How to Ask for a Refund Politely: 3-Step Script"
+metaDescription: "Ask for a refund politely in three short steps: state the facts, ask for one specific outcome, and get it confirmed in writing. Script included."
 ---
 To request a refund, contact the seller and follow three steps. **State the facts. Ask for one specific outcome. Get the answer confirmed in writing.** Keep it short, polite and specific. Don't apologize for asking, and don't tell your life story. If the seller won't help, you may still have a backup route, depending on where you live and how you paid.
 
