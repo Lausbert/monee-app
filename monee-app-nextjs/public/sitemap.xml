@@ -17,7 +17,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/blog/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/"/>
@@ -75,7 +75,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/de/blog/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -133,7 +133,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/fr/blog/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -191,7 +191,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/es/blog/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -249,7 +249,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/pt/blog/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -307,7 +307,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/it/blog/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -365,7 +365,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/ru/blog/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -423,7 +423,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/hi/blog/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -6689,6 +6689,19 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-risparmiare-energia-in-cucina-senza-cambiare-menu/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-sekonomit-elektroenergiyu-na-gotovke-bez-smeny-menyu/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-cut-cooking-energy-costs-without-changing-your-menu/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/blog/do-you-have-to-match-a-gifts-value-a-simple-budget-rule/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/gleich-teuer-zuruckschenken-eine-einfache-budgetregel/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/faut-il-offrir-un-cadeau-de-meme-valeur-la-regle-simple/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/hay-que-igualar-el-valor-de-un-regalo-regla-de-presupuesto/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/preciso-retribuir-um-presente-do-mesmo-valor/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/ricambiare-un-regalo-di-pari-valore-una-regola-semplice/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/nuzhno-li-darit-podarok-toy-zhe-stoimosti-prostoe-pravilo/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/do-you-have-to-match-a-gifts-value-a-simple-budget-rule/"/>
   </url>
   <url>
     <loc>https://monee-app.com/blog/how-to-keep-a-spending-log-as-a-couple-without-micromanaging/</loc>
@@ -13456,6 +13469,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-cut-cooking-energy-costs-without-changing-your-menu/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/de/blog/gleich-teuer-zuruckschenken-eine-einfache-budgetregel/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/do-you-have-to-match-a-gifts-value-a-simple-budget-rule/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/faut-il-offrir-un-cadeau-de-meme-valeur-la-regle-simple/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/hay-que-igualar-el-valor-de-un-regalo-regla-de-presupuesto/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/preciso-retribuir-um-presente-do-mesmo-valor/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/ricambiare-un-regalo-di-pari-valore-una-regola-semplice/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/nuzhno-li-darit-podarok-toy-zhe-stoimosti-prostoe-pravilo/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/do-you-have-to-match-a-gifts-value-a-simple-budget-rule/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/de/blog/wie-man-als-paar-ein-ausgabenprotokoll-fuhrt-ohne-mikromanagement/</loc>
     <lastmod>2025-10-05</lastmod>
     <changefreq>monthly</changefreq>
@@ -20212,6 +20238,19 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-risparmiare-energia-in-cucina-senza-cambiare-menu/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-sekonomit-elektroenergiyu-na-gotovke-bez-smeny-menyu/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-cut-cooking-energy-costs-without-changing-your-menu/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/fr/blog/faut-il-offrir-un-cadeau-de-meme-valeur-la-regle-simple/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/do-you-have-to-match-a-gifts-value-a-simple-budget-rule/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/gleich-teuer-zuruckschenken-eine-einfache-budgetregel/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/hay-que-igualar-el-valor-de-un-regalo-regla-de-presupuesto/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/preciso-retribuir-um-presente-do-mesmo-valor/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/ricambiare-un-regalo-di-pari-valore-una-regola-semplice/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/nuzhno-li-darit-podarok-toy-zhe-stoimosti-prostoe-pravilo/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/do-you-have-to-match-a-gifts-value-a-simple-budget-rule/"/>
   </url>
   <url>
     <loc>https://monee-app.com/fr/blog/comment-tenir-un-journal-des-depenses-en-couple-sans-microgerer/</loc>
@@ -26972,6 +27011,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-cut-cooking-energy-costs-without-changing-your-menu/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/es/blog/hay-que-igualar-el-valor-de-un-regalo-regla-de-presupuesto/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/do-you-have-to-match-a-gifts-value-a-simple-budget-rule/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/gleich-teuer-zuruckschenken-eine-einfache-budgetregel/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/faut-il-offrir-un-cadeau-de-meme-valeur-la-regle-simple/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/preciso-retribuir-um-presente-do-mesmo-valor/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/ricambiare-un-regalo-di-pari-valore-una-regola-semplice/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/nuzhno-li-darit-podarok-toy-zhe-stoimosti-prostoe-pravilo/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/do-you-have-to-match-a-gifts-value-a-simple-budget-rule/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/es/blog/como-llevar-un-registro-de-gastos-en-pareja-sin-microgestionar/</loc>
     <lastmod>2025-10-05</lastmod>
     <changefreq>monthly</changefreq>
@@ -33728,6 +33780,19 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-risparmiare-energia-in-cucina-senza-cambiare-menu/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-sekonomit-elektroenergiyu-na-gotovke-bez-smeny-menyu/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-cut-cooking-energy-costs-without-changing-your-menu/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/pt/blog/preciso-retribuir-um-presente-do-mesmo-valor/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/do-you-have-to-match-a-gifts-value-a-simple-budget-rule/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/gleich-teuer-zuruckschenken-eine-einfache-budgetregel/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/faut-il-offrir-un-cadeau-de-meme-valeur-la-regle-simple/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/hay-que-igualar-el-valor-de-un-regalo-regla-de-presupuesto/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/ricambiare-un-regalo-di-pari-valore-una-regola-semplice/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/nuzhno-li-darit-podarok-toy-zhe-stoimosti-prostoe-pravilo/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/do-you-have-to-match-a-gifts-value-a-simple-budget-rule/"/>
   </url>
   <url>
     <loc>https://monee-app.com/pt/blog/como-manter-um-registro-de-gastos-em-casal-sem-microgerenciar/</loc>
@@ -40488,6 +40553,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-cut-cooking-energy-costs-without-changing-your-menu/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/it/blog/ricambiare-un-regalo-di-pari-valore-una-regola-semplice/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/do-you-have-to-match-a-gifts-value-a-simple-budget-rule/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/gleich-teuer-zuruckschenken-eine-einfache-budgetregel/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/faut-il-offrir-un-cadeau-de-meme-valeur-la-regle-simple/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/hay-que-igualar-el-valor-de-un-regalo-regla-de-presupuesto/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/preciso-retribuir-um-presente-do-mesmo-valor/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/nuzhno-li-darit-podarok-toy-zhe-stoimosti-prostoe-pravilo/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/do-you-have-to-match-a-gifts-value-a-simple-budget-rule/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/it/blog/come-tenere-un-registro-delle-spese-di-coppia-senza-fare-micromanagement/</loc>
     <lastmod>2025-10-05</lastmod>
     <changefreq>monthly</changefreq>
@@ -47246,6 +47324,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-cut-cooking-energy-costs-without-changing-your-menu/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/ru/blog/nuzhno-li-darit-podarok-toy-zhe-stoimosti-prostoe-pravilo/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/do-you-have-to-match-a-gifts-value-a-simple-budget-rule/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/gleich-teuer-zuruckschenken-eine-einfache-budgetregel/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/faut-il-offrir-un-cadeau-de-meme-valeur-la-regle-simple/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/hay-que-igualar-el-valor-de-un-regalo-regla-de-presupuesto/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/preciso-retribuir-um-presente-do-mesmo-valor/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/ricambiare-un-regalo-di-pari-valore-una-regola-semplice/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/do-you-have-to-match-a-gifts-value-a-simple-budget-rule/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/ru/blog/kak-vesti-obschiy-zhurnal-rashodov-v-pare-bez-mikromenedzhmenta/</loc>
     <lastmod>2025-10-05</lastmod>
     <changefreq>monthly</changefreq>
@@ -53991,6 +54082,19 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/como-gastar-menos-energia-a-cozinhar-sem-mudar-o-menu/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-risparmiare-energia-in-cucina-senza-cambiare-menu/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-sekonomit-elektroenergiyu-na-gotovke-bez-smeny-menyu/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/hi/blog/do-you-have-to-match-a-gifts-value-a-simple-budget-rule/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/do-you-have-to-match-a-gifts-value-a-simple-budget-rule/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/gleich-teuer-zuruckschenken-eine-einfache-budgetregel/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/faut-il-offrir-un-cadeau-de-meme-valeur-la-regle-simple/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/hay-que-igualar-el-valor-de-un-regalo-regla-de-presupuesto/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/preciso-retribuir-um-presente-do-mesmo-valor/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/ricambiare-un-regalo-di-pari-valore-una-regola-semplice/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/nuzhno-li-darit-podarok-toy-zhe-stoimosti-prostoe-pravilo/"/>
   </url>
   <url>
     <loc>https://monee-app.com/hi/blog/how-to-keep-a-spending-log-as-a-couple-without-micromanaging/</loc>

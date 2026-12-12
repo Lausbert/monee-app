@@ -123,6 +123,8 @@ También puedes llevar un conteo sencillo cada mes: “Nivel 1: __ quedadas, Niv
 
 Incluso el mejor plan de 3 niveles no sirve de mucho si sientes presión para ignorarlo cada vez que un amigo propone algo caro.
 
+**Lee también:** [Qué decir si un amigo propone un plan caro](https://monee-app.com/es/blog/que-decir-si-un-amigo-propone-un-plan-caro/)
+
 Ahí entra en juego el **loud budgeting**. Según los artículos sobre esta tendencia, el loud budgeting consiste en **decir abiertamente a tus amistades que estás priorizando el ahorro o el pago de deudas** y explicar por qué ajustas o rechazas ciertos planes, en lugar de poner excusas vagas. [^investopedia] Quienes lo practican suelen notar que: [^investopedia] [^purewow]
 
 - **Gastan menos de más** en restaurantes y ocio.
