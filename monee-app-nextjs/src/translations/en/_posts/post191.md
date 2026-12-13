@@ -42,6 +42,8 @@ Cash advance apps can feel “free” up front, but costs can show up as:
 - **“Tips”** (framed as optional, but sometimes nudged hard)
 - **Indirect costs** like **overdraft fees** if repayment timing causes your account to dip negative
 
+**Related:** [What Is a Negative Balance Buffer? How It Works and Risks](https://monee-app.com/blog/what-is-a-negative-balance-buffer-how-it-works-and-risks/)
+
 A concrete example of why “tips” deserve scrutiny: the U.S. Federal Trade Commission alleged that the cash advance app Dave used misleading marketing and charged undisclosed fees, including “tips” that some consumers didn’t realize they could avoid, plus express fees for instant delivery. The FTC described an express fee range of **$3 to $25** in its complaint/press release. (That’s one company and a set of allegations—not a blanket statement about every app.)  
 
 Another example focused on downstream risk: the Center for Responsible Lending publicized findings from its 2024 report indicating users experienced increased overdrafts after using advance products (reported as a **56% increase in checking account overdrafts** after using an advance product). Again: one report’s findings, not a universal guarantee—use it as a risk signal worth scoring.
