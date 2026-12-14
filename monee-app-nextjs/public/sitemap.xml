@@ -17,7 +17,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/blog/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/"/>
@@ -75,7 +75,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/de/blog/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -133,7 +133,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/fr/blog/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -191,7 +191,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/es/blog/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -249,7 +249,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/pt/blog/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -307,7 +307,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/it/blog/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -365,7 +365,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/ru/blog/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -423,7 +423,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/hi/blog/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -6715,6 +6715,19 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/chi-cucina-paga-meno-la-spesa-un-test-per-dividere-giusto/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/dolzhen-li-tot-kto-gotovit-platit-menshe-za-produkty/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/should-the-cook-pay-less-for-groceries-a-fair-split-test/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/blog/is-it-ok-to-regift-a-simple-rule-to-save-on-gifts/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/ist-weiterverschenken-okay-eine-einfache-regel-zum-sparen/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/peut-on-recycler-un-cadeau-une-regle-pour-economiser/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/esta-bien-reciclar-regalos-una-regla-simple-para-ahorrar/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/e-correto-reoferecer-presentes-uma-regra-para-poupar/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/riciclare-i-regali-si-puo-una-regola-per-risparmiare/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/mozhno-li-peredarivat-podarki-prostoe-pravilo-ekonomii/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/is-it-ok-to-regift-a-simple-rule-to-save-on-gifts/"/>
   </url>
   <url>
     <loc>https://monee-app.com/blog/how-to-keep-a-spending-log-as-a-couple-without-micromanaging/</loc>
@@ -13508,6 +13521,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/should-the-cook-pay-less-for-groceries-a-fair-split-test/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/de/blog/ist-weiterverschenken-okay-eine-einfache-regel-zum-sparen/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/is-it-ok-to-regift-a-simple-rule-to-save-on-gifts/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/peut-on-recycler-un-cadeau-une-regle-pour-economiser/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/esta-bien-reciclar-regalos-una-regla-simple-para-ahorrar/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/e-correto-reoferecer-presentes-uma-regra-para-poupar/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/riciclare-i-regali-si-puo-una-regola-per-risparmiare/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/mozhno-li-peredarivat-podarki-prostoe-pravilo-ekonomii/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/is-it-ok-to-regift-a-simple-rule-to-save-on-gifts/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/de/blog/wie-man-als-paar-ein-ausgabenprotokoll-fuhrt-ohne-mikromanagement/</loc>
     <lastmod>2025-10-05</lastmod>
     <changefreq>monthly</changefreq>
@@ -20290,6 +20316,19 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/chi-cucina-paga-meno-la-spesa-un-test-per-dividere-giusto/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/dolzhen-li-tot-kto-gotovit-platit-menshe-za-produkty/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/should-the-cook-pay-less-for-groceries-a-fair-split-test/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/fr/blog/peut-on-recycler-un-cadeau-une-regle-pour-economiser/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/is-it-ok-to-regift-a-simple-rule-to-save-on-gifts/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/ist-weiterverschenken-okay-eine-einfache-regel-zum-sparen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/esta-bien-reciclar-regalos-una-regla-simple-para-ahorrar/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/e-correto-reoferecer-presentes-uma-regra-para-poupar/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/riciclare-i-regali-si-puo-una-regola-per-risparmiare/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/mozhno-li-peredarivat-podarki-prostoe-pravilo-ekonomii/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/is-it-ok-to-regift-a-simple-rule-to-save-on-gifts/"/>
   </url>
   <url>
     <loc>https://monee-app.com/fr/blog/comment-tenir-un-journal-des-depenses-en-couple-sans-microgerer/</loc>
@@ -27076,6 +27115,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/should-the-cook-pay-less-for-groceries-a-fair-split-test/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/es/blog/esta-bien-reciclar-regalos-una-regla-simple-para-ahorrar/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/is-it-ok-to-regift-a-simple-rule-to-save-on-gifts/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/ist-weiterverschenken-okay-eine-einfache-regel-zum-sparen/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/peut-on-recycler-un-cadeau-une-regle-pour-economiser/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/e-correto-reoferecer-presentes-uma-regra-para-poupar/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/riciclare-i-regali-si-puo-una-regola-per-risparmiare/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/mozhno-li-peredarivat-podarki-prostoe-pravilo-ekonomii/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/is-it-ok-to-regift-a-simple-rule-to-save-on-gifts/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/es/blog/como-llevar-un-registro-de-gastos-en-pareja-sin-microgestionar/</loc>
     <lastmod>2025-10-05</lastmod>
     <changefreq>monthly</changefreq>
@@ -33858,6 +33910,19 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/chi-cucina-paga-meno-la-spesa-un-test-per-dividere-giusto/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/dolzhen-li-tot-kto-gotovit-platit-menshe-za-produkty/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/should-the-cook-pay-less-for-groceries-a-fair-split-test/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/pt/blog/e-correto-reoferecer-presentes-uma-regra-para-poupar/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/is-it-ok-to-regift-a-simple-rule-to-save-on-gifts/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/ist-weiterverschenken-okay-eine-einfache-regel-zum-sparen/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/peut-on-recycler-un-cadeau-une-regle-pour-economiser/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/esta-bien-reciclar-regalos-una-regla-simple-para-ahorrar/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/riciclare-i-regali-si-puo-una-regola-per-risparmiare/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/mozhno-li-peredarivat-podarki-prostoe-pravilo-ekonomii/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/is-it-ok-to-regift-a-simple-rule-to-save-on-gifts/"/>
   </url>
   <url>
     <loc>https://monee-app.com/pt/blog/como-manter-um-registro-de-gastos-em-casal-sem-microgerenciar/</loc>
@@ -40644,6 +40709,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/should-the-cook-pay-less-for-groceries-a-fair-split-test/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/it/blog/riciclare-i-regali-si-puo-una-regola-per-risparmiare/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/is-it-ok-to-regift-a-simple-rule-to-save-on-gifts/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/ist-weiterverschenken-okay-eine-einfache-regel-zum-sparen/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/peut-on-recycler-un-cadeau-une-regle-pour-economiser/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/esta-bien-reciclar-regalos-una-regla-simple-para-ahorrar/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/e-correto-reoferecer-presentes-uma-regra-para-poupar/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/mozhno-li-peredarivat-podarki-prostoe-pravilo-ekonomii/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/is-it-ok-to-regift-a-simple-rule-to-save-on-gifts/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/it/blog/come-tenere-un-registro-delle-spese-di-coppia-senza-fare-micromanagement/</loc>
     <lastmod>2025-10-05</lastmod>
     <changefreq>monthly</changefreq>
@@ -47428,6 +47506,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/should-the-cook-pay-less-for-groceries-a-fair-split-test/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/ru/blog/mozhno-li-peredarivat-podarki-prostoe-pravilo-ekonomii/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/is-it-ok-to-regift-a-simple-rule-to-save-on-gifts/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/ist-weiterverschenken-okay-eine-einfache-regel-zum-sparen/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/peut-on-recycler-un-cadeau-une-regle-pour-economiser/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/esta-bien-reciclar-regalos-una-regla-simple-para-ahorrar/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/e-correto-reoferecer-presentes-uma-regra-para-poupar/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/riciclare-i-regali-si-puo-una-regola-per-risparmiare/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/is-it-ok-to-regift-a-simple-rule-to-save-on-gifts/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/ru/blog/kak-vesti-obschiy-zhurnal-rashodov-v-pare-bez-mikromenedzhmenta/</loc>
     <lastmod>2025-10-05</lastmod>
     <changefreq>monthly</changefreq>
@@ -54199,6 +54290,19 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/quem-cozinha-deve-pagar-menos-nas-compras-do-mercado/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/chi-cucina-paga-meno-la-spesa-un-test-per-dividere-giusto/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/dolzhen-li-tot-kto-gotovit-platit-menshe-za-produkty/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/hi/blog/is-it-ok-to-regift-a-simple-rule-to-save-on-gifts/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/is-it-ok-to-regift-a-simple-rule-to-save-on-gifts/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/ist-weiterverschenken-okay-eine-einfache-regel-zum-sparen/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/peut-on-recycler-un-cadeau-une-regle-pour-economiser/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/esta-bien-reciclar-regalos-una-regla-simple-para-ahorrar/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/e-correto-reoferecer-presentes-uma-regra-para-poupar/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/riciclare-i-regali-si-puo-una-regola-per-risparmiare/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/mozhno-li-peredarivat-podarki-prostoe-pravilo-ekonomii/"/>
   </url>
   <url>
     <loc>https://monee-app.com/hi/blog/how-to-keep-a-spending-log-as-a-couple-without-micromanaging/</loc>

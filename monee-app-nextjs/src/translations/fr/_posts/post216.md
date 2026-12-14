@@ -23,6 +23,8 @@ La plupart du temps, ce n’est pas “toi qui as fait n’importe quoi”. C’
 - **abonnements** qui se cachent derrière un nom de commerçant pas très clair
 - **montants identiques** (cafétéria, transport, copie/impressions) qui se répètent naturellement
 
+**À lire aussi :** [Paiements en attente : comment budgéter les préautorisations par carte](https://monee-app.com/fr/blog/paiements-en-attente-comment-budgeter-les-preautorisations-par-carte/)
+
 L’objectif n’est pas de tout contrôler tout le temps. Juste de savoir faire un **scan rapide** quand tu sens un “bizarre” (ou quand ton solde te surprend).
 
 ## Comment faire le contrôle en 5 minutes (simple et réaliste)

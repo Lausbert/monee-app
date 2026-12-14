@@ -59,3 +59,5 @@ Five Takeaways You Can Adapt
 - Keep it lightweight. The best calendar is the one you can maintain in a few minutes a week.
 
 The mid‑cycle crunch still happens sometimes—plans shift, invoices lag, life clusters. But with a cash flow calendar, it feels less like a judgment and more like a signal. I don’t chase hacks or perfection. I just keep placing the month in front of me, noticing where it bunches, and giving those days a little more breath. The bread tastes the same; I just enjoy it more when the week is spaced.
+
+**Related:** [How to Get Off the Credit Card Float Without a Cash Crunch](https://monee-app.com/blog/how-to-get-off-the-credit-card-float-without-a-cash-crunch/)
