@@ -37,6 +37,8 @@ Look for recently sold items that match yours in condition, model, size, and acc
 
 Then check the costs on your chosen marketplace. For example, **U.S. eBay** lists insertion fees and final value fees, with charges varying by factors such as category and seller setup. Use the applicable [eBay selling-fee guidance](https://www.ebay.com/help/fees-billing/sell-fees-payments/selling-fees-managed-payments-sellers?id=4822) rather than assuming you’ll keep the full selling price.
 
+**Related:** [Do I Need Shipping Insurance When Selling Used Items?](https://monee-app.com/blog/do-i-need-shipping-insurance-when-selling-used-items/)
+
 If you can’t find a convincing comparison, use a cautious estimate. An optimistic price can make a time-consuming sale look more attractive than it is.
 
 ## A hypothetical example

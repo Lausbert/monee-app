@@ -17,7 +17,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/blog/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/"/>
@@ -75,7 +75,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/de/blog/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -133,7 +133,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/fr/blog/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -191,7 +191,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/es/blog/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -249,7 +249,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/pt/blog/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -307,7 +307,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/it/blog/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -365,7 +365,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/ru/blog/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -423,7 +423,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/hi/blog/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -6734,6 +6734,19 @@
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://monee-app.com/blog/fitness-class-packs-vs-drop-in-a-break-even-test/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/kurs-pakete-oder-einzelstunde-der-break-even-test/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/carte-de-cours-ou-cours-a-lunite-seuil-de-rentabilite/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/bono-de-clases-o-clase-suelta-cual-te-sale-mas-barato/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/pacote-de-aulas-ou-aula-avulsa-qual-compensa-mais/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/pacchetto-lezioni-o-lezione-singola-quando-conviene/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/abonement-na-fitnes-ili-razovye-zanyatiya-chto-vygodnee/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/fitness-class-packs-vs-drop-in-a-break-even-test/"/>
   </url>
   <url>
     <loc>https://monee-app.com/blog/how-to-keep-a-spending-log-as-a-couple-without-micromanaging/</loc>
@@ -13540,6 +13553,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/is-it-ok-to-regift-a-simple-rule-to-save-on-gifts/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/de/blog/kurs-pakete-oder-einzelstunde-der-break-even-test/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/fitness-class-packs-vs-drop-in-a-break-even-test/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/carte-de-cours-ou-cours-a-lunite-seuil-de-rentabilite/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/bono-de-clases-o-clase-suelta-cual-te-sale-mas-barato/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/pacote-de-aulas-ou-aula-avulsa-qual-compensa-mais/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/pacchetto-lezioni-o-lezione-singola-quando-conviene/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/abonement-na-fitnes-ili-razovye-zanyatiya-chto-vygodnee/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/fitness-class-packs-vs-drop-in-a-break-even-test/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/de/blog/wie-man-als-paar-ein-ausgabenprotokoll-fuhrt-ohne-mikromanagement/</loc>
     <lastmod>2025-10-05</lastmod>
     <changefreq>monthly</changefreq>
@@ -20335,6 +20361,19 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/riciclare-i-regali-si-puo-una-regola-per-risparmiare/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/mozhno-li-peredarivat-podarki-prostoe-pravilo-ekonomii/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/is-it-ok-to-regift-a-simple-rule-to-save-on-gifts/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/fr/blog/carte-de-cours-ou-cours-a-lunite-seuil-de-rentabilite/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/fitness-class-packs-vs-drop-in-a-break-even-test/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/kurs-pakete-oder-einzelstunde-der-break-even-test/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/bono-de-clases-o-clase-suelta-cual-te-sale-mas-barato/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/pacote-de-aulas-ou-aula-avulsa-qual-compensa-mais/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/pacchetto-lezioni-o-lezione-singola-quando-conviene/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/abonement-na-fitnes-ili-razovye-zanyatiya-chto-vygodnee/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/fitness-class-packs-vs-drop-in-a-break-even-test/"/>
   </url>
   <url>
     <loc>https://monee-app.com/fr/blog/comment-tenir-un-journal-des-depenses-en-couple-sans-microgerer/</loc>
@@ -27134,6 +27173,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/is-it-ok-to-regift-a-simple-rule-to-save-on-gifts/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/es/blog/bono-de-clases-o-clase-suelta-cual-te-sale-mas-barato/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/fitness-class-packs-vs-drop-in-a-break-even-test/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/kurs-pakete-oder-einzelstunde-der-break-even-test/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/carte-de-cours-ou-cours-a-lunite-seuil-de-rentabilite/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/pacote-de-aulas-ou-aula-avulsa-qual-compensa-mais/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/pacchetto-lezioni-o-lezione-singola-quando-conviene/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/abonement-na-fitnes-ili-razovye-zanyatiya-chto-vygodnee/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/fitness-class-packs-vs-drop-in-a-break-even-test/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/es/blog/como-llevar-un-registro-de-gastos-en-pareja-sin-microgestionar/</loc>
     <lastmod>2025-10-05</lastmod>
     <changefreq>monthly</changefreq>
@@ -33929,6 +33981,19 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/riciclare-i-regali-si-puo-una-regola-per-risparmiare/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/mozhno-li-peredarivat-podarki-prostoe-pravilo-ekonomii/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/is-it-ok-to-regift-a-simple-rule-to-save-on-gifts/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/pt/blog/pacote-de-aulas-ou-aula-avulsa-qual-compensa-mais/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/fitness-class-packs-vs-drop-in-a-break-even-test/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/kurs-pakete-oder-einzelstunde-der-break-even-test/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/carte-de-cours-ou-cours-a-lunite-seuil-de-rentabilite/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/bono-de-clases-o-clase-suelta-cual-te-sale-mas-barato/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/pacchetto-lezioni-o-lezione-singola-quando-conviene/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/abonement-na-fitnes-ili-razovye-zanyatiya-chto-vygodnee/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/fitness-class-packs-vs-drop-in-a-break-even-test/"/>
   </url>
   <url>
     <loc>https://monee-app.com/pt/blog/como-manter-um-registro-de-gastos-em-casal-sem-microgerenciar/</loc>
@@ -40728,6 +40793,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/is-it-ok-to-regift-a-simple-rule-to-save-on-gifts/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/it/blog/pacchetto-lezioni-o-lezione-singola-quando-conviene/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/fitness-class-packs-vs-drop-in-a-break-even-test/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/kurs-pakete-oder-einzelstunde-der-break-even-test/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/carte-de-cours-ou-cours-a-lunite-seuil-de-rentabilite/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/bono-de-clases-o-clase-suelta-cual-te-sale-mas-barato/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/pacote-de-aulas-ou-aula-avulsa-qual-compensa-mais/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/abonement-na-fitnes-ili-razovye-zanyatiya-chto-vygodnee/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/fitness-class-packs-vs-drop-in-a-break-even-test/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/it/blog/come-tenere-un-registro-delle-spese-di-coppia-senza-fare-micromanagement/</loc>
     <lastmod>2025-10-05</lastmod>
     <changefreq>monthly</changefreq>
@@ -47525,6 +47603,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/is-it-ok-to-regift-a-simple-rule-to-save-on-gifts/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/ru/blog/abonement-na-fitnes-ili-razovye-zanyatiya-chto-vygodnee/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/fitness-class-packs-vs-drop-in-a-break-even-test/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/kurs-pakete-oder-einzelstunde-der-break-even-test/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/carte-de-cours-ou-cours-a-lunite-seuil-de-rentabilite/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/bono-de-clases-o-clase-suelta-cual-te-sale-mas-barato/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/pacote-de-aulas-ou-aula-avulsa-qual-compensa-mais/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/pacchetto-lezioni-o-lezione-singola-quando-conviene/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/fitness-class-packs-vs-drop-in-a-break-even-test/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/ru/blog/kak-vesti-obschiy-zhurnal-rashodov-v-pare-bez-mikromenedzhmenta/</loc>
     <lastmod>2025-10-05</lastmod>
     <changefreq>monthly</changefreq>
@@ -54309,6 +54400,19 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/e-correto-reoferecer-presentes-uma-regra-para-poupar/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/riciclare-i-regali-si-puo-una-regola-per-risparmiare/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/mozhno-li-peredarivat-podarki-prostoe-pravilo-ekonomii/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/hi/blog/fitness-class-packs-vs-drop-in-a-break-even-test/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/fitness-class-packs-vs-drop-in-a-break-even-test/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/kurs-pakete-oder-einzelstunde-der-break-even-test/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/carte-de-cours-ou-cours-a-lunite-seuil-de-rentabilite/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/bono-de-clases-o-clase-suelta-cual-te-sale-mas-barato/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/pacote-de-aulas-ou-aula-avulsa-qual-compensa-mais/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/pacchetto-lezioni-o-lezione-singola-quando-conviene/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/abonement-na-fitnes-ili-razovye-zanyatiya-chto-vygodnee/"/>
   </url>
   <url>
     <loc>https://monee-app.com/hi/blog/how-to-keep-a-spending-log-as-a-couple-without-micromanaging/</loc>

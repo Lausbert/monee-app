@@ -13,6 +13,8 @@ Start with two realistic estimates: what the item could sell for in its current 
 
 Look for recent sales of the same model or similar items, matching condition, accessories, and selling location. eBay’s [pricing guidance](https://export.ebay.com/en/first-steps/how-to-price-your-items/) recommends checking completed listings to see what comparable items have sold for. Within those results, distinguish actual sales from listings that ended without a buyer.
 
+**Related:** [Do I Need Shipping Insurance When Selling Used Items?](https://monee-app.com/blog/do-i-need-shipping-insurance-when-selling-used-items/)
+
 Then subtract the selling costs for each option, including applicable platform fees, packaging, and delivery costs you cover.
 
 Check the fee schedule for your country and account. For example, [eBay’s U.S. selling fees](https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822) depend on factors including category, and its final value fee calculation includes more than the item price. Don’t assume every extra dollar in the sale price reaches your pocket.
