@@ -62,6 +62,8 @@ Ein knappes Budget ist kein Problem. Es ist eher eine Aufgabe für Ihre Kreativi
 
 Angenommen, Sie nehmen in einer Saison an drei Wichtelrunden teil: im Büro mit 15 Euro, im Freundeskreis mit 20 Euro und in der Familie mit 25 Euro. Das sind 60 Euro, plus rund 10 Euro für Papier und Karten. Gemessen am durchschnittlich geplanten Geschenkbudget von 263 Euro aus der HDE-Umfrage wäre damit gut ein Viertel schon weg, bevor ein einziges Geschenk für die engsten Menschen gekauft ist.
 
+**Passend dazu:** [Wie viel solltest du bei Sammlungen im Büro geben?](https://monee-app.com/de/blog/wie-viel-solltest-du-bei-sammlungen-im-buro-geben/)
+
 Das ist kein Grund, auf Wichteln zu verzichten. Es lohnt sich aber, die Runden von Anfang an im Weihnachtsbudget einzuplanen. Wer Geschenke über das ganze Jahr hinweg plant, behält leichter den Überblick. Wie das geht, erklärt der Beitrag [Geburtstags-Budget: Ein jährliches Geschenkbudget festlegen – ohne zu raten](https://monee-app.com/de/blog/geburtstags-budget-ein-jahrliches-geschenkbudget-festlegen-ohne-zu-raten/).
 
 ## Und wenn das Limit für Sie zu hoch ist?

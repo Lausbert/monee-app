@@ -66,6 +66,8 @@ Le temps compte beaucoup, même s’il n’apparaît pas directement dans le bud
 
 Il y a aussi la question du logement. Acheter une machine quand on prévoit de déménager dans quatre mois n’est pas forcément pratique, même si le calcul semble avantageux.
 
+**À lire aussi :** [Faut-il acheter une machine à pain ? Le coût par pain](https://monee-app.com/fr/blog/faut-il-acheter-une-machine-a-pain-le-cout-par-pain/)
+
 ## Et si le budget ne permet pas un achat neuf ?
 
 Une machine d’occasion peut déplacer le seuil de rentabilité très rapidement. Avec un lave-linge à 120 € et 30 € de transport, le coût de départ tombe à 150 €.
