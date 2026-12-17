@@ -47,6 +47,8 @@ Controlla anche quando arriva davvero lo stipendio. Durante le feste le date di 
 
 **Scegli un obiettivo di rimborso.** Mettilo per iscritto: "Saldo delle feste di X $ estinto entro [mese]". Dividi il saldo per il numero di mesi e otterrai la rata mensile. Se quella cifra non rientra nel tuo budget, sposta la data, non l'obiettivo. Nello stesso sondaggio di LendingTree, il [63% di chi si era indebitato per le feste negli Stati Uniti prevedeva di metterci tre mesi o più per ripagare](https://www.lendingtree.com/credit-cards/study/holiday-debt-tariffs/). Tagliare il traguardo in primavera è del tutto normale.
 
+**Leggi anche:** [Posso cambiare la data della rata del mutuo? 4 passaggi](https://monee-app.com/it/blog/posso-cambiare-la-data-della-rata-del-mutuo-4-passaggi/)
+
 **Scegli un ordine.** Se hai più saldi da ripagare, ci sono due approcci diffusi che funzionano:
 
 - **Prima il tasso d'interesse più alto.** È il metodo che fa risparmiare di più.
