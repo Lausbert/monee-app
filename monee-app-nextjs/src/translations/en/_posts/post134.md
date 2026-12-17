@@ -2,6 +2,8 @@
 title: "How to Use the 100 Envelope Challenge to Jump-Start Your Savings"
 excerpt: "The 100 envelope challenge turns saving into a simple, visual game. Here’s how to make it fit your real budget, avoid cash pitfalls, and actually finish a version that works for you."
 keywords: "100 envelope challenge,100 envelope savings challenge,100 day money challenge,envelope money saving challenge,cash stuffing challenge,envelope savings tracker,budgeting challenges for beginners,savings goals"
+seoTitle: "100 Envelope Challenge: How It Works and How to Start"
+metaDescription: "In the 100 envelope savings challenge, you pick one numbered envelope a day for 100 days and add that amount. See how to fit it to your budget."
 ---
 The first time I tried the 100 envelope challenge, my desk looked like a tiny paper forest.
 

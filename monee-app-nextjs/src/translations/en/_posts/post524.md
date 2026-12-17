@@ -2,8 +2,8 @@
 title: "What Is a Negative Balance Buffer? How It Works and Risks"
 excerpt: "A negative balance buffer lets your bank account dip below zero by a small amount without an overdraft fee. Here's how these cushions work in the US, where they end, and what they can't protect you from."
 keywords: "negative balance buffer, overdraft buffer, overdraft cushion, fee-free overdraft, overdraft fees, checking account buffer, Chime SpotMe, Chase Overdraft Assist"
-seoTitle: "Negative Balance Buffer: How It Works and the Risks"
-metaDescription: "A negative balance buffer lets you go slightly below zero without an overdraft fee. Learn how US banks set these limits and the risks of relying on them."
+seoTitle: "Negative Balance Buffer: What It Is and How It Works"
+metaDescription: "A negative balance buffer lets your bank account go below zero without an overdraft fee, within a set limit. Learn how it works and its risks."
 ---
 It's Thursday night. Your rent cleared earlier than you expected, and the coffee you just tapped for pushed your checking account to **–$14.37**. You wait for the overdraft fee alert. It doesn't come.
 
