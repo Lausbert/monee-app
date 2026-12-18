@@ -1,4 +1,4 @@
-# इंप्रेसम
+# कानूनी जानकारी
 
 Stephan Lerner  
 Oldesloer Weg 9  

@@ -1,4 +1,4 @@
-# Импрессум
+# Сведения о владельце сайта
 
 Stephan Lerner  
 Oldesloer Weg 9  
@@ -6,7 +6,7 @@ Oldesloer Weg 9
 
 #### Контакты
 
-электронная почта: info@monee-app.com
+Электронная почта: info@monee-app.com
 
 #### НДС (VAT)
 

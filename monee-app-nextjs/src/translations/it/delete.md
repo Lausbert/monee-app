@@ -1,9 +1,9 @@
 # Elimina il tuo account Monee
 
-Puoi eliminare il tuo account da solo aprendo Monee sul tuo dispositivo. Poi tocca su 'Impostazioni' (icona dell'ingranaggio) e poi su 'Profilo'. Ora tocca su 'Elimina profilo'. Tutti i tuoi dati saranno eliminati permanentemente immediatamente e non potranno essere ripristinati.
+Per eliminare il tuo account, apri Monee sul tuo dispositivo. Tocca «Impostazioni» (icona dell’ingranaggio), poi «Profilo» e infine «Elimina profilo». Tutti i tuoi dati verranno eliminati subito e in modo definitivo. Non potrai recuperarli.
 
-In alternativa, sentiti libero di inviarmi il tuo account Apple o Google a [info@monee-app.com](mailto:info@monee-app.com) e me ne occuperò io per te.
+In alternativa, puoi inviarmi il tuo account Apple o Google a [info@monee-app.com](mailto:info@monee-app.com) e me ne occuperò io.
 
-Sarò felice se mai ti venisse voglia di usare Monee di nuovo.
+Mi farà piacere se un giorno vorrai tornare a usare Monee.
 
 Stephan Lerner

@@ -1,3 +1,3 @@
-# Unisciti all'Account
+# Unisciti al conto
 
-Devi installare Monee prima di poterti unire a un account.
+Per unirti a un conto devi prima installare Monee.

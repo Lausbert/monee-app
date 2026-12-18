@@ -1,0 +1,94 @@
+.blog-header, .blog-single-header-section, .subpage { padding-top: clamp(32px, 5vw, 72px); }
+.blog-header, .blog-single-header-section { padding-bottom: 44px; }
+.blog-header p { color: var(--text); font-size: 1.2rem; margin-top: 8px; }
+.blog-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 315px), 1fr)); gap: 24px; }
+.blog-card, .related-post-card {
+  background: white;
+  border: 1px solid var(--line);
+  padding: clamp(22px, 2.2vw, 30px);
+  border-radius: 26px;
+}
+.blog-card-content { display: flex; flex-direction: column; height: 100%; gap: 18px; }
+.blog-card-author, .blog-single-author, .author-bio-content, .author-linkedin-link {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+.blog-card-author-avatar { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; object-position: top; }
+.blog-card-author-name, .blog-single-author-name { font-weight: 600; font-size: .94rem; }
+.blog-card-date, .blog-single-date, .older-posts-date, .related-post-meta { font-size: .84rem; color: var(--text); }
+.blog-card-title, .blog-single-container h3 { font-size: 1.4rem; }
+.blog-card-title a, .related-post-card a, .older-posts-link { color: inherit; text-decoration: none; }
+.blog-card-title a:hover, .related-post-card a:hover, .older-posts-link:hover { color: var(--link); }
+.blog-card-excerpt, .related-post-excerpt, .author-bio-description { font-size: .94rem; color: var(--text); }
+.blog-card-footer { margin-top: auto; }
+.blog-read-more { font-size: .9rem; }
+.guest-post-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-top: 32px;
+  padding: clamp(18px, 3vw, 26px);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: var(--wash);
+  font-size: .94rem;
+  color: var(--text);
+}
+.guest-post-note--listing { margin-top: var(--space); }
+.guest-post-note-icon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: white;
+  color: var(--link);
+}
+.guest-post-note-title { margin-bottom: 4px; font-weight: 700; color: var(--ink); }
+.guest-post-note-link { font-weight: 600; }
+.older-posts-section, .blog-single-related-posts { margin-top: var(--space); }
+.older-posts-list { padding: 0; list-style: none; margin-top: 30px; }
+.older-posts-item { border-top: 1px solid var(--line); }
+.older-posts-link, .related-post-meta { display: flex; align-items: baseline; justify-content: space-between; gap: 8px 26px; flex-wrap: wrap; }
+.older-posts-link { padding-block: 18px; font-weight: 550; }
+.older-posts-date { font-weight: 400; }
+.subpage .page, .blog-single-container { max-width: 760px; margin-inline: auto; }
+.blog-single-meta-header { margin-top: 28px; }
+.markdown-body {
+  line-height: 1.72;
+  font-size: 1.075rem;
+  color: #304144;
+  h1, h2, h3, h4 { color: var(--ink); margin-block: 1.6em .65em; }
+  h1:first-child { margin-top: 0; }
+  h2 { font-size: clamp(1.45rem, 3vw, 1.85rem); }
+  h3 { font-size: 1.32rem; }
+  h4 { font-size: 1.12rem; }
+  p, ol, ul, pre, table { margin-block: 0 1.15em; }
+  ul, ol { padding-left: 1.35em; }
+  li + li { margin-top: .38em; }
+  li::marker { color: var(--link); }
+  blockquote { margin: 1.5em 0; padding: 1em 1.3em; background: var(--wash); border-left: 3px solid var(--primary); }
+  blockquote > :last-child { margin-bottom: 0; }
+  pre, table { display: block; overflow: auto; }
+  table { border-collapse: collapse; font-size: .94rem; }
+  th, td { padding: 10px 14px; border: 1px solid var(--line); }
+  th { background: var(--wash); }
+  hr { margin-block: 2em; border: none; border-top: 1px solid var(--line); }
+}
+.blog-single-cta-section { margin: 48px 0; padding: 36px 20px; background: var(--wash); border-radius: 28px; text-align: center; }
+.blog-single-cta-buttons .downloadButtonsContainer { margin-top: 22px; justify-content: center; }
+.author-bio-content { align-items: flex-start; margin-top: 24px; gap: 22px; }
+.author-bio-avatar { flex: none; }
+.author-bio-description, .related-post-excerpt { margin-block: 10px; }
+.author-linkedin-link { gap: 8px; font-size: .9rem; }
+.linkedin-icon { width: 18px; height: 18px; }
+.related-posts-grid { margin-top: 22px; display: grid; gap: 16px; }
+.related-post-title { font-size: 1.2rem; }
+.related-post-cta { color: var(--link); font-weight: 600; }
+@media (max-width: 600px) {
+  .markdown-body { font-size: 1rem; }
+  .author-bio-content { flex-direction: column; }
+  .blog-header, .blog-single-header-section { padding-bottom: 30px; }
+}

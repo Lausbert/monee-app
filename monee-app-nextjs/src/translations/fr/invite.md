@@ -1,3 +1,3 @@
-# Rejoindre un Compte
+# Rejoindre un compte
 
-Vous devez installer Monee avant de pouvoir rejoindre un compte.
+Tu dois installer Monee avant de pouvoir rejoindre un compte.

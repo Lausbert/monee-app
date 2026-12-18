@@ -1,61 +1,36 @@
-import useTranslations from '../hooks/useTranslations';
+import {
+  PenLine, ChartColumn, Target, House, Wallet, ArrowLeftRight, Repeat,
+  Shapes, Search, Globe, ArrowDownUp, MonitorSmartphone, LockKeyhole,
+  CalendarDays, Forward, DoorOpen, ShieldCheck, Gift,
+} from 'lucide-react';
 
-export default function Features({ featuresListKey, translations }) {
-  const { t, isLoading } = useTranslations(translations);
-  
-  if (isLoading) {
-    return <div>Loading features...</div>;
-  }
-  
-  // Direct access to global.features if available in translations
-  let features = [];
-  
-  // Try to access using direct access first if translations has global.features
-  if (translations?.global?.features && Array.isArray(translations.global.features)) {
-    features = translations.global.features;
-  } 
-  // Fallback to using featuresListKey if specified
-  else if (featuresListKey && translations) {
-    const pathParts = featuresListKey.split('.');
-    let current = translations;
-    
-    // Navigate through the object structure
-    for (const part of pathParts) {
-      if (current && current[part] !== undefined) {
-        current = current[part];
-      } else {
-        current = null;
-        break;
-      }
-    }
-    
-    // Set features to the found array
-    if (current && Array.isArray(current)) {
-      features = current;
-    } 
-  }
+const icons = {
+  '✍️': PenLine, '📊': ChartColumn, '🎯': Target, '🏠': House, '➕': Wallet,
+  '💸': ArrowLeftRight, '🔁': Repeat, '🗂️': Shapes, '🔍': Search, '🌍': Globe,
+  '📤': ArrowDownUp, '🧩': MonitorSmartphone, '🔐': LockKeyhole, '🔒': LockKeyhole,
+  '📅': CalendarDays, '🗓️': CalendarDays, '🔄': Forward, '🚪': DoorOpen,
+  '🛡️': ShieldCheck, '🎉': Gift,
+};
 
+export default function Features({ translations }) {
+  const features = translations.global.features ?? translations.features;
   return (
-    <div className="features">
-      {features && features.length > 0 ? (
-        features.map((feature, index) => (
-          <div key={index} className="feature">
-            <div>
-              {feature.emoji && (
-                <span className="emoji-icon">
-                  {feature.emoji}
-                </span>
-              )}
+    <section className="container" id="features">
+      <h2>{translations.global.features_label}</h2>
+      <div className="features">
+        {features.map(({ emoji, title, description }) => {
+          const Icon = icons[emoji];
+          return (
+            <div className="feature" key={title}>
+              <span aria-hidden="true">{Icon ? <Icon size={22} strokeWidth={1.8} /> : emoji}</span>
+              <div>
+                <h3>{title}</h3>
+                <p>{description}</p>
+              </div>
             </div>
-            <div className="featureText">
-              {feature.title && <h3>{feature.title}</h3>}
-              {feature.description && <p>{feature.description}</p>}
-            </div>
-          </div>
-        ))
-      ) : (
-        <div>No features found to display</div>
-      )}
-    </div>
+          );
+        })}
+      </div>
+    </section>
   );
 }

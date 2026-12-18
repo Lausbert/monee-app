@@ -4,7 +4,6 @@ import siteConfig from '@/lib/siteConfig';
 import { remark } from 'remark';
 import html from 'remark-html';
 import Head from 'next/head';
-import Header from '@/components/Header';
 
 export async function getStaticProps({ locale }) {
   const currentLocale = locale || siteConfig.defaultLanguage;
@@ -80,9 +79,8 @@ export default function ImprintPage({ translations, pageTranslations, contentHtm
         <link rel="alternate" hreflang="x-default" href="https://monee-app.com/imprint/" />
       </Head>
       
-      <div className="headerBackground subPageHeaderBackground">
+      <div className="subpage">
         <div className="container subPageContainer">
-          <Header translations={translations} />
           <article className="page markdown-body">
             <div dangerouslySetInnerHTML={{ __html: contentHtml }} />
           </article>

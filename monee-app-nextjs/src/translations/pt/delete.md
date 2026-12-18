@@ -1,9 +1,9 @@
-# Eliminar a tua conta Monee
+# Excluir sua conta do Monee
 
-Podes eliminar a tua conta tu mesmo abrindo o Monee no teu dispositivo. Depois toca em 'Definições' (ícone da engrenagem) e depois em 'Perfil'. Agora toca em 'Eliminar perfil'. Todos os teus dados serão eliminados permanentemente imediatamente e não podem ser restaurados.
+Para excluir sua conta, abra o Monee no seu dispositivo. Toque em “Configurações” (ícone de engrenagem), depois em “Perfil” e, por fim, em “Excluir Perfil”. Todos os seus dados serão excluídos imediatamente e de forma permanente. Não será possível recuperá-los.
 
-Alternativamente, sente-te à vontade para me enviares a tua conta Apple ou Google para [info@monee-app.com](mailto:info@monee-app.com) e eu trato disso por ti.
+Se preferir, envie sua conta Apple ou Google para [info@monee-app.com](mailto:info@monee-app.com) e eu cuido disso para você.
 
-Fico feliz se alguma vez te apetecer usar o Monee novamente.
+Vou ficar feliz se um dia você quiser voltar a usar o Monee.
 
 Stephan Lerner

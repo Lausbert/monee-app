@@ -1,3 +1,3 @@
-﻿# Hesaba Katıl
+﻿# Hesaba katıl
 
-Bir hesaba katılmadan önce Monee'yi yüklemen gerekiyor.
+Bir hesaba katılmadan önce Monee’yi yüklemen gerekiyor.

@@ -2,7 +2,6 @@ import { useRouter } from 'next/router';
 import Head from 'next/head';
 import Image from 'next/image';
 import Link from 'next/link';
-import Header from '@/components/Header';
 import AppStoreButton from '@/components/AppStoreButton';
 import GuestPostNote, { guestPostContactPoint } from '@/components/GuestPostNote';
 import { getBlogPostBySlug, getAllBlogPosts, markdownToHtml, getRelatedPosts } from '@/lib/blog';
@@ -33,7 +32,7 @@ export default function BlogPost({ post, content, allTranslations, commonTransla
 
   // Prefer a post-specific image for sharing, with sensible fallbacks
   const shareImage = toAbsoluteUrl(
-    post.meta.image || post.meta.coverImage || post.meta.authorImage || siteConfig.cover_image || siteConfig.app_icon
+    post.meta.image || post.meta.coverImage || post.meta.authorImage || siteConfig.app_icon
   );
   const formattedDate = new Date(post.meta.date).toLocaleDateString(locale, {
     year: 'numeric',
@@ -226,7 +225,6 @@ export default function BlogPost({ post, content, allTranslations, commonTransla
       {/* Colored header section with navigation */}
       <div className="blog-single-header-section">
         <div className="container subPageContainer">
-          <Header translations={allTranslations} />
           <div className="blog-single-container" aria-label="Blog navigation">
             {/* Title and meta in colored section */}
             <div className="blog-single-header-content">
@@ -351,7 +349,7 @@ export default function BlogPost({ post, content, allTranslations, commonTransla
                         
                         return (
                           <article key={relatedPost.slug} className="related-post-card">
-                            <Link href={`/${locale !== 'en' ? locale + '/' : ''}blog/${relatedPost.slug}/`}>
+                            <Link href={`/blog/${relatedPost.slug}/`}>
                               <div className="related-post-content">
                                 <h4 className="related-post-title">
                                   {relatedPost.meta.title}
@@ -450,12 +448,12 @@ export async function getStaticProps({ params, locale }) {
   
   return {
     props: {
-      post,
+      post: { slug: post.slug, meta: post.meta },
       content,
       allTranslations,
       commonTranslations,
       translatedSlugs,
-      relatedPosts,
+      relatedPosts: relatedPosts.map(({ slug, meta }) => ({ slug, meta })),
       appStoreData,
     },
     // Pure SSG - no revalidation, pages generated only at build time

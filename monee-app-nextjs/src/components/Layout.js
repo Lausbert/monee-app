@@ -1,8 +1,6 @@
 import Head from 'next/head';
 import { useRouter } from 'next/router';
 import siteConfig from '../lib/siteConfig'; // Corrected import path
-import Footer from './Footer'; // Import the Footer component
-import HeaderBackground from './HeaderBackground'; // Import the new HeaderBackground component
 import JsonLd from './JsonLd'; // Import the JsonLd component
 import useTranslations from '@/hooks/useTranslations'; // Import the useTranslations hook
 
@@ -76,9 +74,7 @@ export default function Layout({ children, pageTitle, title, pageDescription, de
       {/* Add JSON-LD structured data */}
       <JsonLd translations={globalTranslations || translations} currentLocale={locale} />
       
-      <HeaderBackground /> {/* Add the background image wrapper component */}
       <main>{children}</main>
-      <Footer />
     </>
   );
 }

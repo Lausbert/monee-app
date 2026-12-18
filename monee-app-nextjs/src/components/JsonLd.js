@@ -6,17 +6,19 @@ const JsonLd = ({ translations, currentLocale = 'en' }) => {
   const appName = translations?.global?.app_name || siteConfig.app_name;
   const appDescription = translations?.global?.app_description || siteConfig.app_description;
   const appKeywords = translations?.global?.app_keywords || siteConfig.app_keywords;
-  const appScreenshot = translations?.global?.app_screenshot || 'assets/screenshot_en.webp';
+  const appScreenshot = translations?.global?.app_screenshot || 'assets/ios-en.webp';
   
   // Get translated feature list from translations
   const getFeatureList = () => {
-    if (translations?.global?.features && Array.isArray(translations.global.features)) {
-      return translations.global.features.map(feature => feature.title);
+    const features = translations?.global?.features ?? translations?.features;
+    if (Array.isArray(features)) {
+      return features.map(feature => feature.title);
     }
     // Fallback to English feature list
     return [
       "Quick & Easy Entry",
       "Insightful Overview", 
+      "Budgets",
       "Shared Household",
       "Unlimited Accounts",
       "Unlimited Transactions",
@@ -24,7 +26,7 @@ const JsonLd = ({ translations, currentLocale = 'en' }) => {
       "Custom Categories",
       "Powerful Filters",
       "Worldwide Currencies",
-      "Export Data",
+      "Import & Export Data",
       "Seamless Across Devices",
       "Biometric & Code Protection",
       "Flexible Monthly Start",
@@ -42,7 +44,7 @@ const JsonLd = ({ translations, currentLocale = 'en' }) => {
     "name": appName,
     "description": appDescription,
     "applicationCategory": "FinanceApplication",
-    "operatingSystem": "iOS",
+    "operatingSystem": "iOS, Android",
     "url": currentLocale === 'en' ? siteConfig.site_url : `${siteConfig.site_url}/${currentLocale}/`,
     "downloadUrl": siteConfig.appstore_link,
     "image": `${siteConfig.site_url}/${appScreenshot}`,

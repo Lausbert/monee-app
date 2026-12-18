@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import useTranslations from '@/hooks/useTranslations';
 
 const MOBILE_BREAKPOINT = 768;
-const TABLET_BREAKPOINT = 992;
+const TABLET_BREAKPOINT = 1181;
 
 const Reviews = ({ translations: translationsProp, reviews: reviewsProp } = {}) => {
   const { t, translations: translationData } = useTranslations(
@@ -118,7 +118,7 @@ const Reviews = ({ translations: translationsProp, reviews: reviewsProp } = {}) 
               <div className="reviewTitle">
                 <h4>{review.title}</h4>
               </div>
-              <div className="reviewStars">{review.stars || '⭐️⭐️⭐️⭐️⭐️'}</div>
+              <div className="reviewStars">{review.stars || '★★★★★'}</div>
               <p className="reviewBody">{review.body}</p>
               <p className="reviewAuthor">- {review.reviewerNickname}</p>
             </div>
@@ -129,7 +129,7 @@ const Reviews = ({ translations: translationsProp, reviews: reviewsProp } = {}) 
         <div className="reviewsNav">
           <button 
             className="reviewsNavPrev" 
-            aria-label={t('reviews.previous') || "Previous"} 
+            aria-label="←"
             onClick={() => goToSlide(activeSlide - 1)}
             disabled={activeSlide === 0}
             style={{ opacity: activeSlide === 0 ? '0.5' : '1' }}
@@ -138,8 +138,10 @@ const Reviews = ({ translations: translationsProp, reviews: reviewsProp } = {}) 
           </button>
           <div className="reviewsNavDots">
             {Array.from({ length: totalSlides }).map((_, i) => (
-              <div 
-                key={i} 
+              <button type="button"
+                aria-label={String(i + 1)}
+                aria-current={i === activeSlide ? "true" : undefined}
+                key={i}
                 className={`reviewsNavDot ${i === activeSlide ? 'active' : ''}`}
                 onClick={() => goToSlide(i)}
               />
@@ -147,7 +149,7 @@ const Reviews = ({ translations: translationsProp, reviews: reviewsProp } = {}) 
           </div>
           <button 
             className="reviewsNavNext" 
-            aria-label={t('reviews.next') || "Next"} 
+            aria-label="→"
             onClick={() => goToSlide(activeSlide + 1)}
             disabled={activeSlide === totalSlides - 1}
             style={{ opacity: activeSlide === totalSlides - 1 ? '0.5' : '1' }}

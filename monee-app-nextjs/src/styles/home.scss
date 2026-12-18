@@ -1,0 +1,129 @@
+.hero {
+  position: relative;
+  isolation: isolate;
+  &::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset-inline: 0;
+    bottom: calc(-1 * var(--space));
+    height: calc(clamp(165px, 15vw, 225px) + var(--space));
+    background: url(/assets/arc.svg) center / 100% 100% no-repeat;
+    mask-image: linear-gradient(black 54%, transparent);
+    pointer-events: none;
+  }
+}
+.hero-inner {
+  display: grid;
+  grid-template-columns: 1fr 47%;
+  align-items: center;
+  padding-block: clamp(32px, 4vw, 62px) clamp(65px, 6vw, 90px);
+}
+.app-info { padding: 0 5% 6% 0; }
+.app-name { color: var(--text); font-size: 1.03rem; font-weight: 600; margin-bottom: 12px; }
+.app-info h1 {
+  font-size: clamp(2.65rem, 4.95vw, 4.08rem);
+  line-height: 1.04;
+  letter-spacing: -.035em;
+  text-wrap: pretty;
+  font-weight: 800;
+  margin-bottom: 36px;
+}
+:lang(hi) .app-info h1 { line-height: 1.25; letter-spacing: normal; }
+.ratings { margin-top: 28px; color: var(--text); font-size: .88rem; }
+.ratings strong { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; color: var(--ink); margin-bottom: 4px; }
+.ratings span, .reviewStars { color: #b97809; font-size: 1.1rem; letter-spacing: .06em; }
+.devices { position: relative; aspect-ratio: .95; }
+.devices > div {
+  position: absolute;
+  filter: drop-shadow(0 18px 16px #16393728) drop-shadow(0 4px 3px #172e301a);
+  &::after { content: ""; position: absolute; inset: 0; background-size: 100% 100%; }
+  img { position: absolute; height: auto; }
+}
+.iphone {
+  width: 50%;
+  aspect-ratio: 1470/3000;
+  top: 0;
+  left: 3%;
+  transform: rotate(-5deg);
+  img { width: 89.8%; left: 5.1%; top: 2.2%; border-radius: 13% / 6%; }
+  &::after { background-image: url(/assets/iphone.webp); }
+}
+.pixel {
+  container-type: inline-size;
+  width: 44%;
+  aspect-ratio: 1205/2535;
+  top: 8%;
+  right: 3%;
+  transform: rotate(6deg);
+  .pixel-screen, &::before { width: 89.63%; left: 4.9%; top: 2.17%; border-radius: 8.1% / 3.6%; }
+  .pixel-screen {
+    position: absolute;
+    aspect-ratio: 1080 / 2424;
+    overflow: hidden;
+    background-color: white;
+    background-repeat: no-repeat;
+    background-size: 100% auto;
+    background-position: calc(100cqw * 52 / 1205) 0;
+    img { clip-path: polygon(0 4.25%, 35% 4.25%, 35% 0, 100% 0, 100% 100%, 0 100%); }
+  }
+  &::before { content: ""; position: absolute; height: 95.62%; background: url(/assets/mask.webp) center/100% 100%; z-index: 1; }
+  &::after { background-image: url(/assets/pixel.webp); }
+}
+#features { padding-block: var(--space); }
+.features { margin-top: 42px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px 4%; }
+.feature { display: flex; align-items: start; gap: 15px; }
+.feature span { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: #9fdedc; }
+.feature:nth-child(6n+2) span { background: #d0baf0; }
+.feature:nth-child(6n+3) span { background: #efebc0; }
+.feature:nth-child(6n+4) span { background: #f0bcb9; }
+.feature:nth-child(6n+5) span { background: #afd2ec; }
+.feature:nth-child(6n) span { background: #f7d9b8; }
+.feature h3 { font-size: 1.1rem; margin: 3px 0 7px; }
+.feature p, .reviewBody { font-size: .94rem; color: var(--text); }
+.reviews { background: var(--wash); padding-block: 56px; }
+.reviewsGridContainer { margin: auto; width: min(1110px, 94%); overflow: hidden; }
+.reviewsGrid, .reviewsNav, .reviewsNavDots { display: flex; gap: 30px; }
+.reviewCard { width: 350px; flex: none; background: white; border-radius: 26px; padding: 28px; overflow-wrap: anywhere; }
+.reviewStars { margin: 8px 0; }
+.reviewBody { max-height: 12.4em; overflow-y: auto; }
+.reviewAuthor { margin-top: 16px; font-size: .87rem; font-weight: 600; }
+.reviewsNav, .reviewsNavDots { align-items: center; justify-content: center; }
+.reviewsNav { margin-top: 26px; gap: 18px; }
+.reviewsNav > button { width: 42px; height: 42px; border-radius: 50%; background: white; font-size: 1.5rem; }
+.reviewsNavDots { gap: 7px; }
+.reviewsNavDot { padding: 0; width: 7px; height: 7px; border-radius: 50%; background: #a7c7c5; cursor: pointer; }
+.reviewsNavDot.active { background: var(--link); }
+.newsletter { padding-top: var(--space); text-align: center; }
+.newsletter p { margin-top: 12px; color: var(--text); }
+.ml-block-form { display: flex; gap: 12px; justify-content: center; margin: 26px auto 0; max-width: 540px; }
+.ml-form-formContent { flex: 1; }
+.form-control, .primary { border-radius: 99px; min-height: 50px; width: 100%; padding-inline: 24px; }
+.primary { box-shadow: inset 0 1px 2px #ffffff66, 0 2px 5px #18262914; }
+.form-control { border: 1px solid #adbfbd; }
+.form-control.is-invalid { border-color: #b63229; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+@media (max-width: 1181px) {
+  .reviewCard { width: 300px; }
+  .reviewsGridContainer { width: 630px; }
+}
+@media (max-width: 992px) {
+  .features { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 768px) {
+  .hero-inner { display: flex; flex-direction: column; gap: 36px; }
+  .app-info { width: min(100%, 540px); padding: 0; text-align: center; }
+  .app-info .downloadButtonsContainer { justify-content: center; }
+  .app-name { font-size: .9rem; margin-bottom: 7px; }
+  .app-info h1 { text-wrap: balance; font-size: clamp(2.2rem, 8.8vw, 3rem); margin-bottom: 23px; }
+  .ratings { margin-top: 16px; font-size: .8rem; }
+  .ratings strong { justify-content: center; margin: 0; }
+  .devices { width: min(93%, 440px); }
+  .reviewsGridContainer { width: 280px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+  .reviewCard { width: 280px; scroll-snap-align: start; padding: 22px; }
+  .reviewsNavDots { display: none; }
+}
+@media (max-width: 640px) {
+  .features { grid-template-columns: 1fr; gap: 26px; margin-top: 30px; }
+  .ml-block-form { flex-direction: column; }
+}

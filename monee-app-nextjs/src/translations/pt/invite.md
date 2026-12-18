@@ -1,3 +1,3 @@
-# Juntar-se à Conta
+# Entrar na Conta
 
-Precisa de instalar o Monee antes de poder juntar-se a uma conta.
+Você precisa instalar o Monee antes de entrar em uma conta.

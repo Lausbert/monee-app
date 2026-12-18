@@ -1,3 +1,4 @@
+import { Handshake } from 'lucide-react';
 import siteConfig from '@/lib/siteConfig';
 
 const MAIL_SUBJECT = 'Business inquiry via monee-app.com';
@@ -20,7 +21,7 @@ const GuestPostNote = ({ blogTranslations = {}, className = '' }) => {
   return (
     <aside className={`guest-post-note ${className}`.trim()} aria-label={blogTranslations.guest_post_title}>
       <span className="guest-post-note-icon" aria-hidden="true">
-        <i className="fas fa-handshake"></i>
+        <Handshake size={20} />
       </span>
       <div className="guest-post-note-text">
         <p className="guest-post-note-title">{blogTranslations.guest_post_title}</p>

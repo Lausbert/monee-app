@@ -17,17 +17,13 @@ global:
   app_name: Monee - Haushaltsbuch
   app_description: Monee gibt dir die Kontrolle über deine Finanzen zurück.
   app_keywords: Haushaltsbuch, Finanzplanung, Ausgabentracker, Budget-App, Finanzmanagement, Persönliche Finanzen, Sparziele  
-  app_screenshot: "assets/screenshot_de.webp"
+  app_screenshot: "assets/ios-de.webp"
+  headline: "Endlich verstehen, wo dein Geld hingeht."
+  features_label: "Funktionen"
   iphone_preview_alt: "iPhone Vorschau der Monee App"
   ios_app_country: de
   app_store_badge_alt: "Im App Store laden"
-  play_store_badge_alt: "Demnächst bei Google Play"
-  award:
-    title: "🥳 Monee hat den TheAppNote.com-Award \"Beste Haushaltsbuch App 2025\" gewonnen"
-    link: "https://www.theappnote.de/award/beste-haushaltsbuch-app-2025"
-    short_title: "Award gewonnen 2025"
-    badge_title: "Beste Haushaltsbuch App 2025"
-    badge_subtitle: "TheAppNote Award"
+  play_store_badge_alt: "Google Play"
   product_hunt:
     title: "🚀 Monee ist jetzt live auf Product Hunt"
   eu_store_notice:
@@ -147,6 +143,9 @@ global:
     - title: Übersicht & Einblicke
       description: Sieh genau, wohin dein Geld fließt – mit monatlichen Zusammenfassungen von Einnahmen und Ausgaben.
       emoji: 📊
+    - title: "Budgets"
+      description: "Lege für eine oder mehrere Kategorien ein Budget fest und sieh, wie viel noch übrig ist."
+      emoji: 🎯
     - title: Gemeinsamer Haushalt
       description: Lade andere ein und verwaltet eure Finanzen gemeinsam – ideal für Familien oder WGs.
       emoji: 🏠
@@ -168,11 +167,11 @@ global:
     - title: Weltweite Währungen
       description: Nutze jede Währung – ideal für Reisende oder internationale Nutzer.
       emoji: 🌍
-    - title: Daten exportieren
-      description: Exportiere deine Finanzdaten jederzeit – ganz einfach.
+    - title: "Daten importieren & exportieren"
+      description: "Importiere Buchungen und exportiere sie als Excel- oder CSV-Datei, PDF-Bericht oder Sankey-Diagramm."
       emoji: 📤
     - title: Nahtlos auf allen Geräten
-      description: Nutze Monee auf iPhone, iPad und Mac – deine Daten werden automatisch synchronisiert.
+      description: Nutze Monee auf Android, iPhone, iPad und Mac – deine Daten werden automatisch synchronisiert.
       emoji: 🧩
     - title: Schutz mit Face ID, Touch ID & Code
       description: Schütze deine Daten mit Face ID, Touch ID oder einem persönlichen Code.

@@ -1,30 +1,17 @@
 import Layout from "@/components/Layout";
-import Header from "@/components/Header";
 import AppInfo from "@/components/AppInfo";
-import IphonePreview from "@/components/IphonePreview";
+import DevicePreview from "@/components/DevicePreview";
 import Features from "@/components/Features";
 import Reviews from "@/components/Reviews";
 import Newsletter from "@/components/Newsletter";
 import { getTranslations } from "@/lib/i18n";
 import { fetchAppStoreData } from "@/lib/appstore";
 import siteConfig from "@/lib/siteConfig";
-import { Geist, Geist_Mono } from "next/font/google";
-
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
 
 export default function HomePage({
   translations,
   reviewTranslations,
   commonTranslations,
-  globalTranslations,
   allTranslations,
   appStoreData,
 }) {
@@ -35,28 +22,14 @@ export default function HomePage({
       title={translations.title}
       description={translations.description}
     >
-      <div className="container">
-        <Header translations={allTranslations} />
-      </div>
-      <div className="hero-section">
-        <IphonePreview translations={translations} />
-        <AppInfo
-          translations={allTranslations}
-          appNameKey="global.app_name"
-          appDescriptionKey="global.app_description"
-          appStoreData={appStoreData}
-          ratings={{
-            starsKey: "global.app_ratings.stars",
-            scoreKey: "global.app_ratings.score",
-            countKey: "global.app_ratings.count",
-            downloadsKey: "global.app_ratings.downloads"
-          }}
-        />
-      </div>
+      <section className="hero">
+        <div className="container hero-inner">
+          <AppInfo translations={allTranslations} appStoreData={appStoreData} />
+          <DevicePreview translations={allTranslations.global} />
+        </div>
+      </section>
+      <Features translations={allTranslations} />
       <Reviews translations={reviewTranslations} />
-      <div className="container">
-        <Features featuresListKey="features" translations={allTranslations} />
-      </div>
       <Newsletter translations={allTranslations} />
     </Layout>
   );

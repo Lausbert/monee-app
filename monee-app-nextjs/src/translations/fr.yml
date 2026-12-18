@@ -1,55 +1,51 @@
 titles:
   blog: "Blog"
-  privacy: "Politique de Confidentialité"
-  imprint: "Mentions Légales"
-  invite: "Rejoindre un Compte"
+  privacy: "Politique de confidentialité"
+  imprint: "Mentions légales"
+  invite: "Rejoindre un compte"
   android: "Application Android"
 
 global:
-  coming_soon: "Bientôt Disponible"
+  coming_soon: "Bientôt disponible"
   newsletter: "Newsletter"
-  newsletter_signup: "Soyez les premiers à être informés de nouvelles fonctionnalités majeures !"
+  newsletter_signup: "Découvre les grandes nouveautés en avant-première !"
   email: "E-mail"
-  subscribe: "S'abonner"
-  newsletter_thank_you: "Merci !"
-  newsletter_success: "Vous vous êtes inscrit avec succès à la liste des abonnés."
-  page_title: Monee - Suivi de Budget et de Dépenses
-  app_name: Monee - Suivi de Budget et de Dépenses
-  app_description: Monee vous redonne le contrôle de vos finances.
-  app_keywords: application de budget, suivi des dépenses, gestion d'argent, finances personnelles, planification financière, suivi d'épargne, objectifs financiers  
-  app_screenshot: "assets/screenshot_fr.webp"
-  iphone_preview_alt: "Aperçu iPhone de l'application Monee"
+  subscribe: "S’abonner"
+  newsletter_thank_you: "Merci !"
+  newsletter_success: "Ton inscription à la newsletter est confirmée."
+  page_title: Monee - Suivi du budget et des dépenses
+  app_name: Monee - Suivi du budget et des dépenses
+  app_description: Monee te redonne le contrôle de tes finances.
+  app_keywords: application de budget, suivi des dépenses, gestion d’argent, finances personnelles, planification financière, suivi d’épargne, objectifs financiers
+  app_screenshot: "assets/ios-fr.webp"
+  headline: "Découvre enfin où va ton argent."
+  features_label: "Fonctionnalités"
+  iphone_preview_alt: "Aperçu de Monee sur iPhone"
   ios_app_country: fr
-  app_store_badge_alt: "Télécharger dans l'App Store"
-  play_store_badge_alt: "Bientôt disponible sur Google Play"
-  award:
-    title: "🥳 Monee a remporté le prix TheAppNote.com \"Meilleure Application de Suivi de Budget 2025\""
-    link: "https://www.theappnote.fr/award/budget-et-suivi-de-depenses-2025"
-    short_title: "Prix remporté 2025"
-    badge_title: "MBudget et suivi de dépenses 2025"
-    badge_subtitle: "TheAppNote Award"
+  app_store_badge_alt: "Télécharger sur l’App Store"
+  play_store_badge_alt: "Google Play"
   product_hunt:
     title: "🚀 Monee est maintenant en ligne sur Product Hunt"
   eu_store_notice:
-    title: "Information importante pour l'UE"
+    title: "Information importante pour l’UE"
     greeting: "Bonjour à toutes et à tous,"
-    message_1: "J'ai mis à jour mes informations chez Apple."
-    message_2: "Pendant la vérification, Apple a retiré temporairement Monee des App Stores dans l'UE."
-    message_3: "Monee devrait être de nouveau disponible dans les prochains jours. Merci à toutes les personnes qui soutiendront ensuite Monee avec une note positive afin d'atténuer la perte de classement."
+    message_1: "J’ai mis à jour mes informations chez Apple."
+    message_2: "Pendant la vérification, Apple a retiré temporairement Monee des App Stores dans l’UE."
+    message_3: "Monee devrait être de nouveau disponible dans les prochains jours. Merci à toutes les personnes qui soutiendront ensuite Monee avec une note positive afin d’atténuer la perte de classement."
     signature: "Bien à vous, Stephan"
     image_alt: "Stephan Lerner"
   app_ratings:
     stars: "⭐️⭐️⭐️⭐️⭐️"
-    score: "Note Globale : 4.9 / 5.0"
-    count: "Basé sur plus de 20.000 avis"
-    downloads: "Plus de 500.000 téléchargements dans le monde"
+    score: "Note globale : 4,9 / 5,0"
+    count: "D’après plus de 20 000 notes et avis"
+    downloads: "Plus de 500 000 téléchargements dans le monde"
   reviews:
     - title: "Excellente application !!"
       body: "En plus du fait qu'un livre de comptes est un outil super utile et important, je pense que le développeur a vraiment réussi un coup de maître avec Monee ! C'est clair, intuitif et facile à utiliser, toutes les fonctions essentielles sont incluses et il y a bien sûr une analyse des revenus et dépenses. Je n'ai plus besoin d'aucune autre application... et tout cela est complètement gratuit et sans publicité. Respect et un grand merci au développeur !!!"
       reviewerNickname: "Jürgen A."
       createdDate: "11/02/2025"
     - title: "Incroyablement claire et magnifiquement conçue !"
-      body: "J'ai utilisé une autre application pour enregistrer mes dépenses pendant six ans et j'ai changé pour celle-ci il y a quelques semaines : elle est beaucoup plus jolie, plus légère, plus moderne et bien plus facile à utiliser. Et dans la dernière mise à jour, le développeur a même exaucé mon souhait de pouvoir utiliser l'application en solo. ❤️ Je suis absolument ravie ! 🙏🏻🤩 L'application est fantastique et le développeur répond très rapidement aux questions. Au top !"
+      body: "J'ai utilisé une autre application pour enregistrer mes dépenses pendant six ans et j'ai changé pour celle-ci il y a quelques semaines : elle est beaucoup plus jolie, plus légère, plus moderne et bien plus facile à utiliser. Et dans la mise à jour d’aujourd’hui, le développeur a même exaucé mon souhait de pouvoir utiliser l'application en solo. ❤️ Je suis absolument ravie ! 🙏🏻🤩 L'application est fantastique et le développeur répond très rapidement aux questions. Au top !"
       reviewerNickname: "Lukulli"
       createdDate: "11/02/2025"
     - title: "Application parfaite pour suivre les dépenses et les revenus"
@@ -64,7 +60,7 @@ global:
       body: "Il faut vraiment reconnaître que c'est une application de première classe. Et le fait qu'elle soit totalement gratuite et sans publicité mérite plus qu'une simple révérence. 🙂"
       reviewerNickname: "TimeForIOTA"
       createdDate: "09/01/2025"
-    - title: "Monee – La meilleure application financière au quotidien !"
+    - title: "Monee – Une excellente application financière au quotidien !"
       body: "J'utilise Monee depuis un certain temps et j'en suis absolument ravi ! L'application est intuitive, bien organisée et rend incroyablement facile le suivi de mes finances. J'apprécie particulièrement la disposition claire des catégories, la synchronisation automatique et les analyses utiles. Grâce à Monee, j'ai toujours mes revenus et dépenses sous contrôle—sans tableaux compliqués ni calculs fastidieux. Si vous cherchez une application financière fiable et moderne, c'est celle-ci. Je la recommande vivement !"
       reviewerNickname: "DG#4"
       createdDate: "08/03/2025"
@@ -137,78 +133,81 @@ global:
       reviewerNickname: "M.B.19935"
       createdDate: "15/07/2024"
     - title: "Très conviviale"
-      body: "Je cherchais un moyen simple de surveiller et catégoriser mes dépenses avec précision. Cette application répond à mes besoins, est très facile à utiliser, rapide à comprendre, sans fioritures inutiles et merveilleusement sans publicité ni coût. Je suis extrêmement heureux d'avoir trouvé cette application et je remercie le développeur. Respect pour le fait qu'en trois mois d'utilisation, il n'y a pas eu une seule panne."
+      body: "Je cherchais un moyen simple de surveiller et catégoriser mes dépenses avec précision. Cette application répond à mes besoins, est très facile à utiliser, rapide à comprendre, sans fioritures inutiles et merveilleusement sans publicité ni coût. L’application me donne entière satisfaction et je remercie le développeur. Respect pour le fait qu'en trois mois d'utilisation, il n'y a pas eu une seule panne."
       reviewerNickname: "Privatuser14"
       createdDate: "08/03/2025"
   features:
-    - title: Saisie Rapide & Facile
-      description: Entrez le montant, choisissez une catégorie, et ajoutez une note si besoin — fait en secondes !
+    - title: "Saisie simple et rapide"
+      description: "Saisis le montant, choisis une catégorie et ajoute une note si tu veux. C’est fait en quelques secondes !"
       emoji: ✍️
-    - title: Aperçu Perspicace
-      description: Voyez exactement où va votre argent avec des résumés mensuels de vos revenus et dépenses.
+    - title: "Vue d’ensemble et analyse"
+      description: "Vois où va ton argent grâce aux bilans mensuels de tes revenus et dépenses."
       emoji: 📊
-    - title: Budget Partagé
-      description: Invitez d'autres personnes et gérez facilement les finances partagées — parfait pour les familles ou colocataires.
+    - title: "Budgets"
+      description: "Fixe un budget pour une ou plusieurs catégories et vois combien il te reste."
+      emoji: 🎯
+    - title: "Finances du foyer"
+      description: "Invite d’autres personnes à gérer vos finances avec toi. C’est idéal en famille ou en colocation."
       emoji: 🏠
-    - title: Comptes Illimités
-      description: Créez autant de comptes séparés que nécessaire — pour différentes personnes, objectifs ou projets.
+    - title: "Comptes illimités"
+      description: "Crée autant de comptes que tu veux, pour différentes personnes ou pour chacun de tes objectifs ou projets."
       emoji: ➕
-    - title: Transactions Illimitées
-      description: Ajoutez autant d'entrées de revenus et dépenses que vous le souhaitez. Sans limites.
+    - title: "Transactions illimitées"
+      description: "Enregistre autant de revenus et de dépenses que tu veux."
       emoji: 💸
-    - title: Transactions Récurrentes
-      description: Suivez automatiquement les revenus ou dépenses répétitifs en toute simplicité.
+    - title: "Transactions récurrentes"
+      description: "Gère automatiquement tes revenus et dépenses récurrents, sans stress."
       emoji: 🔁
-    - title: Catégories Personnalisées
-      description: Organisez vos finances à votre façon avec des catégories que vous définissez.
+    - title: "Catégories personnalisées"
+      description: "Organise tes finances avec tes propres catégories."
       emoji: 🗂️
-    - title: Filtres Puissants
-      description: Trouvez exactement ce que vous cherchez en filtrant les transactions par type, fréquence ou personnes impliquées.
+    - title: "Filtres avancés"
+      description: "Retrouve les transactions que tu cherches en filtrant par type, fréquence ou personne."
       emoji: 🔍
-    - title: Devises Mondiales
-      description: Utilisez n'importe quelle devise — parfait pour les voyageurs ou utilisateurs internationaux.
+    - title: "Devises du monde entier"
+      description: "Utilise la devise de ton choix, en voyage comme à l’étranger."
       emoji: 🌍
-    - title: Exportation de Données
-      description: Exportez vos données financières quand vous en avez besoin.
+    - title: "Import et export de données"
+      description: "Importe tes transactions et exporte-les sous forme de fichier Excel ou CSV, de rapport PDF ou de diagramme de Sankey."
       emoji: 📤
-    - title: Fluide sur tous les Appareils
-      description: Utilisez Monee sur votre iPhone, iPad et Mac — avec vos données synchronisées entre tous les appareils.
+    - title: "Sur tous tes appareils"
+      description: "Utilise Monee sur Android, iPhone, iPad et Mac. Tes données se synchronisent automatiquement."
       emoji: 🧩
-    - title: Protection Biométrique & par Code
-      description: Protégez vos données avec Face ID, Touch ID ou un code d'accès.
+    - title: "Protection par Face ID, Touch ID ou code"
+      description: "Protège tes données avec Face ID, Touch ID ou un code d’accès."
       emoji: 🔐
-    - title: Début de Mois Flexible
-      description: Définissez le début de votre mois financier au jour que vous préférez.
+    - title: "Début de mois flexible"
+      description: "Choisis le jour où commence ton mois budgétaire."
       emoji: 📅
-    - title: Transfert de Solde
-      description: Reportez facilement votre solde restant au mois suivant.
+    - title: "Report du solde"
+      description: "Reporte facilement ton solde restant au mois suivant."
       emoji: 🔄
-    - title: Pas d'Inscription
-      description: Commencez immédiatement — pas d'inscription, pas de tracas.
+    - title: "Sans inscription"
+      description: "Commence tout de suite, sans te connecter ni créer de compte."
       emoji: 🚪
-    - title: Pas de Pub, Pas de Suivi
-      description: Profitez d'une expérience propre et privée sans publicités ni suivi de données.
+    - title: "Sans publicité ni suivi"
+      description: "Utilise Monee sans publicité ni suivi de tes données."
       emoji: 🛡️
-    - title: 100% Gratuit
-      description: Toutes les fonctionnalités incluses sans frais — pas d'abonnements, pas d'achats intégrés.
+    - title: "100 % gratuit"
+      description: "Toutes les fonctionnalités sont gratuites, sans abonnement ni achats intégrés."
       emoji: 🎉
 
 blog:
   title: "Blog"
-  subtitle: "Dernières Mises à Jour et Conseils"
-  read_more: "Lire Plus"
+  subtitle: "Dernières mises à jour et conseils"
+  read_more: "Lire la suite"
   older_posts_heading: "Articles plus anciens"
-  back_to_blog: "Retour au Blog"
+  back_to_blog: "Retour au blog"
   published_on: "Publié le"
   no_posts: "Aucun article de blog disponible pour le moment."
-  about_author: "À Propos de l'Auteur"
-  connect_linkedin: "Se Connecter sur LinkedIn"
-  discover_app: "Découvrez Monee - Suivi Budget & Dépenses"
+  about_author: "À propos de l’auteur"
+  connect_linkedin: "Se connecter sur LinkedIn"
+  discover_app: "Découvre Monee - Suivi du budget et des dépenses"
   guest_post_title: "Partenariats et demandes professionnelles"
   guest_post_text: "Pour les collaborations, partenariats et contributions à ce blog :"
-  related_posts: "Articles Similaires"
-  continue_reading: "Continuer la lecture"
-  keywords: "blog, finances personnelles, budgétisation, gestion d'argent, conseils financiers, conseils budgétaires, suivi de budget, gestion des dépenses"
+  related_posts: "Articles similaires"
+  continue_reading: "Lire la suite"
+  keywords: "blog, finances personnelles, budgétisation, gestion d’argent, conseils financiers, conseils budgétaires, suivi de budget, gestion des dépenses"
 
 reviews:
   previous: "Précédent"

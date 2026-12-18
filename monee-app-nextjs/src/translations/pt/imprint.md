@@ -1,13 +1,13 @@
-# Impressão
+# Aviso legal
 
 Stephan Lerner  
 Oldesloer Weg 9  
 21614 Buxtehude
 
-#### Contacto
+#### Contato
 
-e-mail: info@monee-app.com
+E-mail: info@monee-app.com
 
-#### Imposto sobre o Valor Acrescentado
+#### Imposto sobre o Valor Agregado
 
-O número de identificação do Imposto sobre o Valor Acrescentado (IVA) é: DE 356 998 319
+O número de identificação para fins do Imposto sobre o Valor Agregado (IVA) é DE 356 998 319

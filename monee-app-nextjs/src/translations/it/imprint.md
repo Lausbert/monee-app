@@ -1,4 +1,4 @@
-# Impressionante
+# Note legali
 
 Stephan Lerner  
 Oldesloer Weg 9  
@@ -8,6 +8,6 @@ Oldesloer Weg 9
 
 e-mail: info@monee-app.com
 
-#### Imposta sul Valore Aggiunto
+#### Imposta sul valore aggiunto
 
-Il numero di identificazione dell'Imposta sul Valore Aggiunto (IVA) è: DE 356 998 319
+Numero di identificazione IVA: DE 356 998 319
