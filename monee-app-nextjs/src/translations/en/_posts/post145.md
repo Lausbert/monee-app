@@ -209,6 +209,8 @@ This is closest to the climate‑aligned benchmark and the versions described by
 
 Some wardrobe guides suggest using the Rule of 5 as a per‑season framework rather than per year, especially at the beginning ([RUSSH](https://www.russh.com/rule-of-5-challenge-reduce-fashion-consumption/); [Autum Love](https://www.autumlove.com/blog/wardrobe-rules-that-actually-work); [JudyP Apparel](https://judypapparel.com/blogs/judyp-fabrics/capsule-wardrobe-outfits)).
 
+**Related:** [How to Use the 100 Envelope Challenge to Jump-Start Your Savings](https://monee-app.com/blog/how-to-use-the-100-envelope-challenge-to-jump-start-your-savings/)
+
 - **Rule:** Up to 5 new pieces per season (for example, every 3 months), combined with a **30‑piece capsule** for that season ([Who What Wear](https://www.whowhatwear.com/how-to-capsule-wardrobe)).
 - **Supports:** Learning your style, reducing decision fatigue, moderating spending without a big shock.
 - **Twist:** Within each season, you still keep a Big Five note and use pause rules and wish lists.

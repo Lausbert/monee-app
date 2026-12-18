@@ -146,6 +146,8 @@ Use these to lock in agreement:
 
 A baby’s needs don’t care about your spreadsheet. Soft caps define “typical” spend, not a ceiling. If you go over for good reasons, you don’t need a debate—just notice trends. If you exceed a cap three months in a row, adjust the cap or reduce elsewhere. The goal is a budget that flexes with reality.
 
+**Related:** [How Much Should You Spend on a Baby Shower Gift?](https://monee-app.com/blog/how-much-should-you-spend-on-a-baby-shower-gift/)
+
 **Make Automation Do the Quiet Work**
 
 A light, shared tracker prevents most disagreements:

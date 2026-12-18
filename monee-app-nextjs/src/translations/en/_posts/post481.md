@@ -11,6 +11,8 @@ To split party costs fairly with a co-host, have one short money conversation be
 
 Think of this like reading a recipe before you start cooking. If one host is planning a backyard barbecue and the other is planning a catered dinner, the arguments start at checkout.
 
+**Related:** [How Much Should You Spend on a Dinner Party Host Gift?](https://monee-app.com/blog/how-much-should-you-spend-on-a-dinner-party-host-gift/)
+
 Settle these points up front:
 
 1. **Total budget.** Pick a number you both can afford, plus a small buffer for surprises (ice, extra cups, a last-minute grocery run).

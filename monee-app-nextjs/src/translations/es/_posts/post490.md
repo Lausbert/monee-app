@@ -89,7 +89,7 @@ Comprar con antelación no tiene por qué significar perderte una oferta posteri
 
 Cuando los regalos se compran a lo largo de dos o tres meses, es fácil perder la cuenta de lo que has gastado. Un fondo para regalos ayuda. Puedes crearlo en cualquier herramienta de presupuesto o hacer lo mismo en papel.
 
-Si usas Monee, puedes [crear cuentas separadas para distintas personas, objetivos o proyectos](https://monee-app.com), como una cuenta de "Regalos de Navidad". También puedes crear tus propias categorías, por ejemplo una por cada hijo o familiar, y hacer que los saldos sobrantes pasen al mes siguiente. Esto resulta útil cuando el dinero para regalos de octubre no se gasta hasta la Cyber Week. Monee también admite hogares compartidos, así que tu pareja puede registrar compras y evitáis comprar dos veces el mismo regalo. Es gratis y actualmente está disponible para iPhone, iPad y Mac.
+Si usas Monee, puedes [crear cuentas separadas para distintas personas, objetivos o proyectos](https://monee-app.com), como una cuenta de "Regalos de Navidad". También puedes crear tus propias categorías, por ejemplo una por cada hijo o familiar, y hacer que los saldos sobrantes pasen al mes siguiente. Esto resulta útil cuando el dinero para regalos de octubre no se gasta hasta la Cyber Week. Monee también admite hogares compartidos, así que tu pareja puede registrar compras y evitáis comprar dos veces el mismo regalo. Es gratis y está disponible para iPhone, iPad, Mac y Android.
 
 ## En resumen
 

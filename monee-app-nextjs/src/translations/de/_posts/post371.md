@@ -39,6 +39,8 @@ Damit landet der Einstieg schnell in der Kategorie **Standard bis Full**. Diese 
 
 Auch beim Wasser ist die Handwäsche nicht automatisch überlegen. Kärcher nennt für einen SB-Waschplatz einen durchschnittlichen Bedarf von rund **80 Litern pro Wäsche**. Fahrzeugwaschanlagen benötigen je nach Technik und Programm **150 bis 350 Liter**, können einen großen Teil davon aber aufbereiten und erneut nutzen ([Kärcher](https://www.kaercher.com/de/professional/know-how/wasserrecycling-waschanlage.html)). Bei einer unkontrollierten Schlauchwäsche zu Hause werden laut Motus Magazin schnell **200 bis 300 Liter** verbraucht ([Motus Magazin](https://www.motusmagazin.de/aktuelles/wasserverbrauch-autowaesche/)).
 
+**Passend dazu:** [SB-Waschbox Kosten: So zahlst du weniger pro Wäsche](https://monee-app.com/de/blog/sb-waschbox-kosten-so-zahlst-du-weniger-pro-wasche/)
+
 Entscheidend ist also nicht allein, wie viel Wasser durch die Anlage fließt, sondern wie viel Frischwasser gebraucht und wie das Abwasser behandelt wird.
 
 ## Der Zeit-Test: Die unsichtbaren Minuten

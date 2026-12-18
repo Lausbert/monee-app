@@ -89,7 +89,7 @@ Comprar cedo não significa necessariamente perder uma promoção posterior.
 
 Quando os presentes são comprados ao longo de dois ou três meses, é fácil perder a noção de quanto você já gastou. Um fundo para presentes ajuda. Você pode criar um em qualquer ferramenta de orçamento ou fazer a mesma coisa no papel.
 
-Se você usa o Monee, pode [criar contas separadas para diferentes pessoas, metas ou projetos](https://monee-app.com), como uma conta "Presentes de Fim de Ano". Também pode criar suas próprias categorias, por exemplo uma para cada filho ou parente, e deixar que os saldos restantes passem para o mês seguinte. Isso é útil quando o dinheiro dos presentes de outubro só é gasto na Cyber Week. O Monee também permite o compartilhamento entre membros da casa, então seu parceiro ou parceira também pode registrar compras e vocês evitam comprar o mesmo presente duas vezes. Ele é gratuito e está disponível atualmente para iPhone, iPad e Mac.
+Se você usa o Monee, pode [criar contas separadas para diferentes pessoas, metas ou projetos](https://monee-app.com), como uma conta "Presentes de Fim de Ano". Também pode criar suas próprias categorias, por exemplo uma para cada filho ou parente, e deixar que os saldos restantes passem para o mês seguinte. Isso é útil quando o dinheiro dos presentes de outubro só é gasto na Cyber Week. O Monee também permite o compartilhamento entre membros da casa, então seu parceiro ou parceira também pode registrar compras e vocês evitam comprar o mesmo presente duas vezes. Ele é gratuito e está disponível para iPhone, iPad, Mac e Android.
 
 ## Conclusão
 

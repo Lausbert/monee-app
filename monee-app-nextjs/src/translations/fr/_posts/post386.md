@@ -45,6 +45,8 @@ Pour calculer le nombre de lessives nécessaires avant que la machine soit renta
 
 Avec une lessive par semaine, la machine atteint son seuil de rentabilité après environ un an. Avec deux lessives par semaine, cela prend seulement six mois.
 
+**À lire aussi :** [Comment décider entre abonnement annuel et mensuel avec le calcul du seuil de rentabilité](https://monee-app.com/fr/blog/comment-decider-entre-abonnement-annuel-et-mensuel-avec-le-calcul-du-seuil-de-rentabilite/)
+
 Évidemment, ces chiffres changent selon la situation. Une laverie moins chère, une machine d’occasion ou l’absence de sèche-linge peuvent complètement modifier le résultat.
 
 ## Les coûts que j’avais oubliés
@@ -63,6 +65,8 @@ Il faut aussi penser à :
 Le temps compte beaucoup, même s’il n’apparaît pas directement dans le budget. Une heure à attendre chaque semaine peut être acceptable si la laverie est à côté et que j’en profite pour lire. Avec vingt minutes de trajet sous la pluie, l’expérience est différente.
 
 Il y a aussi la question du logement. Acheter une machine quand on prévoit de déménager dans quatre mois n’est pas forcément pratique, même si le calcul semble avantageux.
+
+**À lire aussi :** [Faut-il acheter une machine à pain ? Le coût par pain](https://monee-app.com/fr/blog/faut-il-acheter-une-machine-a-pain-le-cout-par-pain/)
 
 ## Et si le budget ne permet pas un achat neuf ?
 

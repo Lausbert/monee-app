@@ -155,6 +155,8 @@ Antes/depois — Tampando o vazamento de compras duplicadas
 - Depois: Uma lista compartilhada + voz ajustada; duplicatas evitadas. €[ ].
 - Melhora líquida por ida: €[ ] economizados.
 
+**Leia também:** [Como Parar Cobranças Duplicadas: Uma Verificação de 5 Minutos](https://monee-app.com/pt/blog/como-parar-cobrancas-duplicadas-uma-verificacao-de-5-minutos/)
+
 Visão rápida de clareza nas compras
 - Total de compras no período: €[ ]
 - Duplicatas evitadas (contagem): [ ]

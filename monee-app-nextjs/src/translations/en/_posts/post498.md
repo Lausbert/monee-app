@@ -82,7 +82,7 @@ A useful question to ask yourself: **What do you most want your child to take aw
 
 Losses are easy to underestimate because each one feels small. Writing them down for a few months shows you whether this is a $20 annoyance or a real budget leak.
 
-You can do this in a notebook, a spreadsheet or a budgeting app. With Monee, for example, you can [create your own categories and add a note to each expense](https://monee-app.com/), so you could set up a "Lost & replaced" category and note what the item was. Monee also lets you invite family members to manage shared finances, and it runs on iPhone, iPad and Mac.
+You can do this in a notebook, a spreadsheet or a budgeting app. With Monee, for example, you can [create your own categories and add a note to each expense](https://monee-app.com/), so you could set up a "Lost & replaced" category and note what the item was. Monee also lets you invite family members to manage shared finances, and it runs on iPhone, iPad, Mac and Android.
 
 Once you have a few months of data, ask:
 

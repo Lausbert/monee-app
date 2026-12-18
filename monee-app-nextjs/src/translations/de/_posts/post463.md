@@ -78,7 +78,7 @@ Meist zahlt eine Person das ganze Taxi und die anderen geben ihr Geld zurück. D
 - **Schick die Rechnung sofort in den Gruppenchat**, solange noch alle wissen, wer wo ausgestiegen ist.
 - **Behalte die offenen Beträge im Blick**, besonders wenn ihr öfter zusammen unterwegs seid.
 
-Für den letzten Punkt kann eine App helfen. In der Haushaltsbuch-App **Monee** kannst du laut [Hersteller](https://monee-app.com/) gemeinsame Konten anlegen, andere Leute einladen und Buchungen nach beteiligten Personen filtern. Die App ist kostenlos und ohne Werbung. Eine automatische Berechnung, wer wem wie viel schuldet, nennt der Hersteller nicht. Die Aufteilung selbst rechnest du also mit einer der Methoden oben aus und trägst danach die Beträge ein.
+Für den letzten Punkt kann eine App helfen. In der Haushaltsbuch-App **[Monee](https://monee-app.com/)** kannst du gemeinsame Konten anlegen, andere Leute einladen und Buchungen nach beteiligten Personen filtern. Die App ist kostenlos und ohne Werbung. Wer wem wie viel schuldet, rechnest du mit einer der Methoden oben aus und trägst danach die Beträge ein.
 
 ## Fazit
 

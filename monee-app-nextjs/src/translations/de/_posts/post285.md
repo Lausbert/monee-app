@@ -9,6 +9,8 @@ Hier ist, was die meisten falsch machen: Sie behandeln jede Ladung wie ein Final
 
 Die Daten dazu sind ziemlich klar. Das [Umweltbundesamt](https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/haushalt-wohnen/waesche-waschen-waschmittel) schreibt: **„Der Energieverbrauch beim Waschen ist in erster Linie von der Waschtemperatur abhängig.“** Genau deshalb bringt eine niedrigere Standard-Temperatur so viel. Laut Umweltbundesamt sinkt der Stromverbrauch pro Waschgang durch die Senkung von 40 auf 30 Grad um **über 35 Prozent** ([UBA](https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/haushalt-wohnen/waesche-waschen-waschmittel)). Das [Bayerische Staatsministerium für Umwelt und Verbraucherschutz](https://www.vis.bayern.de/produkte_energie/energiesparen/verbrauchertipp_waschen.htm) formuliert es ähnlich: Für das Erhitzen des Wassers braucht die Waschmaschine **etwa zwei Drittel der Energie**. Und dieselbe Quelle nennt noch eine praktische Hausnummer: Waschen bei **30 statt 40 Grad** senkt die Energiekosten um **bis zu 40 Prozent**, bei **30 statt 60 Grad** sogar um **zwei Drittel** ([Verbraucherportal Bayern](https://www.vis.bayern.de/produkte_energie/energiesparen/verbrauchertipp_waschen.htm)).
 
+**Passend dazu:** [SB-Waschbox Kosten: So zahlst du weniger pro Wäsche](https://monee-app.com/de/blog/sb-waschbox-kosten-so-zahlst-du-weniger-pro-wasche/)
+
 Die eigentliche Kaltwasch-Regel ist deshalb simpel:
 
 1. **Standard:** Alltagskleidung, dunkle Wäsche, Jeans, Shirts, Pullover, Mischgewebe bei kalt oder 30 Grad.

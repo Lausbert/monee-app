@@ -82,7 +82,7 @@ Une question utile à vous poser : **qu'aimeriez-vous avant tout que votre enfan
 
 On sous-estime facilement les pertes, car chacune paraît minime. Les noter pendant quelques mois vous montre s'il s'agit d'un petit agacement à 20 $ ou d'une véritable fuite dans votre budget.
 
-Vous pouvez le faire dans un carnet, un tableur ou une application de budget. Avec Monee, par exemple, vous pouvez [créer vos propres catégories et ajouter une note à chaque dépense](https://monee-app.com/) : vous pourriez ainsi créer une catégorie « Perdu et remplacé » et noter de quel objet il s'agissait. Monee vous permet aussi d'inviter des membres de votre famille à gérer vos finances communes, et fonctionne sur iPhone, iPad et Mac.
+Vous pouvez le faire dans un carnet, un tableur ou une application de budget. Avec Monee, par exemple, vous pouvez [créer vos propres catégories et ajouter une note à chaque dépense](https://monee-app.com/) : vous pourriez ainsi créer une catégorie « Perdu et remplacé » et noter de quel objet il s'agissait. Monee vous permet aussi d'inviter des membres de votre famille à gérer vos finances communes, et fonctionne sur iPhone, iPad, Mac et Android.
 
 Une fois que vous disposez de quelques mois de données, demandez-vous :
 

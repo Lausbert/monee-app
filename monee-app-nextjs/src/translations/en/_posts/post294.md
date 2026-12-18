@@ -23,6 +23,8 @@ It also helps couples to split hosting roles in a way that feels fair, not ident
 
 One option is income-based. If one person earns more, they cover a bigger share of hosting costs. This can work well if your overall finances already run that way.
 
+**Related:** [How to Split Party Costs Fairly When Co-Hosting](https://monee-app.com/blog/how-to-split-party-costs-fairly-when-co-hosting/)
+
 Another option is task-based. Whoever has more time does more prep, and whoever has less time contributes in another way. Money and effort both count.
 
 A third option is event-based. One person handles regular casual hosting, and bigger gatherings get planned together. We like this because it stops every small dinner from turning into a full financial summit.

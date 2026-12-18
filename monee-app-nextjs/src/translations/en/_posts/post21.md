@@ -100,6 +100,8 @@ A sample “busy‑week” menu using the rotation
 - Weekend: Sheet‑pan potatoes + carrots + chicken/thighs, plus Shakshuka brunch
 - Wildcard: Wraps with whatever’s left
 
+**Related:** [Should You Buy a Slow Cooker? A Cost-per-Meal Test](https://monee-app.com/blog/should-you-buy-a-slow-cooker-a-cost-per-meal-test/)
+
 Common speed bumps (and fixes)
 - “I’m bored.” Swap two meals this week, not the whole plan. Change the sauce, keep the structure.
 - “No time.” Run a 5‑meal half‑rotation. Cook double and reheat twice.

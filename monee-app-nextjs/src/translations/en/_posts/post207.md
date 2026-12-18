@@ -30,6 +30,8 @@ If your bills and paydays are even slightly misaligned, a better budget month st
 
 If you’ve had a few negative-balance weeks recently, it can be more. If your account never dips and everything is already aligned, it might be closer to “peace of mind” than big cash savings.
 
+**Related:** [What Is a Negative Balance Buffer? How It Works and Risks](https://monee-app.com/blog/what-is-a-negative-balance-buffer-how-it-works-and-risks/)
+
 ---
 
 ## The core idea: pick a start date that matches your *cash reality*

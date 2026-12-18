@@ -19,6 +19,8 @@ Il n’existe pas de bon total universel. Vos réponses servent à faire appara�
 
 Si réduire votre consommation est prioritaire et que vous avez une routine assez souple, le séchage à l’air peut être un choix naturel. Si vous manquez déjà de temps ou d’énergie, le sèche-linge peut rester un outil utile, même si vous cherchez à l’utiliser moins souvent.
 
+**À lire aussi :** [Laverie ou lave-linge : le test de rentabilité](https://monee-app.com/fr/blog/laverie-ou-lave-linge-le-test-de-rentabilite/)
+
 ## Ce que le séchage à l’air vous apporte
 
 Étendre le linge limite l’usage du sèche-linge et donc la consommation d’électricité associée. C’est aussi une méthode douce pour de nombreux textiles. Les vêtements subissent moins de chaleur et de frottements, ce qui peut aider certaines fibres à conserver leur forme plus longtemps.

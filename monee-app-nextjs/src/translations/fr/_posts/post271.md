@@ -2,6 +2,8 @@
 title: "Comment partager les frais de voyage en couple"
 excerpt: "Partager les frais en voyage sans créer de tension, c’est possible. Voici des façons simples, justes et réalistes de s’organiser en couple, avec des phrases utiles pour éviter les non-dits."
 keywords: "partager frais voyage couple, budget voyage couple, argent en couple, dépenses vacances couple, répartition frais couple, organisation voyage couple, conflits argent couple"
+seoTitle: "Partager les frais de voyage en couple sans tension"
+metaDescription: "Moitié-moitié ou selon vos revenus ? Voici des façons justes de partager les frais de voyage en couple, sans tout compter au centime."
 ---
 Le plus rapide pour gâcher un week-end en amoureux, ce n’est pas la pluie: c’est ce petit moment où l’un paie “pour aller plus vite” et l’autre commence à faire des calculs mentaux en silence.
 

@@ -89,7 +89,7 @@ Buying early doesn't have to mean missing out on a later sale.
 
 When gifts are bought over two or three months, it's easy to lose track of what you've spent. A gift fund helps. You can set one up in any budgeting tool, or do the same thing on paper.
 
-If you use Monee, you can [create separate accounts for different people, goals, or projects](https://monee-app.com), such as a "Holiday Gifts" account. You can also make your own categories, for example one per kid or relative, and let leftover balances roll over into the next month. That's useful when October's gift money isn't spent until Cyber Week. Monee also supports shared households, so a partner can log purchases too and you avoid buying two of the same gift. It's free and currently available on iPhone, iPad, and Mac.
+If you use Monee, you can [create separate accounts for different people, goals, or projects](https://monee-app.com), such as a "Holiday Gifts" account. You can also make your own categories, for example one per kid or relative, and let leftover balances roll over into the next month. That's useful when October's gift money isn't spent until Cyber Week. Monee also supports shared households, so a partner can log purchases too and you avoid buying two of the same gift. It's free and available on iPhone, iPad, Mac, and Android.
 
 ## The bottom line
 

@@ -9,6 +9,8 @@ You don’t.
 
 If you’re unsure what to do, give that leftover money one simple job: let it become a cushion for next month. Leave it where it is, or move it somewhere you won’t accidentally spend it. That small buffer can make the next few weeks feel a little less tight.
 
+**Related:** [Leftover FSA Money? Use It Before You Lose It with a 3‑Step Spend‑Down Checklist](https://monee-app.com/blog/leftover-fsa-money-use-it-before-you-lose-it-with-a-3step-spenddown-checklist/)
+
 ## Leftover money is not a test
 
 It’s easy to treat extra money like proof that you were “good” this month.

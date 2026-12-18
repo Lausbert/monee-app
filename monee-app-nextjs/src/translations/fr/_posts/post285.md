@@ -9,6 +9,8 @@ Voilà ce que la plupart des gens se trompent à croire : ils pensent que les é
 
 La règle du lavage à froid fonctionne parce qu’elle enlève la réflexion inutile. Vous ne décidez pas à chaque fois. Vous avez une base simple. Comme en cuisine : si votre règle est “je commence par ce qu’il y a déjà dans le frigo”, vous gaspillez moins. Ici, c’est pareil. Si votre règle est “je lave à froid sauf vraie raison de faire autrement”, vos coûts baissent sans effort mental.
 
+**À lire aussi :** [Laverie ou lave-linge : le test de rentabilité](https://monee-app.com/fr/blog/laverie-ou-lave-linge-le-test-de-rentabilite/)
+
 Le plus utile, c’est que cette règle marche aussi dans la vraie vie. Pas dans une version parfaite de votre semaine. Pas quand vous avez trié chaque chaussette par niveau de saleté. Juste dans une maison normale, avec du linge normal, et un cerveau qui a déjà assez de décisions à prendre.
 
 Pourquoi ça aide autant ? Pour trois raisons.

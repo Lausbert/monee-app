@@ -2,8 +2,8 @@
 title: "Secret Santa : combien dépenser pour le cadeau ?"
 excerpt: "La plupart des cadeaux de Secret Santa coûtent entre 10 et 30 $. Voici comment choisir le bon montant pour le bureau, les amis ou la famille, et s'y tenir sans passer pour radin."
 keywords: "budget Secret Santa, combien dépenser Secret Santa, plafond Secret Santa, Père Noël secret, échange de cadeaux au bureau, budget échange de cadeaux, budget cadeaux de Noël, idées cadeaux Secret Santa"
-seoTitle: "Budget Secret Santa : combien faut-il dépenser ?"
-metaDescription: "La plupart des budgets Secret Santa vont de 10 à 30 $. Découvrez comment fixer le bon plafond pour le bureau, les amis ou la famille et le respecter."
+seoTitle: "Cadeau Secret Santa : combien dépenser ?"
+metaDescription: "La plupart des cadeaux Secret Santa coûtent entre 10 et 30 $. Sans plafond fixé, visez 20 à 25 $ au travail et ajustez pour amis et famille."
 ---
 Quelqu'un déchire l'enveloppe, lit un nom et se fige. C'est le collègue à qui il a parlé deux fois, et les deux fois au sujet de l'imprimante. Vient alors la vraie question : *combien est-ce censé coûter ?*
 

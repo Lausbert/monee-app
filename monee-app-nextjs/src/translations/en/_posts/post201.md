@@ -2,6 +2,8 @@
 title: "How to Budget for Home Maintenance with a 1% Annual Rule"
 excerpt: "Learn how to use the 1% annual rule to budget for home maintenance as a couple. Maya & Tom share practical splitting models, copy-paste rules, and conversation prompts."
 keywords: "home maintenance budget, 1 percent rule, couple finances, joint home ownership, house repair fund, sharing expenses"
+seoTitle: "1% Rule for Home Maintenance: Salary or Home Value?"
+metaDescription: "The 1% rule for home maintenance means setting aside 1% of your home's value each year, not your salary. See how couples can split that budget."
 ---
 ### Pick your model
 

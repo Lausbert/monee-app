@@ -1,183 +1,151 @@
 ---
 title: "Cómo elegir entre Basic Economy y Standard en billetes de avión con una matriz de tarifas y flexibilidad"
-excerpt: "Usa una matriz de decisión ponderada para comparar los billetes Basic Economy y Standard en lo que realmente cambia: equipaje, asientos, cambios, embarque y puntos, para que elijas lo que mejor encaja, no la tarifa más baja del titular."
-keywords: "basic economy vs standard economy, main cabin vs basic economy, tarifas de aerolíneas, cargos por selección de asiento, reglas de equipaje de mano, cargos por equipaje facturado, reglas de cambio y cancelación, créditos de vuelo, grupos de embarque, asientos para familias, reglas de reembolso del DOT, matriz de decisión"
+excerpt: "Qué incluye Basic Economy en American Airlines y otras aerolíneas en 2026, en qué se diferencia de la tarifa Standard y cómo decidir con una matriz ponderada de costes y flexibilidad."
+keywords: "basic economy american airlines qué incluye, basic economy vs standard economy, económica básica, main cabin vs basic economy, economy lite, cargos por equipaje, matriz de decisión"
+seoTitle: "Basic Economy American: qué incluye vs Standard 2026"
+metaDescription: "Basic Economy de American incluye equipaje de mano, pero no selección de asiento gratis, cambios ni millas. Compáralo con Standard en una matriz simple."
+modified: "2026-12-13"
 ---
-Basic Economy no es “volar peor”. Suele ser el *mismo avión y el mismo tipo de asiento* vendido con reglas más estrictas, y esas reglas pueden convertir una tarifa barata en una lección cara si tu viaje necesita flexibilidad, asientos juntos o equipaje. Varias fuentes describen Basic Economy como un producto de “precio bajo y altas restricciones”, donde el verdadero factor de coste son las limitaciones en cambios/cancelaciones, la elección de asiento y las normas de equipaje, no la comodidad en sí ([NerdWallet](https://www.nerdwallet.com/article/travel/basic-economy-vs-main-cabin)).
+**Respuesta corta:** en American Airlines (EE. UU.), Basic Economy incluye el mismo asiento de cabina principal, **un artículo personal y un equipaje de mano gratis**, snacks, refrescos y entretenimiento a bordo. **No incluye** selección de asiento gratis, cambios después de 24 horas, ascensos de categoría ni millas o Loyalty Points de AAdvantage. Además, embarcas al final. La tarifa Standard (Main Cabin) cuesta más, pero permite cambios sin penalización en muchas rutas y acumula millas. Basic Economy suele compensar si viajas solo/a, con planes firmes y sin maleta facturada. Si es probable que cambies de planes, necesitas sentarte con tu familia o te importan los puntos, suele ser mejor Standard.
 
-Así que, en lugar de preguntar “¿Cuál es más barato?”, preguntaremos: “¿Cuál encaja mejor con este viaje, dados mis valores y mi tolerancia al riesgo?” Usarás una matriz de decisión ponderada (pesos 1–5, puntuaciones 1–5) para comparar **Basic** vs **Standard** según *tus* criterios, y luego la pondrás a prueba para poder decidir sin darle vueltas.
+Basic Economy no significa "volar peor". Suele ser *el mismo avión y el mismo asiento*, solo que vendido con reglas más estrictas. Esas reglas pueden hacer que una tarifa barata acabe saliendo cara si tu viaje necesita flexibilidad, asientos juntos o equipaje ([NerdWallet](https://www.nerdwallet.com/article/travel/basic-economy-vs-main-cabin)). Por eso, en lugar de preguntar "¿cuál es más barato?", esta guía te ayuda a responder otra cosa: "¿cuál encaja mejor con este viaje?". Primero verás qué incluye cada tarifa en 2026 y después cómo puntuarlas en una matriz ponderada.
+
+## Qué incluye Basic Economy de American Airlines en 2026
+
+American cambió las reglas de Basic Economy dos veces en el último año: en diciembre de 2025 (millas) y en abril y mayo de 2026 (equipaje facturado, asientos y ascensos). Esta es la situación para billetes comprados ahora en EE. UU.:
+
+| Concepto | Basic Economy (American) | Main Cabin / Standard (American) |
+|---|---|---|
+| Artículo personal + equipaje de mano | Incluidos ([AA Newsroom, abr. 2026](https://news.aa.com/news/news-details/2026/American-Airlines-updates-bag-fees-and-Basic-Economy-fares-OPS-POL-04/default.aspx)) | Incluidos |
+| 1.ª maleta facturada (rutas domésticas de EE. UU., Canadá, México, Caribe y parte de Centroamérica) | 50 $ prepagada / 55 $ en aeropuerto (billetes comprados desde el 18 may. 2026) ([AA Newsroom](https://news.aa.com/news/news-details/2026/American-Airlines-updates-bag-fees-and-Basic-Economy-fares-OPS-POL-04/default.aspx)) | 45 $ prepagada / 50 $ en aeropuerto (billetes comprados desde el 9 abr. 2026) ([AA Newsroom](https://news.aa.com/news/news-details/2026/American-Airlines-updates-bag-fees-and-Basic-Economy-fares-OPS-POL-04/default.aspx)) |
+| 2.ª maleta facturada (mismas rutas) | 60 $ / 65 $ | 55 $ / 60 $ |
+| Selección de asiento | De pago para todos, incluidos los socios con estatus (desde el 18 may. 2026). Si no pagas, el asiento se asigna en el check-in ([AA Newsroom](https://news.aa.com/news/news-details/2026/American-Airlines-updates-bag-fees-and-Basic-Economy-fares-OPS-POL-04/default.aspx), [AwardWallet](https://awardwallet.com/blog/american-airlines-basic-economy)) | Elección al reservar (algunos asientos preferentes o Main Cabin Extra se cobran aparte) |
+| Embarque | Normalmente el último grupo (grupo 9). American anunció que los socios sin estatus ni tarjeta de marca compartida pasarán al grupo 7 ([AwardWallet](https://awardwallet.com/blog/american-airlines-basic-economy), [AA Newsroom](https://news.aa.com/news/news-details/2026/American-Airlines-updates-bag-fees-and-Basic-Economy-fares-OPS-POL-04/default.aspx)) | Grupos anteriores |
+| Millas y Loyalty Points | Ninguno en billetes comprados desde el 17 dic. 2025 ([CNBC](https://www.cnbc.com/2025/12/18/american-airlines-basic-economy-miles.html)) | 5 millas por dólar para socios sin estatus ([CNBC](https://www.cnbc.com/2025/12/18/american-airlines-basic-economy-miles.html)) |
+| Ascensos (de cortesía o Systemwide) | No elegible desde el 18 may. 2026 | Elegible según estatus |
+| Cambios | No permitidos pasadas 24 h. Sí puedes ponerte gratis en lista de espera para un vuelo anterior ([AwardWallet](https://awardwallet.com/blog/american-airlines-basic-economy)) | Sin cargo por cambio en viajes que empiezan en Norteamérica o Sudamérica (pagas la diferencia de tarifa) ([Aerocorner](https://aerocorner.com/blog/american-basic-economy-vs-main-cabin/)) |
+| Cancelación | Reembolso completo en las primeras 24 h si reservaste al menos 2 días antes. Después, los socios AAdvantage reciben un crédito de viaje menos 99 $ en vuelos que salen de EE. UU. (más detalles abajo) ([AwardWallet](https://awardwallet.com/blog/american-airlines-basic-economy)) | Crédito de viaje sin penalización |
+
+**Detalles de la cancelación con crédito.** Para recibir el crédito de viaje menos 99 $, tu número AAdvantage tiene que figurar en la reserva y el billete tiene que haberse comprado en EE. UU. directamente con American. El vuelo debe salir de uno de los 50 estados y lo tienes que cancelar antes de que despegue. Si los 99 $ superan el precio del billete, no queda crédito ([AwardWallet](https://awardwallet.com/blog/american-airlines-basic-economy)). Algunas guías de terceros mencionan cargos de 129 $ y 199 $ en rutas más largas ([Aerocorner](https://aerocorner.com/blog/american-basic-economy-vs-main-cabin/)). Confirma el importe en aa.com antes de comprar.
+
+**Sentarse en familia en American:** los menores de 15 años se sientan automáticamente junto a al menos un adulto del grupo, pero no se garantiza que toda la familia quede junta ([AwardWallet](https://awardwallet.com/blog/american-airlines-basic-economy)). American es una de las cinco aerolíneas que figuran en el panel de asientos familiares del Departamento de Transporte de EE. UU. con un compromiso de no cobrar por sentar juntos a padres e hijos pequeños ([WHTC/Reuters](https://whtc.com/2026/12/02/trump-administration-to-finalize-rules-on-airline-family-seating-fees/)).
+
+## Basic Economy en otras aerolíneas: nombres que cambian
+
+Una tarifa "básica" no incluye lo mismo en todas las aerolíneas. Cuando compares, fíjate siempre en la aerolínea y en el nombre exacto de la tarifa:
+
+- **Delta (EE. UU.):** desde el 1 oct. 2025, Basic Economy se llama **Delta Main Basic** y la económica estándar, **Main Classic**. Main Basic incluye equipaje de mano, asiento asignado después del check-in y embarque en la zona 8. No acumula millas y, si cancelas, pagas un cargo y recibes un crédito parcial. Main Classic incluye selección de asiento, cancelación sin cargo y lista de espera el mismo día ([Investopedia](https://www.investopedia.com/delta-air-lines-announces-rebrand-of-ticket-tiers-heres-why-11735609), [Thrifty Traveler](https://thriftytraveler.com/news/airlines/delta-rebrands-basic-economy/)).
+- **United (EE. UU.):** en vuelos domésticos, Basic Economy solo permite un artículo personal debajo del asiento. El equipaje de mano está incluido en rutas transatlánticas, transpacíficas y a Sudamérica, y hay exenciones para socios Premier, ciertas tarjetas de United y Star Alliance Gold ([NerdWallet United](https://www.nerdwallet.com/travel/learn/how-to-make-the-most-of-uniteds-basic-economy), [Aerocorner](https://aerocorner.com/blog/united-basic-economy-vs-economy/)). Según guías de terceros, desde abril de 2026 cuesta más presentarse en la puerta de embarque con una maleta no permitida, y la mayoría de los pasajeros de Basic ya no acumula millas MileagePlus ([TheTravel](https://www.thetravel.com/us-airlines-quietly-making-basic-economy-worse-in-2026/)). Comprueba los importes en united.com.
+- **JetBlue (EE. UU.):** Blue Basic incluye equipaje de mano gratis desde el 6 sep. 2024 ([JetBlue](https://news.jetblue.com/latest-news/press-release-details/2024/JetBlue-Gives-Blue-Basic-a-Boost-with-Complimentary-Carry-On-Bag-Starting-September-6/default.aspx)).
+- **"Economy Lite" o "Light":** con estos nombres muchas aerolíneas llaman a su tarifa más barata, pero lo que incluyen varía mucho. La Economy Light de Lufthansa está pensada para viajar solo con equipaje de mano ([Lufthansa](https://lufthansa.com/ae/en/economy-light-fare)). La tarifa Light de LATAM en vuelos dentro de Sudamérica incluye un bolso y un equipaje de mano de 12 kg, y cobra aparte la maleta facturada y la selección de asiento ([LATAM](https://www.latamairlines.com/us/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-domestico)). La Economy Lite de Vietnam Airlines, en cambio, incluye una maleta facturada de 23 kg ([Vietnam Airlines](https://vietnamairlines.com/vn/en/ARDW/vietnam-to-korea/economy-lite)).
+
+Por eso, "Economy Standard" o "Standard Economy" no es un producto único. Es el nivel de cada aerolínea que suele incluir asiento elegido, cambios más flexibles y acumulación de puntos.
 
 ## Calentamiento de valores (3 preguntas)
 
-Escribe respuestas rápidas y honestas, sin optimizar todavía:
+Antes de puntuar, responde rápido y con sinceridad:
 
-1. **¿Qué haría que este viaje se sintiera respaldado?** (Ejemplos: “Necesito poco estrés”, “Necesito mantener planes flexibles”, “Necesito proteger mi presupuesto de sorpresas”.)
-2. **¿Qué estás dispuesto/a a ceder a cambio de una tarifa más baja?** (¿Elección de asiento? ¿Comodidad al embarcar? ¿La posibilidad de cambiar? ¿Un equipaje de mano?)
-3. **¿Dónde quieres certeza y dónde puedes tolerar riesgo?** (Horarios, asientos, equipaje, reembolsos, puntos/crédito de estatus.)
+1. **¿Qué necesitas para que este viaje salga tranquilo?** Por ejemplo: poco estrés, planes flexibles o un presupuesto sin sorpresas.
+2. **¿Qué estás dispuesto/a a ceder a cambio de pagar menos?** ¿Elegir asiento? ¿Embarcar pronto? ¿Poder cambiar el vuelo? ¿Acumular millas?
+3. **¿Dónde quieres certeza y dónde aceptas algo de riesgo?** Piensa en horarios, asientos, equipaje, reembolsos y puntos.
 
-Mantén estas respuestas a la vista mientras puntúas. Las decisiones tratan de encaje, no de perfección.
+## Paso 1: Anota qué tarifa estás comprando de verdad
 
-## Paso 1: Nombra la tarifa que *realmente* estás comprando (campos de contexto)
+Antes de la matriz, anota este contexto:
 
-Las aerolíneas cambian nombres e inclusiones con el tiempo, así que no compares “Basic” vs “Main Cabin” en abstracto. Captura el contexto para no puntuar el producto equivocado:
+- **Aerolínea y nombre exacto de la tarifa** (Basic Economy, Main Basic, Blue Basic, Light…).
+- **Fecha de compra**, porque las reglas de American dependen de cuándo emitiste el billete (17 dic. 2025, 9 abr. 2026, 18 may. 2026).
+- **Dónde reservas** (web de la aerolínea o una agencia online). Por ejemplo, el crédito por cancelación de American en Basic exige comprar directamente con la aerolínea ([AwardWallet](https://awardwallet.com/blog/american-airlines-basic-economy)).
+- **Tu perfil para este viaje:** si viajas solo/a o en familia, si llevas maleta o no y qué probabilidad hay de que cambies de planes.
 
-- **Aerolínea + nombre de la familia de tarifas** (p. ej., “Saver”, “Basic Economy”, “Blue Basic”) ([NerdWallet](https://www.nerdwallet.com/article/travel/basic-economy-vs-main-cabin))
-- **Fecha de viaje y fecha de compra / fecha de vigencia** (el cambio de equipaje de mano de Blue Basic de JetBlue entra en vigor el **6 sep 2024**; los cambios de nombre/estructura de niveles de Delta aplican a vuelos a partir del **1 oct 2025**) ([Comunicado de prensa de JetBlue](https://news.jetblue.com/latest-news/press-release-details/2024/JetBlue-Gives-Blue-Basic-a-Boost-with-Complimentary-Carry-On-Bag-Starting-September-6/default.aspx), [Investopedia](https://www.investopedia.com/delta-air-lines-announces-rebrand-of-ticket-tiers-heres-why-11735609))
-- **Dónde estás reservando** (sitio directo de la aerolínea vs. OTA), porque las reglas de puntos/acumulación y las divulgaciones pueden variar (American señala limitaciones de acumulación en Basic Economy y el valor de reservar directamente/en canales elegibles) ([American Airlines Newsroom](https://news.aa.com/news/news-details/2024/Booking-directly-with-American-Airlines-and-its-airline-partners-makes-travel-even-better-for-AAdvantage-members-AADV-02/default.aspx?trk=public_post_comment-text))
-- **Tu perfil de viajero/a**: solo/a vs familia, necesidad de sentarse juntos vs flexibilidad, con equipaje vs sin equipaje, probabilidad de cambiar
+## Paso 2: Tu matriz en blanco de tarifas y flexibilidad
 
-Este contexto se convierte en un “encabezado” encima de tu matriz.
+Da a cada criterio un **peso del 1 al 5** según lo que te importe. Después puntúa **Basic** y **Standard** del 1 al 5 según cómo encaja cada una *con este viaje*. Si ya has comparado otras decisiones así, por ejemplo con la [matriz ponderada de costo‑uso para gimnasio o entrenar en casa](https://monee-app.com/es/blog/como-elegir-entre-una-membresia-de-gimnasio-y-entrenamientos-en-casa-con-una-matriz-ponderada-de-costouso/), el método es el mismo.
 
-## Paso 2: Construye tu matriz en blanco de tarifas y flexibilidad (plantilla)
-
-Asignarás a cada criterio un **peso (1–5)** según su importancia, y luego puntuarás **Basic** y **Standard** de **1–5** según lo bien que cada opción te sirva *para este viaje*.
-
-### Matriz en blanco (copiar/pegar)
-
-| Criterios (edítalos) | Por qué importa (1 frase) | Peso (1–5) | Puntuación Basic (1–5) | Basic ponderado | Puntuación Standard (1–5) | Standard ponderado |
+| Criterio (edítalo) | Por qué importa | Peso (1–5) | Basic (1–5) | Basic ponderado | Standard (1–5) | Standard ponderado |
 |---|---|---:|---:|---:|---:|---:|
-| Coste total del viaje (tarifa + extras probables) | El coste total supera la tarifa “de titular” |  |  |  |  |  |
-| Flexibilidad de cambio/cancelación | Mayor palanca financiera si cambian los planes |  |  |  |  |  |
-| Elegibilidad de equipaje de mano | Evita facturar a la fuerza / tarifas sorpresa |  |  |  |  |  |
-| Momento del precio del equipaje facturado | Algunas aerolíneas premian pagar antes |  |  |  |  |  |
-| Selección de asiento / sentarse juntos | Las familias afrontan mayor “riesgo de asiento” |  |  |  |  |  |
-| Grupo de embarque / riesgo de espacio en cabina | Embarcar tarde puede forzar facturación en puerta |  |  |  |  |  |
-| Acumulación de puntos/crédito de estatus | El valor depende de las reglas del programa |  |  |  |  |  |
-| Cambio el mismo día / opciones de lista de espera | Útil cuando el horario es incierto |  |  |  |  |  |
-| Confianza en la divulgación de cargos (canal de reserva) | No asumas que todo se muestra “todo incluido” |  |  |  |  |  |
-| Claridad de la política (fecha de vigencia / marca de la tarifa) | Nombres/inclusiones cambian con el tiempo |  |  |  |  |  |
+| Coste total del viaje (tarifa + extras probables) | El total importa más que el precio anunciado |  |  |  |  |  |
+| Flexibilidad de cambio y cancelación | Es lo que más dinero protege si cambian tus planes |  |  |  |  |  |
+| Equipaje de mano | En United doméstico, Basic no lo incluye |  |  |  |  |  |
+| Precio de la maleta facturada | En American, Basic paga 5 $ más por maleta |  |  |  |  |  |
+| Selección de asiento o sentarse juntos | En familia, no sentarse juntos es un riesgo mayor |  |  |  |  |  |
+| Grupo de embarque y espacio en el compartimento | Si embarcas tarde, pueden facturarte la maleta en la puerta |  |  |  |  |  |
+| Millas y estatus | Basic de American y de Delta acumula 0 millas |  |  |  |  |  |
+| Lista de espera o cambio el mismo día | Útil si tu horario no es seguro |  |  |  |  |  |
+| Claridad de los cargos según dónde reserves | No todos los buscadores muestran el coste completo |  |  |  |  |  |
 
-**Cómo puntuar (simple y consistente):**
-- **5** = esta opción apoya claramente lo que necesito
-- **3** = viable, con concesiones manejables
-- **1** = probablemente genere estrés, coste o arrepentimiento
+**Escala:** 5 = encaja claramente con lo que necesito; 3 = sirve, con renuncias asumibles; 1 = es probable que me cause estrés, gastos o arrepentimiento. Multiplica `peso × puntuación` y compara los totales.
 
-Luego multiplica: `Peso × Puntuación`, y compara totales.
+**Coste total del viaje.** Compara la tarifa más los extras probables (asiento, maletas) y el valor que perderías si cambias de planes, no solo el precio del billete ([NerdWallet](https://www.nerdwallet.com/article/travel/basic-economy-vs-main-cabin)). Si anotas tus gastos de viajes anteriores, por ejemplo en una categoría "Extras de viaje" en [Monee](https://monee-app.com/es/), puedes ver cuánto sueles acabar pagando por asientos o maletas. Monee también admite cualquier moneda, algo útil si pagas extras en dólares y tu presupuesto está en euros o pesos. Usa ese historial para ajustar los pesos, no para predecir el futuro. Antes de pagar los extras, revisa también [con qué medio de pago conviene pagarlos según comisiones y protección](https://monee-app.com/es/blog/como-decidir-cuando-pagar-por-banco-o-con-tarjeta-de-credito-con-una-matriz-de-comisiones-y-proteccion/).
 
-### Una nota práctica sobre el “coste total del viaje”
-La recomendación de NerdWallet es comparar el **coste total del viaje** —tarifa más extras probables como asientos, equipaje y el “riesgo de flexibilidad” de perder valor si cambian los planes— en lugar de comparar solo la tarifa ([NerdWallet](https://www.nerdwallet.com/article/travel/basic-economy-vs-main-cabin)). No necesitas matemáticas perfectas: solo una estimación honesta de qué opción hace más probables los costes sorpresa.
+## Paso 3: Qué filas suelen decidir el resultado
 
-Si registras patrones de gasto, puedes usar picos anteriores en categorías como “extras de viaje” o “transporte” para recordarte lo que sueles olvidar (cargos por asiento, cargos por equipaje, cambios de última hora). Manténlo práctico: estás usando el historial para elegir criterios y pesos, no para predecir resultados.
+**1) Cambios y cancelación.** Suele ser la fila que más pesa. En American, Basic no admite cambios pasadas 24 horas, y la cancelación con crédito (menos 99 $ en vuelos desde EE. UU.) solo está disponible si se cumplen ciertas condiciones ([AwardWallet](https://awardwallet.com/blog/american-airlines-basic-economy)). En Delta, cancelar Main Basic tiene un cargo y solo devuelve un crédito parcial ([Thrifty Traveler](https://thriftytraveler.com/news/airlines/delta-rebrands-basic-economy/), [NerdWallet Delta](https://www.nerdwallet.com/article/travel/how-to-make-the-most-of-deltas-basic-economy)).
 
-## Paso 3: Rellena la matriz con realidades *específicas del viaje* (qué verificar)
+**2) Equipaje de mano.** En American, Delta y JetBlue va incluido en Basic. En United doméstico no, y llevar una maleta no permitida hasta la puerta puede anular todo el ahorro ([NerdWallet United](https://www.nerdwallet.com/travel/learn/how-to-make-the-most-of-uniteds-basic-economy)).
 
-Usa fuentes para orientar qué debe estar en tu matriz y qué merece un peso alto.
+**3) Asientos y familia (EE. UU.).** La norma que prohibiría cobrar por sentar a niños de 13 años o menos junto a un adulto se propuso en agosto de 2024 ([DOT de EE. UU.](https://www.transportation.gov/briefing-room/biden-harris-administration-proposes-ban-family-seating-junk-fees-charged-airlines)). El 2 dic. 2026, el secretario de Transporte dijo que se aprobaría antes de fin de año, pero a la fecha de esta actualización no se ha publicado la versión final ([WHTC/Reuters](https://whtc.com/2026/12/02/trump-administration-to-finalize-rules-on-airline-family-seating-fees/)). Hasta que entre en vigor, guíate por la política de cada aerolínea.
 
-### Las filas de mayor impacto (suelen decidir al ganador)
+**4) Millas.** En American y Delta, Basic ya no acumula millas ([CNBC](https://www.cnbc.com/2025/12/18/american-airlines-basic-economy-miles.html), [Thrifty Traveler](https://thriftytraveler.com/news/airlines/delta-rebrands-basic-economy/)). Si te importa el estatus, dale a esta fila un peso alto.
 
-**1) Flexibilidad de cambio/cancelación (normalmente la mayor palanca)**  
-NerdWallet destaca las concesiones típicas de Basic Economy: cambios limitados o inexistentes, selección de asiento limitada y, a veces, menor acumulación de millas que en la económica estándar ([NerdWallet](https://www.nerdwallet.com/article/travel/basic-economy-vs-main-cabin)). Para Delta en particular, NerdWallet subraya la flexibilidad/cancelación como la principal palanca financiera al comparar Basic vs Main Cabin ([NerdWallet Delta](https://www.nerdwallet.com/article/travel/how-to-make-the-most-of-deltas-basic-economy)).
+**5) Claridad de los cargos.** El Departamento de Transporte de EE. UU. aprobó en abril de 2024 una norma que obligaba a mostrar desde el principio los cargos por equipaje, cambios y cancelación ([DOT de EE. UU.](https://www.transportation.gov/airconsumer/ancillaryfeefinalruleapril2024)). Un tribunal federal la bloqueó en 2024 ([Reuters](https://www.reuters.com/legal/appeals-court-blocks-us-airline-fee-disclosure-rule-2024-07-30/)) y el Quinto Circuito la anuló el 3 feb. 2026. En julio de 2026, el Departamento de Transporte volvió a las reglas de divulgación de 2011 ([Federal Register](https://www.federalregister.gov/documents/2026/07/02/2026-13450/increasing-flexibility-on-disclosure-of-airline-ancillary-fees)). En la práctica, no esperes que todos los buscadores muestren el precio total, y dale peso a esta fila si comparas entre webs.
 
-**2) Normas de equipaje de mano (pueden borrar el ahorro rápido, especialmente en United)**  
-El artículo de NerdWallet centrado en United señala que los puntos de dolor de Basic Economy —en especial las restricciones de equipaje de mano en vuelos nacionales salvo exenciones— pueden eliminar el ahorro, y sugiere considerar pagar para añadir beneficios de económica en lugar de arriesgarte a perder el valor total del billete si cambian los planes ([NerdWallet United](https://www.nerdwallet.com/travel/learn/how-to-make-the-most-of-uniteds-basic-economy)).
+**6) Reembolsos (EE. UU.).** Sigue en vigor la norma de 2024 que obliga a devolver el dinero automáticamente si la aerolínea cancela el vuelo o lo cambia de forma significativa. Por ejemplo, un cambio de horario de más de 3 horas en vuelos domésticos o de más de 6 horas en internacionales. También obliga a devolver ciertos extras pagados que no se presten ([AP News](https://apnews.com/article/c4a93f9ee9a2bf7d9ee07394183a0374), [DOT de EE. UU.](https://www.transportation.gov/briefing-room/what-airline-passengers-need-know-about-dots-automatic-refund-rule)). Desde diciembre de 2025, el Departamento de Transporte no aplica la norma cuando solo cambia el número de vuelo y no hay un retraso significativo ([Federal Register](https://www.federalregister.gov/documents/2026/07/07/2026-13675/airline-refunds-and-other-consumer-protections)). Esta protección vale para cualquier tarifa, pero no cubre los cambios de planes por tu parte.
 
-**3) Selección de asiento y riesgo de asientos en familia**  
-Si necesitas sentarte junto, trata el “riesgo de asiento” como una fila de peso máximo. La propuesta de norma del DOT de EE. UU. (1 ago 2024) busca prohibir las “tarifas basura” por asientos familiares, exigiendo asientos contiguos sin cargo para niños de 13 años o menos cuando haya disponibilidad, con remedios cuando no haya asientos contiguos disponibles ([Propuesta del DOT de EE. UU.](https://www.transportation.gov/briefing-room/biden-harris-administration-proposes-ban-family-seating-junk-fees-charged-airlines)). Las propuestas pueden cambiar, así que usa esta fila para reflejar la realidad de hoy y tu tolerancia a la incertidumbre.
+## Paso 4: Dos escenarios hipotéticos
 
-**4) Las políticas cambian: captura la fecha de vigencia**  
-JetBlue anunció que Blue Basic incluye equipaje de mano gratuito a partir del **6 sep 2024** y aportó una tabla comparativa lado a lado de lo incluido (equipaje de mano, cambios/cancelaciones, selección de asiento, embarque, elegibilidad para cambio el mismo día, etc.) ([Comunicado de prensa de JetBlue](https://news.jetblue.com/latest-news/press-release-details/2024/JetBlue-Gives-Blue-Basic-a-Boost-with-Complimentary-Carry-On-Bag-Starting-September-6/default.aspx)). Delta también anunció cambios en la estructura de tarifas el 15 may 2025 (NerdWallet señala que esto importa para comparar “lo incluido”) y reportes posteriores describen un cambio de marca/complexidad para vuelos a partir del **1 oct 2025** ([NerdWallet Delta](https://www.nerdwallet.com/article/travel/how-to-make-the-most-of-deltas-basic-economy), [Investopedia](https://www.investopedia.com/delta-air-lines-announces-rebrand-of-ticket-tiers-heres-why-11735609)).
+Son ejemplos ilustrativos para ver cómo se puntúa, no recomendaciones que debas copiar.
 
-**5) Puntos/acumulación y “dónde se reservó”**  
-La actualización del newsroom de American menciona cambios en tarifas y también que la acumulación en Basic Economy puede estar limitada y puede depender de reservar directamente/en canales elegibles; así que, si los puntos importan, añade una fila para ello (y puntúa “OTA vs directo” con honestidad) ([American Airlines Newsroom](https://news.aa.com/news/news-details/2024/Booking-directly-with-American-Airlines-and-its-airline-partners-makes-travel-even-better-for-AAdvantage-members-AADV-02/default.aspx?trk=public_post_comment-text)).
+**Escenario A (hipotético): viajas solo/a, con planes firmes y solo equipaje de mano, en American.**
+Pesos de ejemplo: coste total 5, equipaje de mano 3, flexibilidad 2, asiento 1, embarque 2, millas 1. Aquí Basic suele puntuar alto: el equipaje de mano está incluido y no vas a pagar maleta ni asiento. Pregúntate: *si el viaje cambia, ¿me arrepentiré de haber aceptado estas restricciones?* Si la respuesta sincera es "probablemente no", Basic encaja. Si el vuelo fuera de United doméstico y necesitaras equipaje de mano, sube ese peso a 5 y vuelve a calcular.
 
-### La transparencia mejora, pero no asumas que ya está resuelto
-El DOT emitió una norma final (24 abr 2024) destinada a exigir la divulgación por adelantado de cargos por equipaje facturado/de mano y cargos por cambio/cancelación, y otras políticas críticas junto a las tarifas ([Norma final del DOT de EE. UU.](https://www.transportation.gov/airconsumer/ancillaryfeefinalruleapril2024)). Pero Reuters informa que un tribunal federal de apelaciones bloqueó la norma de divulgación de cargos mientras se revisa, lo que refuerza que los consumidores no deberían asumir todavía pantallas de costes “todo incluido” consistentes entre canales de reserva ([Reuters](https://www.reuters.com/legal/appeals-court-blocks-us-airline-fee-disclosure-rule-2024-07-30/)). Traducción para tu matriz: incluye una fila de “confianza en la divulgación de cargos” y asígnale un peso real si estás comparando entre sitios distintos.
+**Escenario B (hipotético): viajas en familia, tenéis que sentaros juntos y es probable que cambiéis las fechas.**
+Pesos de ejemplo: asientos 5, flexibilidad 4, coste total 4, equipaje 4, embarque 3. Aquí Standard suele ganar. Si para igualarlo con Basic tienes que pagar asientos y maletas, estás reconstruyendo Standard extra a extra y aun así no recuperas la flexibilidad ([NerdWallet United](https://www.nerdwallet.com/travel/learn/how-to-make-the-most-of-uniteds-basic-economy)).
 
-### Las reglas de reembolso pueden cambiar las cuentas de “riesgo” de los extras
-AP News explica nuevas reglas federales de reembolso: reembolsos automáticos en efectivo por cancelaciones y retrasos “significativos”, y reembolsos por ciertos extras pagados (como selección de asiento) si no se proporcionan ([AP News](https://apnews.com/article/c4a93f9ee9a2bf7d9ee07394183a0374)). Eso no elimina las restricciones de Basic, pero *sí* justifica una fila como “reembolsabilidad de extras / riesgo de prestación del servicio”, especialmente si vas a pagar extras.
+## Paso 5: Pon a prueba tu decisión
 
-## Paso 4: Dos recorridos de escenarios (puntuación ilustrativa)
+- **Intercambia dos pesos.** Por ejemplo, baja el coste de 5 a 3 y sube la flexibilidad de 2 a 4. Si el ganador cambia fácilmente, te falta un dato clave antes de comprar.
+- **Revisa las fechas.** Asegúrate de estar puntuando las reglas que se aplican a tu fecha de compra. En American, por ejemplo, las condiciones cambiaron en diciembre de 2025 y en mayo de 2026.
+- **Haz la prueba de los extras:** *si al final tengo que pagar asiento o maleta, ¿Basic sigue ganando?* Si la respuesta es no, elige Standard.
 
-Estos son ejemplos de *cómo* puntuar, no puntuaciones que debas copiar. Usa tu calentamiento de valores para fijar pesos.
+## Una regla simple para decidir
 
-### Escenario A: Viajero/a solo/a, planes firmes, equipaje mínimo
-Idea central: Basic puede tener sentido cuando los planes son firmes, viajas solo/a y no activarás cargos por equipaje/asientos que eliminen el ahorro ([NerdWallet](https://www.nerdwallet.com/article/travel/basic-economy-vs-main-cabin)).
+- **Basic Economy suele encajar** si tus planes son firmes, viajas solo/a, no necesitas maleta facturada (ni equipaje de mano, si vuelas con United dentro de EE. UU.) y no te importan las millas.
+- **Standard suele encajar** si podrías cambiar de planes, necesitas sentarte con alguien, quieres acumular millas o estatus, o si Basic más los extras queda a poca distancia del precio de Standard.
 
-Pesos de ejemplo (puedes cambiarlos):
-- Coste total del viaje: **5**
-- Flexibilidad de cambio/cancelación: **2**
-- Elegibilidad de equipaje de mano: **4** (especialmente si la aerolínea es estricta; United puede llevar esto a 5) ([NerdWallet United](https://www.nerdwallet.com/travel/learn/how-to-make-the-most-of-uniteds-basic-economy))
-- Selección de asiento: **1**
-- Embarque/riesgo de espacio en cabina: **2**
-- Puntos/acumulación: **1**
-- Confianza en la divulgación de cargos: **3**
+Si la matriz sale muy igualada, eso también es información: las dos opciones encajan parecido, así que elige una y sigue adelante. Este mismo enfoque te sirve para otras decisiones con letra pequeña, como [elegir un plan de telefonía móvil por costo, datos y cobertura](https://monee-app.com/es/blog/como-elegir-un-plan-de-telefonia-movil-con-una-matriz-costodatoscobertura/), algo útil si vas a necesitar datos en el destino.
 
-Cómo suele quedar:
-- **Basic** puede puntuar fuerte en “coste total” *si* de verdad no vas a añadir equipaje ni asientos, y flojo en flexibilidad.
-- **Standard** suele puntuar como “seguro de presupuesto”: pagas más al principio, pero reduces la probabilidad de pagar después (el enfoque de NerdWallet de coste total del viaje) ([NerdWallet](https://www.nerdwallet.com/article/travel/basic-economy-vs-main-cabin)).
+## Compromiso y plan de 10 minutos
 
-Tu pregunta bisagra: *Si el viaje cambia, ¿me arrepentiré de haber elegido restricciones para ahorrar hoy?* Si tu respuesta honesta es “probablemente no”, Basic puede encajar.
+> Elijo **[Basic / Standard]** para este viaje porque lo que más me importa es **[valor 1]** y **[valor 2]**. Acepto renunciar a **[concesión]**. Si cambian las circunstancias, seguiré mi plan en vez de volver a darle vueltas a la decisión.
 
-### Escenario B: Viaje en familia, deben sentarse juntos, mayor riesgo de cambio
-Aquí, la matriz suele invertirse porque “riesgo de asiento” y “flexibilidad” se vuelven filas de peso alto. Las protecciones propuestas del DOT para asientos en familia subrayan por qué esta es una categoría de riesgo/coste significativa ahora mismo ([Propuesta del DOT de EE. UU.](https://www.transportation.gov/briefing-room/biden-harris-administration-proposes-ban-family-seating-junk-fees-charged-airlines)).
+- **Guarda una captura** de lo que incluye la tarifa en el momento de comprar.
+- **Revisa los dos factores que más ahorro te pueden quitar:** el equipaje de mano y las reglas de cambio y cancelación.
+- **Decide ya qué harás con los asientos** si necesitáis sentaros juntos.
+- **Reserva un pequeño margen en el presupuesto** para cargos imprevistos y anótalos cuando los pagues para tenerlos en cuenta la próxima vez.
 
-Pesos de ejemplo:
-- Selección de asiento / sentarse juntos: **5**
-- Flexibilidad de cambio/cancelación: **4** (niños + vida = más incertidumbre)
-- Elegibilidad de equipaje de mano: **4**
-- Coste total del viaje: **4**
-- Embarque/riesgo de espacio en cabina: **3**
-- Confianza en la divulgación de cargos: **3**
+## Referencias
 
-En la matriz de muchas familias, **Standard** gana no porque sea “mejor”, sino porque encaja mejor con el valor de la previsibilidad. Si Basic solo puede igualar a Standard añadiendo asientos y equipaje de pago, en la práctica estás reconstruyendo beneficios de Standard cargo a cargo, a veces sin recuperar toda la flexibilidad ([NerdWallet United](https://www.nerdwallet.com/travel/learn/how-to-make-the-most-of-uniteds-basic-economy)).
-
-## Paso 5: Pon a prueba tu decisión (para poder comprometerte)
-
-Una prueba de estrés es una forma rápida de comprobar si eliges desde tus valores o desde un shock momentáneo de precio.
-
-### Prueba de estrés #1: Intercambia dos pesos
-Elige los dos criterios por los que más dudaste (pareja común: **Coste total del viaje** y **Flexibilidad de cambio/cancelación**).
-
-- Intercambia sus pesos (p. ej., el peso de coste baja de 5 → 3; la flexibilidad sube de 2 → 4).
-- Recalcula los totales.
-
-**Si el ganador cambia con facilidad**, tu decisión es sensible; significa que deberías reunir una pieza más de información (como elegibilidad de equipaje de mano en esa aerolínea/tarifa, o si vas a pagar selección de asiento) antes de comprar. Esto se alinea con el consejo de NerdWallet de comparar costes totales del viaje, no solo tarifas ([NerdWallet](https://www.nerdwallet.com/article/travel/basic-economy-vs-main-cabin)).
-
-### Prueba de estrés #2: Auditoría de “fecha de vigencia”
-Antes de confiar en tu matriz:
-- Confirma que estás puntuando la versión correcta de la tarifa (los cambios de equipaje de mano de Blue Basic de JetBlue el 6 sep 2024; los cambios de nombre/inclusiones de Delta con el tiempo) ([Comunicado de prensa de JetBlue](https://news.jetblue.com/latest-news/press-release-details/2024/JetBlue-Gives-Blue-Basic-a-Boost-with-Complimentary-Carry-On-Bag-Starting-September-6/default.aspx), [Investopedia](https://www.investopedia.com/delta-air-lines-announces-rebrand-of-ticket-tiers-heres-why-11735609), [NerdWallet Delta](https://www.nerdwallet.com/article/travel/how-to-make-the-most-of-deltas-basic-economy)).
-
-Si tu comparación abarca distintas “eras” de reglas, en realidad no estás comparando opciones: estás comparando etiquetas.
-
-### Prueba de estrés #3: Comprobación del canal de reserva
-Dado el impulso continuo hacia la transparencia de cargos y el litigio que puede retrasar la implementación, no asumas que tu resultado de búsqueda muestra el coste completo ([Norma final del DOT de EE. UU.](https://www.transportation.gov/airconsumer/ancillaryfeefinalruleapril2024), [Reuters](https://www.reuters.com/legal/appeals-court-blocks-us-airline-fee-disclosure-rule-2024-07-30/)).
-
-Pregunta: *Si esta tarifa termina exigiendo un asiento de pago o un equipaje facturado, ¿Basic sigue ganando?*  
-Si “no”, sube el peso de “confianza en la divulgación de cargos” o elige Standard para comprar certeza.
-
-## Una regla simple de decisión (encaje por encima de perfección)
-
-Úsala como filtro final tras tu matriz:
-
-- **Basic Economy tiende a encajar** cuando los planes son firmes, viajas solo/a (o no te importa sentarte juntos), las necesidades de equipaje son mínimas y el total “todo incluido” sigue siendo significativamente menor tras considerar extras probables y el riesgo de flexibilidad ([NerdWallet](https://www.nerdwallet.com/article/travel/basic-economy-vs-main-cabin)).
-- **Standard tiende a encajar** cuando podrías cambiar planes, necesitas asientos previsibles (especialmente familias), necesitas certeza de equipaje de mano (especialmente donde las restricciones pueden borrar el ahorro) o valoras acumulación/beneficios que pueden depender del método de reserva ([NerdWallet United](https://www.nerdwallet.com/travel/learn/how-to-make-the-most-of-uniteds-basic-economy), [American Airlines Newsroom](https://news.aa.com/news/news-details/2024/Booking-directly-with-American-Airlines-and-its-airline-partners-makes-travel-even-better-for-AAdvantage-members-AADV-02/default.aspx?trk=public_post_comment-text)).
-
-Si tu matriz queda muy pareja, no es un fallo. Es información: las opciones son similares en encaje, así que puedes elegir y seguir adelante.
-
-## Lenguaje de compromiso + un plan corto para reducir riesgos
-
-Escribe una declaración de compromiso de un párrafo (sí, literalmente escríbela):
-
-> Estoy eligiendo **[Basic / Standard]** para este viaje porque mis valores principales son **[valor #1]** y **[valor #2]**. Estoy bien renunciando a **[concesión]** para proteger **[lo que importa]**. Si cambian las circunstancias, usaré mi plan de abajo en lugar de cuestionar la decisión.
-
-Luego reduce riesgos en 10 minutos:
-
-- **Registra lo que compraste**: captura una pantalla de lo que incluye la tarifa y de las restricciones clave en el momento de compra, ya que los nombres e inclusiones cambian con el tiempo ([Investopedia](https://www.investopedia.com/delta-air-lines-announces-rebrand-of-ticket-tiers-heres-why-11735609), [Comunicado de prensa de JetBlue](https://news.jetblue.com/latest-news/press-release-details/2024/JetBlue-Gives-Blue-Basic-a-Boost-with-Complimentary-Carry-On-Bag-Starting-September-6/default.aspx)).
-- **Verifica los dos mayores “asesinos del ahorro”** para tu viaje: elegibilidad de equipaje de mano y reglas de cambio/cancelación (las restricciones de equipaje de mano en Basic de United son un detonante conocido salvo exenciones) ([NerdWallet United](https://www.nerdwallet.com/travel/learn/how-to-make-the-most-of-uniteds-basic-economy)).
-- **Revisa tu plan de asientos**: si sentarse juntos importa, decide ahora si pagarás asientos o elegirás Standard (y vigila la evolución de las protecciones de asientos en familia) ([Propuesta del DOT de EE. UU.](https://www.transportation.gov/briefing-room/biden-harris-administration-proposes-ban-family-seating-junk-fees-charged-airlines)).
-- **Conoce la base de tus derechos de reembolso**: reembolsos automáticos por cancelaciones/retrasos significativos y reembolsos de ciertos extras pagados si no se proporcionan pueden cambiar cómo evalúas el riesgo de los extras ([AP News](https://apnews.com/article/c4a93f9ee9a2bf7d9ee07394183a0374)).
-- **Crea un pequeño “colchón mental” para cargos sorpresa**: no porque esperes malos resultados, sino porque decides con claridad y haces espacio para la incertidumbre.
-
-Una decisión tomada es mejor que una decisión perfecta aplazada, especialmente cuando has hecho explícitas las concesiones.
-
-## Fuentes:
-- **[NerdWallet: Basic economy vs. main cabin](https://www.nerdwallet.com/article/travel/basic-economy-vs-main-cabin)**
-- **[NerdWallet: United Basic Economy](https://www.nerdwallet.com/travel/learn/how-to-make-the-most-of-uniteds-basic-economy)**
-- **[NerdWallet: Delta Basic Economy](https://www.nerdwallet.com/article/travel/how-to-make-the-most-of-deltas-basic-economy)**
-- **[Comunicado de prensa de JetBlue: cambio de equipaje de mano en Blue Basic](https://news.jetblue.com/latest-news/press-release-details/2024/JetBlue-Gives-Blue-Basic-a-Boost-with-Complimentary-Carry-On-Bag-Starting-September-6/default.aspx)**
-- **[American Airlines Newsroom: actualizaciones de política de reserva/acumulación](https://news.aa.com/news/news-details/2024/Booking-directly-with-American-Airlines-and-its-airline-partners-makes-travel-even-better-for-AAdvantage-members-AADV-02/default.aspx?trk=public_post_comment-text)**
-- **[Reuters: tribunal bloquea la norma del DOT de divulgación de cargos mientras se revisa](https://www.reuters.com/legal/appeals-court-blocks-us-airline-fee-disclosure-rule-2024-07-30/)**
-- **[DOT de EE. UU.: norma final de cargos auxiliares (abr 2024)](https://www.transportation.gov/airconsumer/ancillaryfeefinalruleapril2024)**
-- **[DOT de EE. UU.: propuesta de prohibición de “tarifas basura” por asientos familiares (ago 2024)](https://www.transportation.gov/briefing-room/biden-harris-administration-proposes-ban-family-seating-junk-fees-charged-airlines)**
-- **[AP News: nuevas reglas federales de reembolso (abr 2024)](https://apnews.com/article/c4a93f9ee9a2bf7d9ee07394183a0374)**
-- **[Investopedia: cambio de marca de niveles de billetes de Delta (may 2025)](https://www.investopedia.com/delta-air-lines-announces-rebrand-of-ticket-tiers-heres-why-11735609)**
+- [American Airlines Newsroom: actualización de cargos por equipaje y Basic Economy (abr. 2026)](https://news.aa.com/news/news-details/2026/American-Airlines-updates-bag-fees-and-Basic-Economy-fares-OPS-POL-04/default.aspx)
+- [AwardWallet: American Airlines Basic Economy](https://awardwallet.com/blog/american-airlines-basic-economy)
+- [Aerocorner: American Basic Economy vs Main Cabin (2026)](https://aerocorner.com/blog/american-basic-economy-vs-main-cabin/)
+- [Aerocorner: United Basic Economy vs Economy (2026)](https://aerocorner.com/blog/united-basic-economy-vs-economy/)
+- [CNBC: American deja de dar millas en Basic Economy (dic. 2025)](https://www.cnbc.com/2025/12/18/american-airlines-basic-economy-miles.html)
+- [NerdWallet: Basic economy vs. main cabin](https://www.nerdwallet.com/article/travel/basic-economy-vs-main-cabin)
+- [NerdWallet: United Basic Economy](https://www.nerdwallet.com/travel/learn/how-to-make-the-most-of-uniteds-basic-economy)
+- [NerdWallet: Delta Basic Economy](https://www.nerdwallet.com/article/travel/how-to-make-the-most-of-deltas-basic-economy)
+- [Investopedia: cambio de nombre de las tarifas de Delta](https://www.investopedia.com/delta-air-lines-announces-rebrand-of-ticket-tiers-heres-why-11735609)
+- [Thrifty Traveler: Delta renombra Basic Economy](https://thriftytraveler.com/news/airlines/delta-rebrands-basic-economy/)
+- [TheTravel: aerolíneas de EE. UU. que endurecen Basic Economy en 2026](https://www.thetravel.com/us-airlines-quietly-making-basic-economy-worse-in-2026/)
+- [JetBlue: equipaje de mano gratis en Blue Basic](https://news.jetblue.com/latest-news/press-release-details/2024/JetBlue-Gives-Blue-Basic-a-Boost-with-Complimentary-Carry-On-Bag-Starting-September-6/default.aspx)
+- [Lufthansa: tarifa Economy Light](https://lufthansa.com/ae/en/economy-light-fare)
+- [LATAM: qué incluye cada tarifa en vuelos nacionales y regionales](https://www.latamairlines.com/us/es/centro-ayuda/preguntas/compras/asistencia/tarifas-pasaje-domestico)
+- [Vietnam Airlines: Economy Lite](https://vietnamairlines.com/vn/en/ARDW/vietnam-to-korea/economy-lite)
+- [DOT de EE. UU.: propuesta sobre cargos por asientos familiares (ago. 2024)](https://www.transportation.gov/briefing-room/biden-harris-administration-proposes-ban-family-seating-junk-fees-charged-airlines)
+- [WHTC/Reuters: el DOT prevé aprobar la norma de asientos familiares (dic. 2026)](https://whtc.com/2026/12/02/trump-administration-to-finalize-rules-on-airline-family-seating-fees/)
+- [DOT de EE. UU.: norma final de cargos auxiliares (abr. 2024)](https://www.transportation.gov/airconsumer/ancillaryfeefinalruleapril2024)
+- [Reuters: tribunal bloquea la norma de divulgación de cargos (2024)](https://www.reuters.com/legal/appeals-court-blocks-us-airline-fee-disclosure-rule-2024-07-30/)
+- [Federal Register: Increasing Flexibility on Disclosure of Airline Ancillary Fees (jul. 2026)](https://www.federalregister.gov/documents/2026/07/02/2026-13450/increasing-flexibility-on-disclosure-of-airline-ancillary-fees)
+- [AP News: nuevas reglas federales de reembolso (abr. 2024)](https://apnews.com/article/c4a93f9ee9a2bf7d9ee07394183a0374)
+- [DOT de EE. UU.: qué deben saber los pasajeros sobre los reembolsos automáticos](https://www.transportation.gov/briefing-room/what-airline-passengers-need-know-about-dots-automatic-refund-rule)
+- [Federal Register: Airline Refunds and Other Consumer Protections (jul. 2026)](https://www.federalregister.gov/documents/2026/07/07/2026-13675/airline-refunds-and-other-consumer-protections)

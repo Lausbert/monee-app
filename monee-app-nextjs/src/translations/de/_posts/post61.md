@@ -1,319 +1,245 @@
 ---
 title: "So verfolgen Sie Geschenkkarten und Store-Guthaben, ohne Geld zu verlieren"
-excerpt: "Geschenkkarten und Store-Guthaben sind echtes Geld – bis sie in Schubladen, Posteingängen oder Rücksendungen verschwinden. Nutzen Sie dieses leichte System, um Guthaben zu erfassen, Ablauf zu verhindern und sie dort einzusetzen, wo es am meisten zählt."
-keywords: "Geschenkkarten-Tracking, Store-Guthaben, Gutscheinverwaltung, Guthabenverfolgung, Ablauf verhindern, Familienbudget, EUR-Beispiele, Rückgaberecht, Haushaltsfinanzen, Ausgabenklarheit"
+excerpt: "So fragen Sie das Guthaben von Geschenkkarten bei dm, REWE und anderen Händlern ab, nutzen Restguthaben online, kennen die gesetzlichen Fristen und behalten alle Gutscheine in einer einfachen Übersicht."
+keywords: "Geschenkkarte Guthaben abfragen, dm Geschenkkarte Guthaben, REWE Geschenkkarte Guthaben abfragen, Gutschein Gültigkeit, Restguthaben online einlösen, Store-Guthaben verwalten, Gutschein Echtheit prüfen"
+seoTitle: "Geschenkkarte Guthaben abfragen: dm, REWE & Co. 2026"
+metaDescription: "Geschenkkarte Guthaben abfragen bei dm und REWE, Restguthaben online nutzen und Fristen kennen: So behalten Sie alle Gutscheine im Blick."
+modified: "2026-12-08"
 ---
-Geschenkkarten, Gutscheine und Store-Guthaben sollen helfen – bis durch Vergesslichkeit, verwirrende Regeln und ungeplante Käufe Geld versickert. Die gute Nachricht: Sie brauchen weder eine schwere Tabelle noch komplizierte Erinnerungen, um alles im Griff zu behalten. Ein einfaches Register, ein paar Gewohnheiten an der Kasse und klare Formulierungen für das Personal schützen Ihre Euros und erleichtern tägliche Entscheidungen.
-
-Unten finden Sie ein praktisches, leichtes System, das auch in vollen Wochen funktioniert. Ich zeige, wie Sie es einrichten, die Alltagsmoves, die an der Kasse Euros sparen, und die Fallstricke, die Sie vermeiden sollten. Annahmen für Beispiele sind notiert, damit sich die Rechenwege leicht anpassen lassen.
-
-Annahmen in den Beispielen
-- Stadt: München (Preise typisch für eine große deutsche Stadt)
-- Haushaltsgröße: 3–4 Personen
-- Jahr: 2025
-- Währung: EUR
-
-Warum das wichtig ist
-- Es ist Ihr Geld. Eine vergessene 50-€-Geschenkkarte entspricht einem 50-€-Schein unter dem Sofa.
-- Store-Guthaben verstecken sich oft in E-Mails und Papierbelegen; viele laufen ab oder werden durch Gebühren/Rückgaberegeln aufgezehrt.
-- Kleine Erfolge summieren sich – besonders bei Lebensmitteln, Drogerie und Kinderkleidung.
-
-Was als „Geschenkkarte“ oder „Store-Guthaben“ zählt
-- Geschenkkarten und E-Gift-Voucher
-- Papiergutscheine und Promo-Coupons mit Euro-Wert
-- Store-Guthaben aus Rücksendungen (oft auf einem Beleg gedruckt oder einem Kundenkonto gutgeschrieben)
-- Prepaid-Guthaben (z. B. Aufladekarten für den ÖPNV oder Cafés)
-- In Euro umwandelbare Treuepunkte
-- Wichtig: Richtlinien unterscheiden sich. Viele Gutscheine in Deutschland sind bis zu drei Jahre gültig, sofern nicht durch besondere Bedingungen eingeschränkt. Prüfen Sie immer die Konditionen des Händlers.
-
-Häufige Leckstellen (damit Sie sie vermeiden)
-- Ablaufbedingungen im Kleingedruckten
-- Reibung bei Teilnutzung (Split-Zahlungen sind umständlich, wenn das Personal nicht proaktiv ist)
-- Rückerstattungen als Store-Guthaben, obwohl Sie die ursprüngliche Zahlungsart bevorzugen
-- Papierbelege, die verblassen oder in der Wäsche landen
-- E-Geschenkcodes, die in vollen Posteingängen untergehen
-- Kein klarer Ort, um „Restguthaben“ zu tracken – also rät man und zahlt zu viel
-
-Ziel des Systems
-- Auf einen Blick sehen: was Sie besitzen, wo es ist und wie Sie es als Nächstes nutzen.
-- Guthaben gegen ohnehin geplante Ausgaben einsetzen, nicht als „Gratisgeld“, das Impulskäufe antreibt.
-- Leicht halten, damit Sie es wirklich weiter nutzen.
-
-Eine einseitige „Geschenkkarten-Übersicht“
-Erstellen Sie eine einzelne Seite, die Ihre Guthaben auflistet. Das kann eine Notiz-App sein, eine einfache Tabelle oder sogar ein Blatt Papier in der Küchenschublade.
-
-Empfohlene Spalten
-- Aussteller (z. B. Rewe, dm, Zara)
-- Typ (Geschenkkarte, Store-Guthaben, Gutschein)
-- Startwert (€)
-- Aktueller Stand (€)
-- Code/letzte 4 (z. B. 1234 oder Kurzbeschreibung)
-- Ablauf (TT.MM.JJJJ oder „keine bekannt“)
-- Aufbewahrungsort (Geldbörse, E-Mail, Schublade)
-- Notizen (für wen, Bedingungen)
-
-Copy-Paste-Tabellenvorlage
-
-| Aussteller | Typ | Startwert (€) | Aktueller Stand (€) | Code/letzte 4 | Ablauf | Aufbewahrungsort | Notizen |
-|---|---:|---:|---:|---|---|---|---|
-| Rewe | Geschenkkarte | 50 | 50 | 1234 | 31.12.2026 | Geldbörse | Lebensmittel |
-| dm | Store-Guthaben | 15 | 15 | Beleg | 30.06.2025 | Schublade | Aus Rückgabe |
-| Zara | E-Geschenk | 40 | 40 | …AB9 | 31.12.2025 | E-Mail | Kinderkleidung |
-| Thalia | Gutschein | 20 | 20 | …7E2 | 31.12.2027 | E-Mail | Geschenke/Bücher |
-
-Halten Sie die Zeilen kurz und präzise. Wenn Sie eine Tabelle nutzen, fügen Sie unten eine „Summe aktueller Stand“ hinzu, damit Sie Ihr Haushalts-Geschenkkartengeld als eine Zahl sehen.
-
-Copy-Paste-Checkliste: Übersicht einrichten
-- Format wählen: Notizseite oder Tabelle.
-- Spalten hinzufügen: Aussteller, Typ, Startwert, aktueller Stand, Code/letzte 4, Ablauf, Aufbewahrungsort, Notizen.
-- Haus ablaufen: Karten/Belege aus Geldbörse, Schubladen und Taschen einsammeln.
-- E-Mails nach „gift card“, „voucher“, „Gutschein“ und Markennamen durchsuchen.
-- Jedes Element mit bestbekannten Details in die Übersicht aufnehmen.
-- Optional: Foto/Screenshot jeder Karte oder jedes Belegs an die Notiz oder den Dateiordner anhängen.
-
-Geschenkkarten im Moment des Eintreffens erfassen
-Am einfachsten vermeiden Sie Verluste, wenn Sie Details sofort erfassen – bei Karte, Rückerstattungsguthaben oder Promo-Gutschein.
-
-In 90 Sekunden erledigt
-- Foto von Vorder- und Rückseite machen (oder E-Mail screenshotten).
-- Eine Zeile in der Übersicht anlegen: Aussteller, Typ, Startwert, Code/letzte 4, Ablauf und Aufbewahrungsort.
-- Bei E-Mail-Gutscheinen den Betreff ändern zu: „[GIFT CARD] Aussteller – €Wert – Ablauf TT.MM.JJJJ“ und in den Ordner „Gift Cards“ verschieben.
-- Papiere aufbewahren in einem schlanken Umschlag „Guthaben + Geschenkkarten“ in der Schublade oder im Portemonnaie.
-
-Höfliche Formulierungen für verlässliche Guthabeninfos
-- An der Kasse: „Könnten Sie bitte das Restguthaben prüfen und auf den Beleg schreiben? Danke.“
-- Telefonisch: „Ich habe eine Geschenkkarte mit Endung 1234. Können Sie Restguthaben und Ablaufdatum bestätigen?“
-- Per E-Mail/Webchat: „Bitte bestätigen Sie aktuelles Guthaben und Ablauf für den Geschenkkartencode …AB9. Falls möglich, hätte ich gern eine PDF-Bestätigung.“
-
-Tipp: Viele Läden drucken nach dem Bezahlen einen Bon mit dem Restguthaben. Fragen Sie danach und aktualisieren Sie sofort Ihre Übersicht.
-
-Klug nutzen, ohne zu viel auszugeben
-Ziel ist, Guthaben für geplante Ausgaben zu nutzen – nicht, um Extras zu rechtfertigen.
-
-Dort einsetzen, wo Sie ohnehin kaufen
-- Lebensmittel, Drogerie, Kinderbasics, Schulsachbücher, Haushaltsartikel.
-- Vermeiden Sie „Ausprobier“-Käufe teurer Artikel, die Sie sonst nicht kaufen würden.
-
-Mit Aktionen kombinieren – mit Augenmaß
-- Gibt es 10% Rabatt, reduziert Bezahlen mit Geschenkkarte trotzdem Ihr Bargeld. Achten Sie nur darauf, dass Aktionen Sie nicht zu Mehrkäufen verleiten.
-
-Split-Zahlungen gezielt nutzen
-- Wenn Ihr Einkauf €82 kostet und Ihre Rewe-Karte €50 hat, nutzen Sie €50 über die Karte und zahlen €32 mit Karte. Bitten Sie um einen Guthaben-Ausdruck.
-- Übersicht sofort aktualisieren (neuer Stand €0).
-
-Keine „verwaisten“ Cents
-- Manche Läden zahlen kleine Restbeträge in bar aus. Wenn nicht, versuchen Sie, möglichst nah ans Restguthaben heranzukommen. Fragen Sie: „Können wir so splitten, dass die Geschenkkarte ganz aufgebraucht wird und ich den Rest per Karte zahle?“
-
-Vorher/Nachher-Sparbeispiel (Münchner Familie, 2025)
-Annahmen:
-- Monatliche Lebensmittel: €600
-- Drogerie (dm): €60 für Basics
-- Kinderkleidung (Zara/H&M): €50 in diesem Monat
-
-Szenario A: Ungetrackt
-- 50-€-Rewe-Geschenkkarte liegt vergessen in der Schublade.
-- Drogerie-Rückgabe als 15-€-Store-Guthaben, Papierbeleg verloren.
-- 40-€-E-Gift für Zara in E-Mails vergraben, spät impulsiv genutzt.
-
-Cash-Out in diesem Monat: €710
-Tatsächlich genutztes Geschenkkartengeld: €0
-Verlust: €65 (Rewe + dm-Guthaben)
-
-Szenario B: Getrackt mit Ein-Seiten-Übersicht
-- An der Lebensmittelkasse werden €50 Rewe eingesetzt, Rest €0.
-- dm-Store-Guthaben €15 auf Basics angewandt.
-- Zara-E-Gift €40 für geplante Kinderkleidung genutzt.
-
-Cash-Out in diesem Monat: €645
-Erfasster Geschenkkartenwert: €105
-Jetzt gespartes Bargeld: €65
-
-Sie haben den Bedarf nicht reduziert; Sie haben nur mit Geld bezahlt, das Sie bereits hatten.
-
-Durchgerechnetes Beispiel: Guthabenfluss-Tabelle
-Startguthaben:
-- Rewe: €50
-- dm: €15
-- Zara: €40
-
-| Aussteller | Start (€) | Einsatz 1 (€) | Rest (€) | Einsatz 2 (€) | Rest (€) |
-|---|---:|---:|---:|---:|---:|
-| Rewe | 50 | 50 (Lebensmittel) | 0 | — | 0 |
-| dm | 15 | 12 (Zahnpasta, Taschentücher) | 3 | 3 (Handseife) | 0 |
-| Zara | 40 | 39 (Kinderjeans) | 1 | 1 (Socken) | 0 |
-
-In diesem Monat erfasster Gesamtwert: €105
-
-Rücksendungen: Ihr Bargeld schützen (Store-Guthaben vs. ursprüngliche Zahlung)
-Händler unterscheiden sich bei der Abwicklung von Rückgaben. Wenn Sie per Karte gezahlt haben, ist Ihnen eine Erstattung auf die ursprüngliche Zahlungsart oft lieber als Store-Guthaben.
-
-Höfliche Formulierungen
-- Am Rückgabeschalter: „Ich hätte die Erstattung gern auf die ursprüngliche Zahlungskarte, bitte. Falls nicht möglich, könnten Sie Ablauf und Bedingungen des Store-Guthabens bestätigen?“
-- Wenn standardmäßig Store-Guthaben ausgegeben wird: „Wenn das System es erlaubt, bevorzuge ich die Erstattung auf meine Karte, da ich so bald nicht wieder einkaufe. Falls es Store-Guthaben sein muss, könnten Sie bitte Ablauf und aktuelles Guthaben auf den Beleg schreiben?“
-- Online-Chat zur Rücksendung: „Bitte bestätigen Sie, ob die Erstattung auf die ursprüngliche Karte geht oder als Store-Guthaben erfolgt, und das Ablaufdatum, falls Guthaben ausgestellt wird.“
-
-Hinweis: Richtlinien variieren und hängen vom Grund der Rückgabe, dem Artikel und dem Zeitpunkt ab. In Deutschland gelten Verbraucherrechte bei mangelhaften Waren; bei Rückgabe aus Kulanz gilt die Händlerpolitik. Prüfen Sie immer die Bedingungen des Händlers.
-
-Wenn Sie Store-Guthaben akzeptieren müssen
-- Sofort in Ihre Übersicht aufnehmen.
-- Einen konkreten, nötigen Kauf dafür planen (z. B. Schulbedarf).
-- Vermeiden Sie den Weiterverkauf mit hohem Abschlag, außer Sie werden es wirklich nicht nutzen.
-
-E-Gifts und E-Mail-Chaos: auffindbar machen
-- Betreff-Umbenennung: „[GIFT CARD] Aussteller – €Wert – Ablauf TT.MM.JJJJ“ (z. B. „[GIFT CARD] Zara – €40 – 31.12.2025“).
-- Ein Ordner in der E-Mail namens „Gift Cards“, nicht mehr.
-- Screenshot von QR/Code der E-Mail machen und in ein Handy-Album „Gift Cards“ speichern.
-- PDFs mit konsistentem Dateinamen speichern: „2025-06-30_Zara_40EUR.pdf“.
-
-Papierbelege: am Leben halten
-- In einem einzigen schlanken Umschlag „Guthaben + Geschenkkarten“ aufbewahren.
-- „Guthaben + Ablauf“ mit Stift auf den Beleg schreiben, damit es nicht von Thermodruck abhängt.
-- Foto machen und an die Übersicht anhängen oder ins Handy-Album legen.
-
-Haushaltskoordination: Doppelausgaben oder Vergessen vermeiden
-Wenn mehrere Personen Lebensmittel oder Kindersachen kaufen, verhindert gemeinsame Sichtbarkeit Überraschungen.
-
-Einfache Koordinationsmethoden
-- Übersicht in einer geteilten Notiz-App oder leichten Tabelle führen, damit beide Partner die Guthaben sehen.
-- Nutzt jemand eine Karte, passt er den aktuellen Stand an (oder markiert „verwendet“).
-- Wenn Sie Haushaltsausgaben tracken, vermerken Sie, wenn ein Teil eines Kaufs durch eine Geschenkkarte gedeckt war, damit Ihr Cash-Out klar bleibt.
-
-Hilfreiche Minimalnotiz: Wenn Ihr Tracker geteilte Haushalte und eigene Kategorien unterstützt, fügen Sie bei Einkäufen mit Store-Guthaben ein Tag wie „Geschenkkarte angewendet“ hinzu. So bleibt die Monatsübersicht ehrlich – die Kategorie „Lebensmittel“ zeigt die Gesamtkosten, und Ihr Cash-Out zeigt den reduzierten Betrag. Keine komplizierten Setups nötig.
-
-Cash-Klarheit mit einem Tracker (illustrativ)
-- Kassenbon Lebensmittel: €82 Gesamt
-- Gezahlt €50 per Geschenkkarte, €32 per Bankkarte
-
-So bilden Sie es sauber ab
-- Die vollen €82 in „Lebensmittel“ erfassen, damit Kategorien stimmen.
-- Eine Notiz/Tag „Geschenkkarte angewendet: €50“ ergänzen, damit Ihr Cash-Out für diesen Einkauf sichtbar €32 ist.
-- Ihre Monatsübersicht zeigt weiterhin, wohin das Geld ging (Lebensmittel), und Ihr Kontostand spiegelt den tatsächlich gezahlten Betrag wider.
-
-Präventive Haltung beim Kauf: nur Karten kaufen, die Sie wirklich nutzen
-Geschenkkarten-„Deals“ sind verlockend, aber kaufen Sie nur bei konkretem Kurzfristplan.
-
-Faustregeln
-- Supermarkt-Karten: sicher, wenn Sie dort ohnehin einkaufen; behandeln wie Bargeldäquivalente.
-- Nischenhändler: nur, wenn ein geplanter Kauf ansteht.
-- Vorsicht bei Gebühren/Aktivierungen für Drittanbieter-Karten; Bedingungen vor dem Kauf prüfen.
-- Rabattierte Marktplatz-Karten: Code-Gültigkeit vor Zahlung bestätigen; es gibt Betrug.
-
-Stolperfallen vermeiden
-- Zu viel kaufen „weil im Angebot“ und dann umentscheiden.
-- Vergessen, dass Karten an einen bestimmten Laden/Marke binden.
-- Unklare Ablaufdaten. Im Zweifel nachfragen und notieren.
-- Aktionen stapeln, die zu unnötigen Zusatzkäufen verleiten.
-
-Leichte Routine an der Kasse: Fünf-Sekunden-Gewohnheiten
-- „Bitte diese Geschenkkarte zuerst anwenden.“
-- „Könnten Sie das Restguthaben ausdrucken?“
-- „Falls ein kleiner Rest bleibt, können wir die Karte vollständig nutzen und ich zahle den Rest mit Karte?“
-- Zeile in der Übersicht aktualisieren: neuer Stand (oder „verwendet“).
-- Falls vorhanden, ein schnelles Foto des Guthabenbons machen.
-
-Abgleich ohne Stress
-Wenn es mal hektisch ist, müssen Sie nicht jede Kleinigkeit nachtragen. Wenn Sie eine alte Karte wiederfinden:
-- Guthaben prüfen.
-- Übersicht mit „gefunden“-Datum und aktuellem Stand aktualisieren.
-- Bei der nächsten nötigen Ausgabe in dieser Kategorie einsetzen.
-
-Schneller Audit: 20-Minuten-Aufräumen
-Copy-Paste-Checkliste
-- Sammeln: Geldbörsen, Schubladen, Manteltaschen, Kinder-Rucksäcke.
-- Papierbelege: stapeln; Karten: auffächern; Handy: E-Mail-Ordner „Gift Cards“ und Fotoalbum öffnen.
-- Für jedes Element: Aussteller, Typ, Start/aktueller Wert, Code/letzte 4, Ablauf, Ort notieren.
-- Bei Unklarheit Guthaben anrufen oder im Laden erfragen; notieren.
-- Hochpriorisierte Einlösungen festlegen: zuerst Lebensmittel/Drogerie/Bücher.
-- Nächste zwei Einsätze planen (z. B. „Rewe €50 beim nächsten Großeinkauf“, „dm €15 für Basics“).
-- Papier in den Umschlag „Guthaben + Geschenkkarten“; Digitales ins Handy-Album.
-- Fertig. Keine perfekte Kategorisierung nötig – Klarheit schlägt Perfektion.
-
-Wenn Sie das Ablaufdatum nicht finden
-- Auf der Kartenrückseite oder im E-Mail-Kleingedruckten suchen.
-- Auf der Händlerseite nach „Gutschein“, „gift card“, „store credit“ suchen.
-- Support kontaktieren und schriftliche Bestätigung erbitten.
-- Wenn weiterhin unklar, „Ablauf unbekannt“ notieren und zeitnah für bekannte Bedürfnisse nutzen.
-
-Wenn ein Store-Guthaben nicht nützlich ist
-Wenn Sie dort wirklich nicht einkaufen:
-- Verschenken Sie es an jemanden, der es nutzt (vorher fragen).
-- Manche Marktplätze erlauben den Verkauf mit kleinem Abschlag; Sicherheit und Gebühren prüfen.
-- Beim Händler nachfragen, ob eine Umwandlung in Erstattung möglich ist (selten, aber manchmal bei kleineren Beträgen oder mit Belegnachweis).
-
-Mini-Fallstudien: So sieht „gut“ aus
-Fall 1: Lebensmittel + Drogerie
-- Start: Rewe €50, dm €15
-- Zwei geplante Erledigungen schöpfen volle €65 ab; keine Schlepplast in Folgemonate.
-
-Fall 2: Kinderkleidung
-- Bevorstehender Bedarf: SchultHosen und Socken.
-- Zara €40 angewendet auf Hose (€39) + Socken (€1 Rest); Stand €0.
-
-Fall 3: Rückgaben ohne Stress
-- Artikel fristgerecht zurückgegeben; Erstattung auf die ursprüngliche Karte, weil Sie früh und klar gefragt haben.
-- Kein unerwartetes Store-Guthaben; keine Bindung.
-
-FAQs
-Laufen Geschenkkarten ab?
-- Richtlinien variieren nach Händler und Land. In Deutschland sind viele Gutscheine bis zu drei Jahre gültig (oft ab Ende des Kaufjahres gerechnet), aber spezielle Bedingungen können Werbegutscheine verkürzen oder die Nutzung einschränken. Prüfen Sie stets die Konditionen des Händlers.
-
-Darf ein Händler die Erstattung auf die ursprüngliche Zahlung verweigern?
-- Bei Rückgabe aus Kulanz ja – es gilt die Händlerpolitik. Bei mangelhaften Waren greifen Verbraucherrechte; der Händler muss Abhilfe schaffen, die Form kann variieren. Vor dem Kauf klären und bei der Rückgabe höflich anfragen.
-
-Was, wenn eine Karte teilweise genutzt ist, ich den Stand aber nicht kenne?
-- An der Kasse, im Online-Chat oder telefonisch nachfragen; um Guthabenbon oder E-Mail bitten. Danach in Ihrer Übersicht notieren.
-
-Kann ich mehrere Karten in einem Kauf kombinieren?
-- Oft ja, aber nicht immer. Fragen Sie: „Können wir mehrere Geschenkkarten in dieser Transaktion nutzen?“ Wenn nicht, zuerst die größte verwenden, um Reste zu minimieren.
-
-Wie tracke ich E-Gifts im Haushalt?
-- Eine geteilte Notiz oder Tabelle mit den letzten Ziffern und dem Stand verwenden. Wenn Ihr Tracker geteilte Haushalte unterstützt, macht ein gemeinsames Tag wie „Geschenkkarte angewendet“ es sichtbar – ohne Mehrarbeit.
-
-Was ist mit Treuepunkten?
-- Wenn Punkte an der Kasse in Euro umgewandelt werden, fügen Sie sie wie jedes andere Guthaben hinzu („Typ: Punkte €“). Priorisieren Sie sie dort, wo Sie ohnehin einkaufen.
-
-Copy-Paste-Skripte für knifflige Momente
-- Guthabenbestätigung: „Könnten Sie bitte das Restguthaben dieser Karte prüfen und, wenn möglich, auf dem Bon notieren?“
-- Split-Zahlung: „Bitte zuerst die Geschenkkarte nutzen, ich zahle den Rest per Karte.“
-- Erstattungspräferenz: „Wenn möglich, hätte ich die Erstattung gern auf die ursprüngliche Karte, bitte.“
-- Ablaufklarheit: „Könnten Sie das Ablaufdatum für dieses Store-Guthaben und eventuelle Einschränkungen bestätigen?“
-
-Optional: leichte Nutzung eines Ausgabentrackers (ohne Komplexität)
-Wenn Sie bereits Ausgaben erfassen, helfen zwei kleine Anpassungen:
-- Den vollen Kaufbetrag in der richtigen Kategorie erfassen (z. B. Lebensmittel €82).
-- Den durch die Geschenkkarte gedeckten Betrag notieren („Geschenkkarte angewendet: €50“). So bleibt die Kategorie wahrheitsgemäß, Ihr Cash-Out realistisch, und die Monatsübersicht zeigt, wohin Geld wirklich fließt – ohne Rabatte oder Guthaben zu verstecken.
-
-Minimal, praktisch mit einem datenschutzfreundlichen Tracker
-- Schnelle Erfassung ermöglicht die Notiz direkt an der Kasse (Betrag, Kategorie, „Geschenkkarte angewendet: €X“).
-- Geteilte Haushalte verhindern Doppelungen („Hast du das dm-Guthaben genutzt?“).
-- Export hält Übersicht und Ausgabedaten portabel, falls Sie später tiefer schauen wollen.
-- Daten bleiben unter Ihrer Kontrolle, wenn das Tool ohne Werbung und Tracker auskommt.
-
-End-to-End-Beispiel mit Zahlen
-Annahmen:
-- Reale Käufe: Lebensmittel €82, Drogerie €15, Kinderkleidung €39 + €1 Socken
-- Geschenkkartenguthaben: Rewe €50, dm €15, Zara €40
-
-Ablauf und Rechenweg
-- Lebensmittel: zahlen €50 Geschenkkarte + €32 Bankkarte → Kategorie Lebensmittel €82; Cash-Out €32.
-- Drogerie: zahlen €15 Store-Guthaben → Kategorie Drogerie €15; Cash-Out €0.
-- Kleidung: zahlen €40 E-Gift → Kategorie Kleidung €40; Cash-Out €0.
-
-Ohne Tracking hätten Sie dafür vielleicht €136 bar/aus dem Konto gezahlt. Mit Tracking zahlen Sie jetzt €32 – €104 aus Guthaben genutzt. Das hält den Kontostand gesünder, ohne auf Notwendiges zu verzichten.
-
-Fehlerbehebung: wenn etwas schiefgeht
-- „Karte abgelehnt“: Personal um Guthabenprüfung oder manuelle Codeeingabe bitten; Leser sind manchmal zickig. Falls möglich, ein anderes Terminal versuchen.
-- „Promo schließt Geschenkkarten aus“: Manche Aktionen gelten nur bei Bar-/Kartenzahlung. Abwägen, ob der Promo-Wert größer ist als die sofortige Nutzung der Geschenkkarte. Wenn die Promo größer ist, Karte für den nächsten geplanten Kauf zurückhalten (in der Übersicht notieren).
-- „Bon zeigt kein Guthaben“: Um Guthabenbon oder Bestätigungsbeleg bitten. Falls nicht möglich, Karte fotografieren und „Guthaben unbekannt; Schätzung €X“ notieren und später online prüfen.
-
-Ihr leichtes System, zusammengefasst
-Copy-Paste-Checkliste
-- Eine einseitige Übersicht mit Aussteller, Wert, Ablauf und Aufbewahrungsort führen.
-- Neue Karten sofort mit Foto/Screenshot und Eintrag erfassen.
-- An der Kasse um Anwendung der Karte zuerst und um Ausdruck des Restguthabens bitten.
-- Volle Kaufbeträge tracken; eine einfache Notiz „Geschenkkarte angewendet: €X“ hinzufügen.
-- Guthaben für geplante Bedürfnisse nutzen – Lebensmittel, Drogerie, Kinderbasics – vor Extras.
-- Bei Rückgaben Erstattung auf ursprüngliche Zahlung erbitten; andernfalls Store-Guthaben sauber erfassen.
-- Bei „mysteriösen“ Funden einen schnellen 20-Minuten-Audit durchführen.
-
-Kleine Erfolge summieren sich – leise. Sie jagen keine Punkte und machen keine Turnübungen; Sie nutzen einfach das Geld, das Sie bereits haben, zur richtigen Zeit für das, was Ihr Haushalt wirklich braucht. Diese ruhige Klarheit schützt Ihre Euros und Ihre Energie.
+**Kurz gesagt:** Das Guthaben einer Geschenkkarte fragen Sie fast immer auf zwei Wegen ab: online auf der Guthabenseite des Händlers (mit Kartennummer und PIN) oder an der Kasse, wo das Restguthaben nach dem Einkauf meist auf dem Bon steht. Online einlösen können Sie ein Restguthaben nur dort, wo der Händler die Karte im Onlineshop als Zahlungsart annimmt. Bei dm geht das, bei der REWE-Geschenkkarte nicht. In Deutschland gilt ein gekaufter Gutschein ohne eigene Frist drei Jahre lang, gerechnet ab Ende des Kaufjahres. Damit Sie kein Geld verlieren, tragen Sie jede Karte sofort in eine einfache Übersicht ein und aktualisieren nach jedem Einkauf den Stand.
+
+Unten finden Sie die konkreten Wege für dm und REWE, die Rechtslage in Deutschland, Tipps gegen Betrug und ein leichtes System, das auch in vollen Wochen funktioniert.
+
+## Guthaben abfragen: dm, REWE und andere Händler (Deutschland)
+
+### dm-Geschenkkarte: Guthaben prüfen und Wert herausfinden
+
+- **Online:** Unter [dm.de/geschenkkarten](https://www.dm.de/services/services-im-markt/geschenkkarten) geben Sie die 8- oder 24-stellige Kartennummer und den 4-stelligen Code ein. Bei der Plastikkarte stehen beide auf der Rückseite, bei der digitalen Karte im PDF-Anhang der E-Mail.
+- **Im Markt:** An jeder dm-Kasse in Deutschland können Sie das Guthaben erfragen. Nach dem Einkauf steht das Restguthaben auf dem Kassenbon.
+- **Einlösen:** In dm-Märkten in Deutschland, in der dm-App und auf dm.de, auch in Teilbeträgen. Für Produkte der Partner-Apotheke dm-med gilt die Karte nicht ([dm.de, Zahlungsarten im Onlineshop](https://dm.de/services/onlineshop/zahlungsarten)).
+- **Nicht möglich:** Rückgabe, Umtausch oder Barauszahlung des Guthabens.
+- **Store-Guthaben aus Online-Rücksendungen:** Haben Sie eine Bestellung mit Geschenkkarte bezahlt, bekommen Sie eine Gutschrift als neue digitale Geschenkkarte per E-Mail. Diese gehört sofort in Ihre Übersicht.
+- **Österreich:** Dort gelten eigene Regeln. dm-Geschenkkarten sind 10 Jahre gültig, und online einlösen lassen sich nur Karten mit freirubbelbarem 4-stelligem Code ([dm.at](https://www.dm.at/services/services-markt/geschenkkarte-1483594)).
+
+### REWE-Geschenkkarte: Guthaben abfragen
+
+- **Online:** Auf der Geschenkkartenseite von REWE geben Sie die Kartennummer (Rückseite, unter dem Barcode), die 4-stellige PIN und einen Sicherheitscode ein und klicken auf „Guthaben abfragen“ ([REWE Geschenkkarten](https://www.rewe.de/aktionen/geschenkkarten/); [GIGA-Anleitung](https://www.giga.de/tipp/rewe-geschenkkarte-guthaben-abfragen/)).
+- **Ältere Karten ohne PIN** lassen sich nur an der REWE-Kasse prüfen.
+- **Gültigkeit:** Nach der Aktivierung ist das Guthaben drei Jahre gültig ([REWE](https://www.rewe.de/aktionen/geschenkkarten/)).
+- **Online einlösen:** Mit der REWE-Geschenkkarte geht das nicht. Sie gilt nur im Markt vor Ort, nicht für Bestellungen im Liefer- oder Abholservice ([GIGA](https://www.giga.de/tipp/rewe-geschenkkarte-guthaben-abfragen/)).
+- **Verlust:** Eine verlorene Karte wird nicht ersetzt. Fotografieren Sie Vorder- und Rückseite deshalb gleich nach dem Erhalt.
+
+### Andere Händler: so finden Sie die Guthabenabfrage
+
+- Suchen Sie auf der Händlerseite nach „Guthaben abfragen“, „Geschenkkarte“ oder „Gutschein“. Die Abfrage steht oft im Footer oder im Hilfebereich.
+- Halten Sie Kartennummer und PIN bzw. Rubbelcode bereit.
+- Gibt es keine Online-Abfrage, fragen Sie an der Kasse oder beim Kundenservice nach dem Stand. Bitten Sie um einen Bon oder eine E-Mail als Nachweis.
+
+## Restguthaben einer Geschenkkarte online nutzen
+
+So funktioniert es bei Händlern, die Geschenkkarten im Onlineshop annehmen:
+
+1. Legen Sie die Artikel in den Warenkorb und gehen Sie zur Kasse.
+2. Wählen Sie bei der Zahlungsart „Geschenkkarte“ oder „Gutschein einlösen“.
+3. Geben Sie Kartennummer und PIN bzw. Code ein. Das Restguthaben wird vom Gesamtbetrag abgezogen.
+4. Ist das Guthaben kleiner als der Einkauf, zahlen Sie den Rest mit einer zweiten Zahlungsart.
+5. Prüfen Sie danach die Bestellbestätigung auf den neuen Kartenstand und tragen Sie ihn in Ihre Übersicht ein.
+
+Wichtig: Nicht jede Karte gilt online. Die REWE-Geschenkkarte zum Beispiel funktioniert nur im Markt. Steht in den Bedingungen nichts zum Onlineshop, fragen Sie vor dem Bestellen beim Kundenservice nach.
+
+## Wo finde ich meine Gutscheine im Online-Konto oder in der Supermarkt-App?
+
+- **Kundenkonto im Onlineshop:** Viele Händler zeigen Gutscheine und Gutschriften im Konto unter Bereichen wie „Guthaben“, „Gutscheine“ oder „Zahlungsarten“. Suchen Sie außerdem in Ihrem Posteingang nach „Gutschein“, „Gutschrift“, „Geschenkkarte“ und dem Händlernamen.
+- **REWE-App (Deutschland):** Ihr REWE-Bonus-Guthaben steht direkt auf der Startseite der App. Tippen Sie darauf, sehen Sie, wann Sie Guthaben gesammelt oder eingelöst haben. Auf rewe.de finden Sie es im REWE-Konto unter „REWE Bonus“ und außerdem unten auf dem Kassenbon. Ihre Coupons liegen im Bonus-Bereich der App und müssen vor dem Einkauf aktiviert werden ([REWE Bonus einlösen](https://rewe.de/bonus/einloesen/); [REWE Bonus-Coupons](https://rewe.de/bonus/bonus-coupons)).
+- **REWE-Bonus-Guthaben einlösen:** Sie können ab 1 € und bis zu 100 € pro Tag einlösen, im Markt oder im Onlineshop. Eine Auszahlung gibt es nicht ([REWE](https://rewe.de/bonus/einloesen/)). Behandeln Sie dieses Guthaben in Ihrer Übersicht wie eine Geschenkkarte.
+- **dm-App:** Die dm-Geschenkkarte können Sie in der dm-App einlösen ([dm.de](https://dm.de/services/onlineshop/zahlungsarten)).
+
+## Wie lange sind Gutscheine in Deutschland gültig?
+
+- **Gesetzliche Regel:** Gekaufte Gutscheine verjähren in der Regel nach drei Jahren. Die Frist beginnt erst am Ende des Kaufjahres. Ein im Mai 2025 gekaufter Gutschein gilt also bis zum 31. Dezember 2028 ([Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/gutscheine-als-geschenk-so-lange-sind-sie-gueltig-13861); §§ 195, 199 BGB).
+- **Kürzere Fristen:** Händler dürfen kürzere Fristen setzen, aber nicht zu knapp. Eine zu kurze Frist ist unwirksam, und dann gilt der Gutschein die vollen drei Jahre. Ein Jahr für einen Online-Shop-Gutschein wurde zum Beispiel als unangemessen gewertet (OLG München) ([Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/gutscheine-als-geschenk-so-lange-sind-sie-gueltig-13861)).
+- **Kostenlose Werbegutscheine:** Für sie darf der Händler die Gültigkeit frei begrenzen, weil Sie nichts dafür bezahlt haben ([Verbraucherzentrale Hamburg](https://www.vzhh.de/themen/einkauf-reise-freizeit/gutscheine/gutscheine-unbegrenzt-gueltig)).
+- **Restguthaben und Barauszahlung:** Auf eine Barauszahlung haben Sie keinen Anspruch. Eine Teileinlösung ist gesetzlich nicht geregelt, sollte aber akzeptiert werden, wenn sie dem Händler zumutbar ist. Der Rest kann auf dem Gutschein vermerkt oder als neue Gutschrift ausgegeben werden ([Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/gutscheine-als-geschenk-so-lange-sind-sie-gueltig-13861)).
+- **Übertragbarkeit:** Gutscheine sind grundsätzlich übertragbar, auch wenn ein Name darauf steht. Ausnahmen gibt es bei personengebundenen Leistungen.
+
+Praktisch heißt das: Tragen Sie in Ihre Übersicht das Datum ein, das zuerst endet. Das ist entweder die aufgedruckte Frist oder die gesetzliche Verjährung. Planen Sie die Einlösung rechtzeitig vorher.
+
+## Echtheit eines Gutscheins nach dem Kauf prüfen
+
+- **Guthaben sofort prüfen:** Fragen Sie das Guthaben direkt nach dem Kauf online oder an der Kasse ab. So sehen Sie, ob die Karte wirklich aktiviert und aufgeladen wurde.
+- **Kassenbon aufbewahren:** Der Bon beweist Kauf und Aufladung. Heften Sie ihn zur Karte oder fotografieren Sie ihn.
+- **Barcode kontrollieren:** In Deutschland haben Betrüger Barcodes auf Gutscheinkarten in Supermarkt-Aufstellern überklebt. Die Aufladung landete dann auf ihrem Konto statt auf der Karte. Die Verbraucherzentrale Thüringen rät, den Barcode an der Kasse genau prüfen zu lassen ([t-online](https://www.t-online.de/digital/id_100433768/betrugsmasche-bei-gutscheinkarten-polizei-warnt.html)).
+- **Wenn kein Guthaben drauf ist:** Erstatten Sie schnell Anzeige bei der Polizei und informieren Sie den Kartenanbieter. Wenden Sie sich mit dem Kassenbon auch an den Händler ([t-online](https://www.t-online.de/digital/id_100433768/betrugsmasche-bei-gutscheinkarten-polizei-warnt.html)).
+- **Codes nie weitergeben:** Verlangt jemand am Telefon oder per Nachricht eine Zahlung per Gutscheinkarten-Code, ist das ein typisches Betrugsmuster. Geben Sie den Code nicht heraus.
+- **Gutscheine von Dritten:** Kaufen Sie über Marktplätze oder Kleinanzeigen nur, wenn Sie das Guthaben vor dem Bezahlen selbst prüfen können.
+
+## Was als Geschenkkarte oder Store-Guthaben zählt
+
+- Geschenkkarten und digitale Geschenkkarten (E-Gift-Codes)
+- Papiergutscheine mit Euro-Wert
+- Store-Guthaben aus Rücksendungen, zum Beispiel als Beleg, als neue Geschenkkarte oder im Kundenkonto
+- Prepaid-Guthaben, etwa für ÖPNV oder Cafés
+- Bonusguthaben aus Treueprogrammen, die an der Kasse in Euro eingelöst werden, etwa REWE Bonus
+
+## Häufige Leckstellen
+
+- Fristen im Kleingedruckten
+- Teilnutzung, bei der niemand den Reststand notiert
+- Store-Guthaben statt Erstattung auf die ursprüngliche Zahlungsart
+- Thermobelege, die verblassen oder in der Wäsche landen
+- E-Geschenkcodes, die im Posteingang untergehen
+- Kein fester Ort für Reststände, also wird geraten
+
+## Die einseitige Geschenkkarten-Übersicht
+
+Eine einzige Liste reicht: in einer Notiz-App, einer Tabelle oder auf Papier in der Küchenschublade.
+
+**Empfohlene Spalten:** Aussteller · Typ · Startwert (€) · aktueller Stand (€) · Code/letzte 4 Ziffern · gültig bis · Aufbewahrungsort · Notizen
+
+Vorlage zum Kopieren (hypothetische Beispielwerte, Kauf 2026; das Ablaufdatum folgt jeweils der kürzeren Frist):
+
+| Aussteller | Typ | Startwert (€) | Aktueller Stand (€) | Code/letzte 4 | Gültig bis | Aufbewahrungsort | Notizen |
+|---|---|---:|---:|---|---|---|---|
+| REWE | Geschenkkarte | 50 | 50 | 1234 | 3 Jahre ab Aktivierung | Geldbörse | Nur im Markt |
+| dm | Digitale Geschenkkarte (Gutschrift) | 15 | 15 | …5678 | 31.12.2029 | E-Mail | Aus Rücksendung |
+| Modehändler | E-Gift | 40 | 40 | …AB9 | laut Bedingungen | E-Mail | Kinderkleidung |
+| Buchhandlung | Gutschein | 20 | 20 | …7E2 | 31.12.2029 | Schublade | Geschenke |
+
+Fügen Sie unten eine Summe „aktueller Stand“ hinzu. Dann sehen Sie Ihr gesamtes Gutscheingeld als eine Zahl.
+
+**Checkliste: Übersicht einrichten**
+- Format wählen: Notiz, Tabelle oder Papier.
+- Spalten anlegen wie oben.
+- Geldbörsen, Schubladen, Jacken und Rucksäcke durchsehen.
+- Posteingang nach „Gutschein“, „Geschenkkarte“, „Gutschrift“, „gift card“ und Händlernamen durchsuchen.
+- Kundenkonten und Händler-Apps auf hinterlegte Guthaben prüfen.
+- Jedes Element eintragen und Vorder- und Rückseite fotografieren.
+
+## Neue Karten in 90 Sekunden erfassen
+
+- Vorder- und Rückseite fotografieren oder die E-Mail screenshotten.
+- Eine Zeile in der Übersicht anlegen.
+- E-Mail-Gutscheine in einen Ordner „Geschenkkarten“ verschieben und den Betreff umbenennen, etwa in „[GESCHENKKARTE] Händler – 40 € – gültig bis 31.12.2029“.
+- Papier in einen schmalen Umschlag „Guthaben + Geschenkkarten“ stecken. Schreiben Sie Stand und Frist mit Stift auf Thermobelege.
+
+## An der Kasse: Fünf-Sekunden-Gewohnheiten
+
+- „Bitte zuerst die Geschenkkarte anwenden, den Rest zahle ich mit Karte.“
+- „Könnten Sie das Restguthaben auf den Bon drucken?“
+- Den neuen Stand gleich in der Übersicht eintragen und den Bon fotografieren.
+
+**Split-Zahlung (hypothetisches Beispiel):** Ihr Einkauf kostet 82 €, die REWE-Karte hat 50 €. Sie zahlen 50 € mit der Geschenkkarte und 32 € mit Ihrer Bankkarte. Neuer Stand: 0 €.
+
+**Keine verwaisten Cents:** Weil eine Barauszahlung meist ausgeschlossen ist, etwa bei dm und REWE, kaufen Sie lieber passend zum Restbetrag ein oder kombinieren die Karte beim nächsten Einkauf mit einer anderen Zahlungsart.
+
+## Klug einsetzen, ohne mehr auszugeben
+
+- Setzen Sie Guthaben für geplante Ausgaben ein: Lebensmittel, Drogerie, Kinderbasics, Bücher.
+- Guthaben ist kein „Gratisgeld“. Vermeiden Sie Käufe, die Sie sonst nicht tätigen würden.
+- Rabattaktionen und Geschenkkarte lassen sich oft kombinieren. Achten Sie nur darauf, dass die Aktion Sie nicht zu Mehrkäufen verleitet.
+- Schließt eine Aktion Geschenkkarten aus, vergleichen Sie: Ist der Rabatt größer, heben Sie die Karte für den nächsten geplanten Einkauf auf und notieren das in der Übersicht.
+
+**Vorher/Nachher (hypothetische Münchner Familie, 2026):**
+
+| | Ohne Übersicht | Mit Übersicht |
+|---|---:|---:|
+| REWE-Karte 50 € | vergessen | beim Wocheneinkauf genutzt |
+| dm-Gutschrift 15 € | E-Mail übersehen | für Basics genutzt |
+| E-Gift 40 € | spät impulsiv genutzt | für geplante Kinderkleidung genutzt |
+| Geplante Ausgaben (Lebensmittel 600 €, Drogerie 60 €, Kinderkleidung 50 €) | 710 € vom Konto | 605 € vom Konto |
+
+Der Bedarf ist gleich geblieben. Bezahlt wurde nur mit Geld, das schon da war.
+
+## Rücksendungen: Store-Guthaben oder ursprüngliche Zahlung?
+
+In Deutschland gilt: Bei mangelhafter Ware haben Sie gesetzliche Gewährleistungsrechte. Beim Onlinekauf gilt in der Regel das 14-tägige Widerrufsrecht, und der Händler erstattet grundsätzlich über das ursprüngliche Zahlungsmittel. Bei einer freiwilligen Rückgabe im Laden (Kulanz) entscheidet die Händlerpolitik, ob Sie Geld oder Store-Guthaben bekommen. Wie Sie solche Fristen nicht verpassen, lesen Sie im Beitrag [Rückgabefristen im Blick: So verlierst du keine Erstattung](https://monee-app.com/de/blog/ruckgabefristen-im-blick-so-verlierst-du-keine-erstattung/).
+
+**Formulierungen:**
+- „Ich hätte die Erstattung gern auf die ursprüngliche Karte. Falls nur Guthaben möglich ist, schreiben Sie mir bitte Betrag und Gültigkeit auf den Beleg?“
+- Im Online-Chat: „Bitte bestätigen Sie, ob die Erstattung auf die ursprüngliche Zahlungsart geht oder als Guthaben, und bis wann das Guthaben gilt.“
+
+**Wenn Sie Store-Guthaben annehmen müssen:** Tragen Sie es sofort ein und planen Sie einen konkreten, nötigen Kauf dafür.
+
+## Im Haushalt koordinieren
+
+Wenn mehrere Personen einkaufen, verhindert eine gemeinsame Übersicht doppelte oder vergessene Einlösungen. Wer eine Karte nutzt, aktualisiert den Stand sofort.
+
+## Ausgaben ehrlich erfassen, wenn eine Geschenkkarte im Spiel ist
+
+Hypothetisches Beispiel: Kassenbon Lebensmittel 82 €, davon 50 € per Geschenkkarte und 32 € per Bankkarte.
+
+- Den vollen Betrag von 82 € in der Kategorie „Lebensmittel“ erfassen, damit Ihre Kategorien stimmen.
+- Eine Notiz ergänzen: „Geschenkkarte angewendet: 50 €“. So bleibt sichtbar, dass nur 32 € vom Konto gingen.
+
+Dasselbe Prinzip hilft bei Prämien und Rückerstattungen, siehe [Kreditkartenprämien verfolgen, ohne das Budget zu verzerren](https://monee-app.com/de/blog/so-verfolgen-sie-kreditkartenpramien-ohne-ihr-budget-zu-verzerren/) und [erstattungsfähige Ausgaben erfassen](https://monee-app.com/de/blog/so-erfasst-du-erstattungsfahige-ausgaben-ohne-geld-zu-verlieren/).
+
+### So geht es mit Monee
+
+Mit [Monee](https://monee-app.com) lässt sich das in Sekunden erfassen:
+
+- **Schnell eintragen:** Betrag, Kategorie, optional eine Notiz wie „Geschenkkarte angewendet: 50 €“, direkt nach dem Bezahlen.
+- **Eigenes Konto für Gutscheine:** Monee erlaubt unbegrenzt viele Konten. Legen Sie zum Beispiel ein Konto „Geschenkkarten“ an, buchen Sie den Kartenwert als Einnahme und jede Einlösung als Ausgabe. Der Kontostand zeigt dann Ihr verbleibendes Gutscheingeld.
+- **Eigene Kategorien und Filter**, um Ausgaben nach Typ, Häufigkeit oder beteiligten Personen wiederzufinden.
+- **Gemeinsamer Haushalt:** Laden Sie Partner oder Mitbewohner ein, damit alle denselben Stand sehen, auch zwischen iPhone und Android.
+- **Plattformen:** iPhone, iPad, Mac und Android, synchronisiert über alle Geräte. Dazu Schutz per Face ID, Touch ID oder Code.
+- **Kosten und Datenschutz:** Monee ist zu 100 % kostenlos, ohne Abo, ohne In-App-Käufe, ohne Werbung und ohne Tracking, und Sie brauchen keine Registrierung. Ihre Daten können Sie jederzeit exportieren.
+
+## 20-Minuten-Aufräumen
+
+- Geldbörsen, Schubladen, Manteltaschen und Kinder-Rucksäcke durchsehen.
+- E-Mail-Ordner, Fotoalbum, Kundenkonten und Händler-Apps öffnen.
+- Für jedes Element online oder an der Kasse den Stand abfragen und eintragen.
+- Bald endende Fristen nach oben sortieren.
+- Die nächsten zwei Einlösungen planen, etwa „REWE 50 € beim nächsten Großeinkauf“.
+- Papier in den Umschlag, Digitales in den Ordner.
+
+## Wenn ein Guthaben nicht passt
+
+- Verschenken Sie es an jemanden, der dort einkauft. Gutscheine sind grundsätzlich übertragbar.
+- Ein Verkauf über Marktplätze ist mit Abschlag möglich. Prüfen Sie Gebühren und Sicherheit.
+- Fragen Sie beim Händler nach. Einen Anspruch auf Barauszahlung haben Sie allerdings nicht.
+
+## FAQ
+
+**Wie frage ich das Guthaben meiner dm-Geschenkkarte ab?**
+Online unter [dm.de/geschenkkarten](https://www.dm.de/services/services-im-markt/geschenkkarten) mit Kartennummer und 4-stelligem Code oder an jeder dm-Kasse. Das Restguthaben steht nach dem Einkauf auf dem Bon.
+
+**Wie frage ich das Guthaben einer REWE-Geschenkkarte ab?**
+Auf der Geschenkkartenseite von REWE mit Kartennummer und PIN oder an der Kasse. Karten ohne PIN lassen sich nur im Markt prüfen ([REWE](https://www.rewe.de/aktionen/geschenkkarten/)).
+
+**Kann ich die REWE-Geschenkkarte online einlösen?**
+Nein, sie gilt nur im Markt vor Ort ([GIGA](https://www.giga.de/tipp/rewe-geschenkkarte-guthaben-abfragen/)). Das REWE-Bonus-Guthaben können Sie dagegen auch im Onlineshop einlösen ([REWE](https://rewe.de/bonus/einloesen/)).
+
+**Laufen Geschenkkarten ab?**
+In Deutschland gelten gekaufte Gutscheine ohne eigene Frist drei Jahre ab Ende des Kaufjahres. Kürzere Fristen sind nur wirksam, wenn sie nicht zu knapp sind. Kostenlose Werbegutscheine darf der Händler frei befristen ([Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/gutscheine-als-geschenk-so-lange-sind-sie-gueltig-13861)).
+
+**Kann ich mehrere Karten bei einem Einkauf kombinieren?**
+Oft ja, aber nicht überall. Fragen Sie vorher an der Kasse. Lässt sich nur eine Karte nutzen, nehmen Sie zuerst die mit der kürzesten Frist.
+
+**Was, wenn ich den Stand einer angebrochenen Karte nicht kenne?**
+Fragen Sie ihn online oder an der Kasse ab und tragen Sie das Ergebnis mit Datum in Ihre Übersicht ein.
+
+## Zusammengefasst
+
+- Eine Übersicht mit Aussteller, Stand, Frist und Aufbewahrungsort führen.
+- Neue Karten sofort fotografieren, eintragen und das Guthaben einmal prüfen.
+- An der Kasse die Karte zuerst anwenden lassen und das Restguthaben auf den Bon drucken lassen.
+- Vor dem Onlinekauf klären, ob die Karte im Shop gilt.
+- Volle Kaufbeträge erfassen und eine Notiz „Geschenkkarte angewendet: X €“ ergänzen.
+- Bei Rückgaben die Erstattung auf die ursprüngliche Zahlungsart erbitten. Sonst das Store-Guthaben sauber eintragen.
+
+So nutzen Sie das Geld, das Sie schon haben, rechtzeitig für das, was Ihr Haushalt wirklich braucht.
+
+## Quellen
+
+- [dm.de – Geschenkkarten](https://www.dm.de/services/services-im-markt/geschenkkarten)
+- [dm.de – Zahlungsarten im Onlineshop](https://dm.de/services/onlineshop/zahlungsarten)
+- [dm.at – Die dm Geschenkkarte (Österreich)](https://www.dm.at/services/services-markt/geschenkkarte-1483594)
+- [REWE – Geschenkkarten](https://www.rewe.de/aktionen/geschenkkarten/)
+- [REWE – Bonus-Guthaben einlösen](https://rewe.de/bonus/einloesen/)
+- [REWE – Bonus-Coupons](https://rewe.de/bonus/bonus-coupons)
+- [GIGA – REWE-Geschenkkarte: Guthaben abfragen](https://www.giga.de/tipp/rewe-geschenkkarte-guthaben-abfragen/)
+- [Verbraucherzentrale – Gutscheine als Geschenk: So lange sind sie gültig](https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/gutscheine-als-geschenk-so-lange-sind-sie-gueltig-13861)
+- [Verbraucherzentrale Hamburg – Gutscheine unbegrenzt gültig?](https://www.vzhh.de/themen/einkauf-reise-freizeit/gutscheine/gutscheine-unbegrenzt-gueltig)
+- [t-online – Betrugsmasche bei Gutscheinkarten: Polizei warnt](https://www.t-online.de/digital/id_100433768/betrugsmasche-bei-gutscheinkarten-polizei-warnt.html)
+- [Monee](https://monee-app.com)

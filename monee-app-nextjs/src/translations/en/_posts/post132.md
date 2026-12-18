@@ -39,6 +39,8 @@ Sources consistently stress personalization, flexibility, and treating mistakes 
 The people who stick with a no‑buy challenge almost always start with a **specific, emotional “why”** and a clear financial target.  
 ([investopedia.com](https://www.investopedia.com/no-buy-challenge-11713225), [michaelryanmoney.com](https://michaelryanmoney.com/no-spend-challenge/))
 
+**Related:** [How to Use the 100 Envelope Challenge to Jump-Start Your Savings](https://monee-app.com/blog/how-to-use-the-100-envelope-challenge-to-jump-start-your-savings/)
+
 Examples of goals described across sources include:
 
 - Creating a small **emergency fund** as a buffer against unexpected bills.  

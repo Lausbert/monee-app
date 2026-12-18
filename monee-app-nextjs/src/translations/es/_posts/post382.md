@@ -2,6 +2,8 @@
 title: "Qué decir si un amigo propone un plan caro"
 excerpt: "Guiones claros para responder con calma cuando un amigo sugiere un plan costoso, sin sentir culpa ni poner en riesgo la amistad."
 keywords: "cómo decir que no a un plan caro, qué decir a un amigo, guion dinero amigos, planes caros, hablar de dinero, límites financieros"
+seoTitle: "Plan caro con un amigo: qué decirle sin quedar mal"
+metaDescription: "Frases amables para responder cuando un amigo propone un plan caro: cuida tu presupuesto sin justificarte y sin poner en riesgo la amistad."
 ---
 Puedes cuidar tu dinero sin quedar mal con nadie, y la frase correcta puede hacer que una conversación incómoda dure solo diez segundos. Cuando un amigo propone una cena, escapada, regalo grupal o salida que se sale de tu presupuesto, es normal sentir presión. No quieres parecer tacaño, no quieres explicar demasiado y no quieres que la amistad se vuelva rara. Respira: no necesitas justificar toda tu vida financiera. Solo necesitas una respuesta clara, amable y practicable.
 

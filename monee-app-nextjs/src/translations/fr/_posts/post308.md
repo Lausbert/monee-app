@@ -9,6 +9,8 @@ Sur le papier, la réponse semble évidente. Un café acheté à l’extérieur,
 
 Du coup, j’ai fait le mini-calcul que j’aurais aimé faire plus tôt. Une machine à café simple peut coûter entre 30 € et 80 € pour un modèle basique. Ensuite, il faut ajouter le café, parfois les filtres, parfois le lait si tu aimes les cappuccinos improvisés. Si je prépare mon café chez moi, je m’en sors facilement à moins de 0,50 € la tasse, parfois beaucoup moins. Donc oui, en théorie, la machine peut être rentable assez vite.
 
+**À lire aussi :** [Faut-il acheter une machine à pain ? Le coût par pain](https://monee-app.com/fr/blog/faut-il-acheter-une-machine-a-pain-le-cout-par-pain/)
+
 Mais il y a un détail important que j’ignorais au début : économiser en théorie ne veut rien dire si, en pratique, tu continues à acheter des cafés dehors. C’est un peu le piège. Tu achètes la machine avec de bonnes intentions, puis tu réalises que tu es souvent pressée, que tu oublies d’acheter du café, ou que tu préfères quand même prendre un latte en chemin “parce que bon, aujourd’hui j’en ai besoin”.
 
 C’est pour ça que je pense que la bonne question à se poser est : quel problème tu essaies de résoudre ?

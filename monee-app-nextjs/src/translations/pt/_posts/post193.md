@@ -2,6 +2,8 @@
 title: "Parcelamento no supermercado: um teste de segurança em 3 regras"
 excerpt: "Parcelar a feira pode parecer um respiro, mas pode virar rotina cara. Use este teste simples de 3 regras para decidir em 2 minutos — com versões prontas para você, casal, estudante e conversas difíceis."
 keywords: "parcelamento, supermercado, cartão de crédito, fatura, rotativo, juros, orçamento, compras do mês, decisão financeira, educação financeira, BNPL, crédito"
+seoTitle: "Parcelar mercado no cartão de crédito: 3 regras"
+metaDescription: "Vale parcelar a compra do mercado no cartão de crédito? Veja 3 regras para saber quando é seguro e como evitar cair no rotativo."
 ---
 ## Resposta rápida (para dias cansados)
 
