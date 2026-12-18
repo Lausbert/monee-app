@@ -1,5 +1,5 @@
 **Last Updated**\
-16\. February 2026
+February 16, 2026
 
 # Privacy Notice pursuant to Art. 13 GDPR
 
@@ -16,7 +16,7 @@ Email: info@monee-app.com
 ### Legal Basis for the Processing of Personal Data
 
 In accordance with Art. 13 GDPR, we inform you of the legal bases of our data processing activities. Unless the legal basis is specifically mentioned in this privacy notice, the following applies:
-The legal basis for obtaining consent is Art. 6(1)(a) in conjunction with Art. 7 GDPR. The legal basis for processing to fulfill our services and carry out contractual measures, as well as to respond to inquiries, is Art. 6(1)(b) GDPR. The legal basis for processing to fulfill our legal obligations is Art. 6(1)(c) GDPR. If the processing of your data is necessary to protect a legitimate interest of our company or a third party, and the interests, fundamental rights, and freedoms of the data subject do not override the former interest, Art. 6(1)(f) GDPR serves as the legal basis for processing. In the event that vital interests of the data subject or another natural person require the processing of personal data, Art. 6(1)(d) GDPR serves as the legal basis.
+The legal basis for obtaining consent is Art. 6(1)(a) in conjunction with Art. 7 GDPR. The legal basis for processing to provide our services and carry out contractual measures, as well as to respond to inquiries, is Art. 6(1)(b) GDPR. The legal basis for processing to fulfill our legal obligations is Art. 6(1)(c) GDPR. If the processing of your data is necessary to protect a legitimate interest of our company or a third party, and the interests, fundamental rights, and freedoms of the data subject do not override the former interest, Art. 6(1)(f) GDPR serves as the legal basis for processing. In the event that vital interests of the data subject or another natural person require the processing of personal data, Art. 6(1)(d) GDPR serves as the legal basis.
 
 ### Data Deletion and Storage Duration
 
@@ -51,10 +51,10 @@ If you believe that the processing of your personal data violates the GDPR, you 
 If your data is processed automatically on the basis of consent or the performance of a contract, you have the right to receive this data in a structured, commonly used, and machine-readable format. You also have the right to request the transfer and provision of the data to another controller, insofar as this is technically feasible.
 
 ### Right to Access, Rectification, and Erasure:
-You have the right to obtain information about your processed personal data regarding the purpose of the data processing, the categories, the recipients, and the duration of storage. If you have questions about this topic or any other questions regarding personal data, you are of course welcome to contact us using the contact details provided in the imprint.
+You have the right to obtain information about your processed personal data regarding the purpose of the data processing, the categories, the recipients, and the duration of storage. If you have questions about this topic or any other questions regarding personal data, you may contact us using the contact details provided in the imprint.
 
 ### Right to Restriction of Processing:
-You may assert the restriction of the processing of your personal data at any time. To do so, you must meet one of the following conditions:
+You may request a restriction on the processing of your personal data at any time. To do so, you must meet one of the following conditions:
 
 - You contest the accuracy of the personal data. For the duration of the verification of accuracy, you have the right to request restriction of processing.
 - If processing is unlawful, you may request restriction of the use of the data instead of erasure.
@@ -73,10 +73,10 @@ USA
 When you visit our website, we automatically collect and store information in so-called server log files. Your browser automatically transmits this information to our server or to the server of our hosting provider.
 This includes:
 
-- IP address of the visitor's device
+- IP address of the visitor’s device
 - Device used
 - Hostname of the accessing computer
-- Visitor's operating system
+- Visitor’s operating system
 - Browser type and version
 - Name of the file accessed
 - Time of the server request
@@ -101,26 +101,26 @@ The legal basis for this processing is our legitimate interest in displaying pro
 ### Product Hunt
 We use the Product Hunt service on our website. The provider of the service is Product Hunt, Inc., 90 Gold St, FLR 3, San Francisco, CA 94133, USA.
 The use of this service may result in data transfer to a third country (USA).
-Further information can be found in the provider's privacy policy at the following URL: https://www.producthunt.com/legal#privacy.
+Further information can be found in the provider’s privacy policy at the following URL: https://www.producthunt.com/legal#privacy.
 
 ### Content Delivery Network (CDN)
 We use a Content Delivery Network (CDN) to optimize the performance and availability of our website. For this purpose, the service provider that provides this network processes your IP address and the information about when you visited our website. All further information on data processing by this service provider can be found in their privacy notice.
 We base this processing on a legitimate interest (Art. 6(1)(f) GDPR).
 Our legitimate interest in using a Content Delivery Network is to be able to present our website as quickly, securely, and reliably as possible.
 
-### CloudFlare
-We use the CloudFlare service on our website. The provider of the service is Cloudflare Germany GmbH, Rosental 7, 80331 München, Germany.
+### Cloudflare
+We use the Cloudflare service on our website. The provider of the service is Cloudflare Germany GmbH, Rosental 7, 80331 München, Germany.
 The use of this service may result in data transfer to a third country (USA). The provider is certified under the EU-U.S. Data Privacy Framework and therefore offers an adequate level of data protection.
-Further information can be found in the provider's privacy policy at the following URL: https://www.cloudflare.com/privacypolicy/.
+Further information can be found in the provider’s privacy policy at the following URL: https://www.cloudflare.com/privacypolicy/.
 
 ### Newsletter Tools
-As part of our marketing, we offer you the option to subscribe to our newsletter via our website. To order the newsletter, you go through a registration process during which we verify that you are the owner of the specified email address and that you agree to receive our newsletter. The data remains with us or with the newsletter service we have commissioned for the duration of your voluntary subscription until you unsubscribe from the newsletter. If you unsubscribe from the newsletter, you will be removed from the distribution list. This list is not merged with other data. Unsubscribing from the newsletter does not, however, lead to the deletion of data stored for other purposes (e.g., customer accounts).
+As part of our marketing, we offer you the option to subscribe to our newsletter via our website. To subscribe to the newsletter, you go through a registration process during which we verify that you are the owner of the specified email address and that you agree to receive our newsletter. The data remains with us or with the newsletter service we have commissioned for the duration of your voluntary subscription until you unsubscribe from the newsletter. If you unsubscribe from the newsletter, you will be removed from the distribution list. This list is not merged with other data. Unsubscribing from the newsletter does not, however, lead to the deletion of data stored for other purposes (e.g., customer accounts).
 Processing only occurs if you consent to this data processing (via our consent banner on the website). The legal basis for this processing is consent (Art. 6(1)(a) GDPR). Without your consent, the data processing described above will not take place. If you withdraw your consent (e.g., via the consent banner or other options provided on this website), we will cease this data processing. The lawfulness of the processing carried out until the withdrawal remains unaffected.
 
-### Mailerlite
-We use the Mailerlite service on our website. The provider of the service is MailerLite Limited, Ground Floor, 71 Lower Baggot Street, Dublin 2, D02 P593, Ireland.
+### MailerLite
+We use the MailerLite service on our website. The provider of the service is MailerLite Limited, Ground Floor, 71 Lower Baggot Street, Dublin 2, D02 P593, Ireland.
 The use of this service may result in data transfer to a third country (USA). The provider is certified under the EU-U.S. Data Privacy Framework and therefore offers an adequate level of data protection.
-Further information can be found in the provider's privacy policy at the following URL: https://www.mailerlite.com/legal/privacy-policy.
+Further information can be found in the provider’s privacy policy at the following URL: https://www.mailerlite.com/legal/privacy-policy.
 
 ### Email Contact
 We have provided an email address on our website in accordance with legal requirements. The data transmitted via this channel is automatically stored by us in order to process the corresponding inquiries or to contact the inquiring person. This data will not be shared with third parties without your consent.
@@ -129,11 +129,11 @@ If you contact us via our email address for pre-contractual or contractual purpo
 ## Processing of Personal Data in the App (iOS/Android)
 
 ### Provision of the App
-When using the app, we process technical information that is necessary to provide the app and keep it functional. This may include: device information, app version, time of use, IP address if applicable, and technically necessary identifiers.
+When you use the app, we process technical information that is necessary to provide the app and keep it functional. This may include: device information, app version, time of use, IP address if applicable, and technically necessary identifiers.
 The legal basis is Art. 6(1)(b) GDPR (contract/usage relationship), insofar as the processing is necessary for the use of the app; otherwise Art. 6(1)(f) GDPR (legitimate interest in security, stability, and error correction).
 
 ### Firebase Authentication
-When registering and using the app, it is possible to sign in as a guest or via "Sign in with Apple" (iOS) or "Sign in with Google" (Android). Depending on the login method chosen, a technical user identifier (e.g., Firebase UID) and, if applicable, an email address are processed (for Apple, this may also be a forwarding address provided by Apple, such as "Hide my email").
+When registering and using the app, it is possible to sign in as a guest or via “Sign in with Apple” (iOS) or “Sign in with Google” (Android). Depending on the login method chosen, a technical user identifier (e.g., Firebase UID) and, if applicable, an email address are processed (for Apple, this may also be a forwarding address provided by Apple, such as “Hide My Email”).
 
 The data is processed in particular for the following purposes:
 
@@ -147,12 +147,12 @@ The data is processed by Firebase (Google Cloud EMEA Limited, Gordon House, Barr
 
 Authentication data is generally stored until the account is deleted and is then deleted with a time delay as part of technical routines.
 
-The provision is necessary for the use of the app's features. Without authentication, the app cannot be used or can only be used to a limited extent.
+The provision is necessary for the use of the app’s features. Without authentication, the app cannot be used or can only be used to a limited extent.
 
 ### Firebase Realtime Database
-When using the app, the content you enter is stored in the Firebase Realtime Database. This includes in particular:
+When you use the app, the content you enter is stored in the Firebase Realtime Database. This includes in particular:
 
-- Amounts, status "settled/unsettled", date, categories, intervals for recurring transactions,
+- Amounts, status “settled/unsettled,” date, categories, intervals for recurring transactions,
 - Descriptions (free text field),
 - Person (usually a nickname; a real name may also be entered),
 - Account names, account currency, time zone.
@@ -214,6 +214,6 @@ The data is processed by Brevo (Sendinblue SAS, 17 rue de Salneuve, 75017 Paris,
 ### RevenueCat (Payment Service Provider)
 We integrate the payment service RevenueCat in our app. The provider of this service is RevenueCat.com, 631-633 Taraval St #101, San Francisco, United States.
 
-When you make a purchase from us, your payment data (e.g., name, payment amount, account details, credit card number) is transmitted to RevenueCat and processed by them for the purpose of payment processing. The respective terms and conditions and privacy policies of RevenueCat apply to this processing. Details can be found in RevenueCat's privacy policy at the following link: https://www.revenuecat.com/privacy/.
+When you make a purchase from us, your payment data (e.g., name, payment amount, account details, credit card number) is transmitted to RevenueCat and processed by them for the purpose of payment processing. The respective terms and conditions and privacy policies of RevenueCat apply to this processing. Details can be found in RevenueCat’s privacy policy at the following link: https://www.revenuecat.com/privacy/.
 
 The use is based on Art. 6(1)(b) GDPR (contract processing) and in the interest of a smooth, convenient, and secure payment process (Art. 6(1)(f) GDPR). The data transfer to the USA is based on the Standard Contractual Clauses of the EU Commission. Details can be found here: https://www.revenuecat.com/dpa/.

@@ -1,4 +1,4 @@
-# Mentions Légales
+# Mentions légales
 
 Stephan Lerner  
 Oldesloer Weg 9  
@@ -6,8 +6,8 @@ Oldesloer Weg 9
 
 #### Contact
 
-e-mail: info@monee-app.com
+E-mail : info@monee-app.com
 
-#### Taxe sur la Valeur Ajoutée
+#### Taxe sur la valeur ajoutée
 
-Le numéro d'identification de Taxe sur la Valeur Ajoutée (TVA) est : DE 356 998 319
+Numéro d’identification à la TVA : DE 356 998 319

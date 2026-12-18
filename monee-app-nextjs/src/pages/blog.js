@@ -2,7 +2,6 @@ import { useRouter } from 'next/router';
 import Link from 'next/link';
 import Image from 'next/image';
 import Head from 'next/head';
-import Header from '@/components/Header';
 import { getAllBlogPosts } from '@/lib/blog';
 import { getTranslations } from '@/lib/i18n';
 import siteConfig from '@/lib/siteConfig';
@@ -121,7 +120,7 @@ export default function BlogPage({ posts, allTranslations }) {
                 name: translatedAppName,
                 url: siteRootUrl,
             },
-            image: resolveToAbsoluteUrl(siteConfig.cover_image || siteConfig.app_icon || '/assets/appicon.webp'),
+            image: resolveToAbsoluteUrl(siteConfig.app_icon || '/assets/appicon.webp'),
         };
 
         if (postsArray.length > 0) {
@@ -218,32 +217,6 @@ export default function BlogPage({ posts, allTranslations }) {
                 <link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/" />
                 <link rel="alternate" hreflang="x-default" href="https://monee-app.com/blog/" />
 
-                {/* Override base.scss styles for blog read more button */}
-                <style dangerouslySetInnerHTML={{
-                    __html: `
-                        .blog-read-more,
-                        .blog-read-more:link,
-                        .blog-read-more:hover,
-                        .blog-read-more:visited,
-                        .blog-read-more:active,
-                        .blog-read-more:focus {
-                            color: #ffffff !important;
-                            text-decoration: none !important;
-                            background-color: #14b8a6 !important;
-                            border: 2px solid transparent !important;
-                            box-sizing: border-box !important;
-                        }
-                        .blog-read-more:hover {
-                            background-color: #0d9488 !important;
-                            color: #ffffff !important;
-                        }
-                        .blog-read-more span,
-                        .blog-read-more svg {
-                            color: #ffffff !important;
-                        }
-                    `
-                }} />
-
                 {/* Structured Data */}
                 <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: generateStructuredData() }} />
             </Head>
@@ -251,7 +224,6 @@ export default function BlogPage({ posts, allTranslations }) {
             {/* Full-width colored header section with navigation */}
             <div className="blog-listing-header-section-fullwidth">
                 <div className="container subPageContainer">
-                    <Header translations={allTranslations} />
                     <div className="blog-container">
                         <div className="blog-header">
                             <h1>{title}</h1>
@@ -271,17 +243,17 @@ export default function BlogPage({ posts, allTranslations }) {
                                     {latestPosts.map((post) => (
                                         <article
                                             key={post.slug}
-                                            className="blog-card flex flex-col h-full">
-                                        <div className="blog-card-content flex flex-col h-full flex-1">
+                                            className="blog-card">
+                                        <div className="blog-card-content">
                                             {/* Author and Date - moved to top with bigger image */}
-                                            <div className="blog-card-header flex-shrink-0">
+                                            <div className="blog-card-header">
                                                 <div className="blog-card-author">
                                                     <Image
                                                         src={post.meta.authorImage || '/assets/Stephan_Lerner.jpg'}
                                                         alt={post.meta.author ? `Author ${post.meta.author}` : 'Author'}
                                                         width={56}
                                                         height={56}
-                                                        className="blog-card-author-avatar rounded-full object-cover object-top border-2 border-teal-400/20"
+                                                        className="blog-card-author-avatar"
                                                     />
                                                     <div className="blog-card-author-info">
                                                         {post.meta.author && (
@@ -300,7 +272,7 @@ export default function BlogPage({ posts, allTranslations }) {
                                             </div>
 
                                             {/* Title with more spacing */}
-                                            <div className="blog-card-title-section flex-shrink-0">
+                                            <div className="blog-card-title-section">
                                                 <h2 className="blog-card-title">
                                                     <Link href={`/blog/${post.slug}`} prefetch={false}>
                                                         {post.meta.title}
@@ -310,7 +282,7 @@ export default function BlogPage({ posts, allTranslations }) {
 
                                             {/* Excerpt */}
                                             {post.meta.excerpt && (
-                                                <div className="blog-card-excerpt-section flex-grow flex flex-col">
+                                                <div className="blog-card-excerpt-section">
                                                     <p className="blog-card-excerpt">
                                                         {post.meta.excerpt}
                                                     </p>
@@ -318,23 +290,13 @@ export default function BlogPage({ posts, allTranslations }) {
                                             )}
 
                                             {/* Read More Link */}
-                                            <div className="blog-card-footer flex-shrink-0 mt-auto pt-4">
+                                            <div className="blog-card-footer">
                                                 <Link
                                                     href={`/blog/${post.slug}`}
                                                     prefetch={false}
-                                                    className="blog-read-more bg-teal-500 hover:bg-teal-600 text-white no-underline inline-flex items-center justify-center px-8 py-4 rounded-full font-bold text-lg min-w-[160px] gap-3 transition-all duration-300 ease-out shadow-lg shadow-teal-500/30 hover:shadow-xl hover:shadow-teal-500/40 uppercase tracking-wide border-2 border-transparent hover:-translate-y-0.5 hover:scale-105"
-                                                    aria-label={`Read more about ${post.meta.title}`}
-                                                    style={{
-                                                        color: '#ffffff',
-                                                        backgroundColor: '#14b8a6',
-                                                        textDecoration: 'none',
-                                                        alignItems: 'center',
-                                                        display: 'inline-flex'
-                                                    }}>
-                                                    <span style={{ 
-                                                        color: '#ffffff',
-                                                        lineHeight: '1.2'
-                                                    }}>{readMore}</span>
+                                                    className="blog-read-more"
+                                                    aria-label={`${readMore} · ${post.meta.title}`}>
+                                                    {readMore}
                                                 </Link>
                                             </div>
                                         </div>
@@ -384,8 +346,11 @@ export async function getStaticProps({ locale }) {
     // Get translations
     const translations = await getTranslations(locale || 'en');
     const allTranslations = {
+        titles: translations.titles,
         blog: translations?.blog || {},
         global: {
+            features_label: translations.global.features_label,
+            newsletter: translations.global.newsletter,
             app_name: translations?.global?.app_name || siteConfig.app_name,
         },
     };

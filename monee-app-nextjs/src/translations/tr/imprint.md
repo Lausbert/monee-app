@@ -6,7 +6,7 @@ Oldesloer Weg 9
 
 #### İletişim
 
-e-posta: info@monee-app.com
+E-posta: info@monee-app.com
 
 #### Katma Değer Vergisi
 

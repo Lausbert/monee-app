@@ -1,3 +1,4 @@
+import { Camera, Mail } from 'lucide-react';
 import Link from 'next/link';
 import siteConfig from '@/lib/siteConfig';
 import useTranslations from '@/hooks/useTranslations';
@@ -9,18 +10,6 @@ const Footer = () => {
 
   // Fallback for footer_links if not present in siteConfig or not an array
   const footerNavigationLinks = Array.isArray(siteConfig.footer_links) ? siteConfig.footer_links : [];
-  const awardTitle = t('global.award.title');
-  const awardShortTitle = t('global.award.short_title');
-  const awardLink = t('global.award.link');
-  const awardLabel =
-    awardShortTitle && awardShortTitle !== 'global.award.short_title'
-      ? awardShortTitle
-      : awardTitle;
-  const showAward =
-    awardLabel &&
-    awardLink &&
-    awardLabel !== 'global.award.title' &&
-    awardLink !== 'global.award.link';
   const showMadeBy = Boolean(siteConfig.your_name);
 
   return (
@@ -40,55 +29,18 @@ const Footer = () => {
       )}
 
       <div className="footerIcons">
-        {siteConfig.facebook_username && (
-          <a href={`https://facebook.com/${siteConfig.facebook_username}`} target="_blank" rel="noopener noreferrer" aria-label="Facebook">
-            <span className="fa-stack fa-1x">
-              <i className="socialIconBack fas fa-circle fa-stack-2x"></i>
-              <i className="socialIconTop fab fa-facebook fa-stack-1x"></i>
-            </span>
-          </a>
-        )}
-        {siteConfig.twitter_username && (
-          <a href={`https://twitter.com/${siteConfig.twitter_username}`} target="_blank" rel="noopener noreferrer" aria-label="Twitter">
-            <span className="fa-stack fa-1x">
-              <i className="socialIconBack fas fa-circle fa-stack-2x"></i>
-              <i className="socialIconTop fab fa-twitter fa-stack-1x"></i>
-            </span>
-          </a>
-        )}
         {siteConfig.instagram_username && (
           <a href={`https://www.instagram.com/${siteConfig.instagram_username}/`} target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-            <span className="fa-stack fa-1x">
-              <i className="socialIconBack fas fa-circle fa-stack-2x"></i>
-              <i className="socialIconTop fab fa-instagram fa-stack-1x"></i>
-            </span>
-          </a>
-        )}
-        {siteConfig.github_username && (
-          <a href={`https://github.com/${siteConfig.github_username}`} target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-            <span className="fa-stack fa-1x">
-              <i className="socialIconBack fas fa-circle fa-stack-2x"></i>
-              <i className="socialIconTop fab fa-github fa-stack-1x"></i>
-            </span>
-          </a>
-        )}
-        {siteConfig.product_hunt_link && (
-          <a href={siteConfig.product_hunt_link} target="_blank" rel="noopener noreferrer" aria-label="Product Hunt">
-            <span className="fa-stack fa-1x">
-              <i className="socialIconBack fas fa-circle fa-stack-2x"></i>
-              <i className="socialIconTop fab fa-product-hunt fa-stack-1x"></i>
-            </span>
+            <Camera size={21} />
           </a>
         )}
         {siteConfig.email_address && (
           <a href={`mailto:${siteConfig.email_address}`} aria-label="Email">
-            <span className="fa-stack fa-1x">
-              <i className="socialIconBack fas fa-circle fa-stack-2x"></i>
-              <i className="socialIconTop fas fa-envelope fa-stack-1x"></i>
-            </span>
+            <Mail size={21} />
           </a>
         )}
-      </div>      <div className="footerLinks">
+      </div>
+      <div className="footerLinks">
         {footerNavigationLinks.map((link) => {
           // Use translation for title, fallback to link.title
           let title = link.title; // Default fallback
@@ -109,7 +61,7 @@ const Footer = () => {
             return null;
           }
 
-          const url = link.url.startsWith('/') ? `/${locale !== 'en' ? locale + '/' : ''}${link.url.substring(1)}` : link.url;
+          const url = link.url;
 
           return (
             <Link

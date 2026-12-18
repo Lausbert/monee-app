@@ -6,8 +6,8 @@ Oldesloer Weg 9
 
 #### Contact
 
-e-mail: info@monee-app.com
+Email: info@monee-app.com
 
 #### Value Added Tax
 
-The Value Added Tax (VAT) identification number is: DE 356 998 319
+VAT identification number: DE 356 998 319

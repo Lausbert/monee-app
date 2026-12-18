@@ -1,4 +1,6 @@
 import "@/styles/globals.scss";
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
 import { TranslationsProvider } from "@/context/TranslationsContext";
 import { useEffect, useRef } from "react";
 import { useRouter } from "next/router";
@@ -11,7 +13,7 @@ import { useRouter } from "next/router";
 
 export default function App({ Component, pageProps }) {
   // Extract translations from pageProps
-  const { globalTranslations = {}, ...restPageProps } = pageProps;
+  const { globalTranslations = pageProps.allTranslations ?? pageProps.translations, ...restPageProps } = pageProps;
   const router = useRouter();
   const leaveSentRef = useRef(false);
 
@@ -102,7 +104,9 @@ export default function App({ Component, pageProps }) {
   return (
     // --- POSTHOG DISABLED: wrap with <PostHogProvider client={posthog}> to re-enable ---
     <TranslationsProvider translations={globalTranslations}>
+      {globalTranslations?.global && <Header translations={globalTranslations} />}
       <Component {...restPageProps} />
+      {globalTranslations?.global && <Footer />}
     </TranslationsProvider>
     // --- END POSTHOG DISABLED ---
   );
