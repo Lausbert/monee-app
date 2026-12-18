@@ -1586,6 +1586,63 @@ footer {
   // Remove the 3-column layout for desktop - max 2 columns
 }
 
+// Small "write for us" hint on the blog listing and below each post
+.guest-post-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.4rem;
+  margin-top: 3rem;
+  padding: 1.6rem 2rem;
+  background: rgba(variables.$accent-color, 0.06);
+  border: 1px dashed rgba(variables.$accent-color, 0.45);
+  border-radius: 14px;
+  text-align: left;
+
+  &--listing {
+    margin-top: 4rem;
+  }
+}
+
+.guest-post-note-icon {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3.6rem;
+  height: 3.6rem;
+  border-radius: 50%;
+  background: rgba(variables.$accent-color, 0.15);
+  color: variables.$accent-color;
+  font-size: 1.5rem;
+}
+
+.guest-post-note-title {
+  margin: 0 0 0.4rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: variables.$feature-title-color;
+}
+
+.guest-post-note-body {
+  margin: 0;
+  font-size: 1.4rem;
+  line-height: 1.55;
+  color: variables.$feature-text-color;
+}
+
+.guest-post-note-link {
+  font-weight: 600;
+  color: variables.$accent-color;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  word-break: break-word;
+
+  &:hover,
+  &:focus-visible {
+    color: color.adjust(variables.$accent-color, $lightness: -12%);
+  }
+}
+
 .older-posts-section {
   margin-top: 4rem;
   padding: 2.5rem 2rem;

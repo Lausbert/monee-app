@@ -3,6 +3,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import Head from 'next/head';
 import Header from '@/components/Header';
+import GuestPostNote, { guestPostContactPoint } from '@/components/GuestPostNote';
 import { getAllBlogPosts } from '@/lib/blog';
 import { getTranslations } from '@/lib/i18n';
 import siteConfig from '@/lib/siteConfig';
@@ -110,7 +111,8 @@ export default function BlogPage({ posts, allTranslations }) {
             description: blogDescription,
             url: blogUrl,
             inLanguage: languageCode,
-            publisher,
+            // Only the blog-level publisher carries the contact point; the per-post copies stay lean.
+            publisher: omitUndefined({ ...publisher, contactPoint: guestPostContactPoint(blogTranslations) }),
             mainEntityOfPage: {
                 "@type": "WebPage",
                 "@id": blogUrl,
@@ -341,6 +343,7 @@ export default function BlogPage({ posts, allTranslations }) {
                                     </article>
                                 ))}
                                 </section>
+                                <GuestPostNote blogTranslations={blogTranslations} className="guest-post-note--listing" />
                                 {olderPosts.length > 0 && (
                                     <section className="older-posts-section" aria-label={olderPostsHeading}>
                                         <h2 className="older-posts-heading">{olderPostsHeading}</h2>

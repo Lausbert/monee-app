@@ -8,6 +8,7 @@ const siteConfig = {  site_url: "https://monee-app.com",
   your_link: "https://www.linkedin.com/in/stephan-lerner-301ba091/",
   your_city: "Hamburg",
   email_address: "info@monee-app.com",
+  guest_post_email: "info@fishingseo.dev", // Guest-post / sponsored-post inquiries (handled by FishingSEO)
   facebook_username: "",
   instagram_username: "steph_the_builder",
   twitter_username: "",

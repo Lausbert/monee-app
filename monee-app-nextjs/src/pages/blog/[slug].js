@@ -4,6 +4,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import Header from '@/components/Header';
 import AppStoreButton from '@/components/AppStoreButton';
+import GuestPostNote, { guestPostContactPoint } from '@/components/GuestPostNote';
 import { getBlogPostBySlug, getAllBlogPosts, markdownToHtml, getRelatedPosts } from '@/lib/blog';
 import { getTranslations } from '@/lib/i18n';
 import siteConfig from '@/lib/siteConfig';
@@ -15,8 +16,11 @@ export default function BlogPost({ post, content, allTranslations, commonTransla
 
   const blogTranslations = allTranslations?.blog || {};
   const translatedAppName = allTranslations?.global?.app_name || siteConfig.app_name;
-  const title = post.meta.title;
-  const description = post.meta.excerpt;
+  // Optional search-snippet fields written by BlogSEO; fall back to the H1 title and excerpt.
+  // A seoTitle is budgeted for the short brand ("Monee"), not the long app name.
+  const title = post.meta.seoTitle || post.meta.title;
+  const titleBrand = post.meta.seoTitle ? translatedAppName.split(' - ')[0] : translatedAppName;
+  const description = post.meta.metaDescription || post.meta.excerpt;
   // Ensure absolute URLs for JSON-LD and meta tags
   const toAbsoluteUrl = (url) => {
     if (!url) return undefined;
@@ -47,7 +51,7 @@ export default function BlogPost({ post, content, allTranslations, commonTransla
   return (
     <>
       <Head>
-        <title>{`${title} | ${translatedAppName}`}</title>
+        <title>{`${title} | ${titleBrand}`}</title>
         <meta name="description" content={description} />
         <link rel="shortcut icon" href="/assets/appicon.webp" />
         {/* Essential meta tags for the browser tab */}
@@ -69,7 +73,7 @@ export default function BlogPost({ post, content, allTranslations, commonTransla
         ))}
         {/* Open Graph for social media */}
         <meta property="og:type" content="article" />
-        <meta property="og:title" content={`${title} | ${translatedAppName}`} />
+        <meta property="og:title" content={`${title} | ${titleBrand}`} />
         <meta property="og:description" content={description} />
         <meta property="og:image" content={shareImage} />
         <meta property="og:image:secure_url" content={shareImage} />
@@ -89,7 +93,7 @@ export default function BlogPost({ post, content, allTranslations, commonTransla
         )}
         {/* Twitter Card */}
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content={`${title} | ${translatedAppName}`} />
+        <meta name="twitter:title" content={`${title} | ${titleBrand}`} />
         <meta name="twitter:description" content={description} />
         <meta name="twitter:image" content={shareImage} />
         <meta name="twitter:image:alt" content={post.meta.title} />
@@ -155,6 +159,7 @@ export default function BlogPost({ post, content, allTranslations, commonTransla
                   "@type": "ImageObject",
                   url: toAbsoluteUrl(siteConfig.app_icon),
                 },
+                ...(siteConfig.guest_post_email && { contactPoint: guestPostContactPoint(blogTranslations) }),
               },
               datePublished: new Date(post.meta.date).toISOString(),
               ...(post.meta.modified && { dateModified: new Date(post.meta.modified).toISOString() }),
@@ -329,6 +334,7 @@ export default function BlogPost({ post, content, allTranslations, commonTransla
                     </div>
                   </aside>
                 )}
+                <GuestPostNote blogTranslations={blogTranslations} />
                 {/* Related Posts Section */}
                 {relatedPosts && relatedPosts.length > 0 && (
                   <aside className="blog-single-related-posts">
