@@ -112,9 +112,10 @@
 }
 @media (max-width: 768px) {
   .hero-inner { display: flex; flex-direction: column; gap: 36px; }
-  .app-info { padding: 0; text-align: center; }
+  .app-info { width: min(100%, 540px); padding: 0; text-align: center; }
+  .app-info .downloadButtonsContainer { justify-content: center; }
   .app-name { font-size: .9rem; margin-bottom: 7px; }
-  .app-info h1 { text-wrap: balance; font-size: clamp(2.2rem, 8.8vw, 3rem); max-width: 540px; margin-bottom: 23px; }
+  .app-info h1 { text-wrap: balance; font-size: clamp(2.2rem, 8.8vw, 3rem); margin-bottom: 23px; }
   .ratings { margin-top: 16px; font-size: .8rem; }
   .ratings strong { justify-content: center; margin: 0; }
   .devices { width: min(93%, 440px); }
