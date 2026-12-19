@@ -72,7 +72,17 @@
   blockquote { margin: 1.5em 0; padding: 1em 1.3em; background: var(--wash); border-left: 3px solid var(--primary); }
   blockquote > :last-child { margin-bottom: 0; }
   pre, table { display: block; overflow: auto; }
-  table { border-collapse: collapse; font-size: .94rem; }
+  table {
+    border-collapse: collapse;
+    font-size: .94rem;
+    overflow-wrap: normal;
+    // The local layers cover each scroll shadow when its edge is in view.
+    background:
+      linear-gradient(to right, var(--paper) 30%, transparent) left center / 40px 100% no-repeat local,
+      linear-gradient(to left, var(--paper) 30%, transparent) right center / 40px 100% no-repeat local,
+      radial-gradient(farthest-side at 0 50%, rgb(24 38 41 / .22), transparent) left center / 14px 100% no-repeat scroll,
+      radial-gradient(farthest-side at 100% 50%, rgb(24 38 41 / .22), transparent) right center / 14px 100% no-repeat scroll;
+  }
   th, td { padding: 10px 14px; border: 1px solid var(--line); }
   th { background: var(--wash); }
   hr { margin-block: 2em; border: none; border-top: 1px solid var(--line); }
@@ -88,7 +98,17 @@
 .related-post-title { font-size: 1.2rem; }
 .related-post-cta { color: var(--link); font-weight: 600; }
 @media (max-width: 600px) {
-  .markdown-body { font-size: 1rem; }
+  .markdown-body {
+    font-size: 1rem;
+    table { line-height: 1.45; }
+    th, td { padding: 9px 8px; vertical-align: top; }
+    th:not([align]) { text-align: left; }
+    // Give text columns room in wide tables while keeping aligned amounts compact.
+    tr:has(> th:nth-child(4)) {
+      > th:first-child { min-width: 108px; }
+      > th:not(:first-child):not([align]) { min-width: clamp(150px, 47vw, 200px); }
+    }
+  }
   .author-bio-content { flex-direction: column; }
   .blog-header, .blog-single-header-section { padding-bottom: 30px; }
 }
