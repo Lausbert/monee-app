@@ -17,7 +17,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/blog/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/"/>
@@ -75,7 +75,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/de/blog/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -133,7 +133,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/fr/blog/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -191,7 +191,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/es/blog/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -249,7 +249,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/pt/blog/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -307,7 +307,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/it/blog/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -365,7 +365,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/ru/blog/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -423,7 +423,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/hi/blog/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -6812,6 +6812,19 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-tenere-traccia-dei-debiti-tra-amici-senza-imbarazzi/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-uchityvat-dolgi-druzey-bez-nelovkih-napominaniy/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-track-ious-between-friends-without-awkward-reminders/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/blog/should-a-roommates-partner-chip-in-a-fair-split-test/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/soll-der-partner-vom-mitbewohner-mitzahlen-fairness-test/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/le-partenaire-du-coloc-doit-il-payer-le-test-equitable/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/debe-pagar-la-pareja-de-tu-companero-de-piso-test-justo/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/parceiro-do-colega-de-casa-deve-pagar-um-teste-justo/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/il-partner-del-coinquilino-deve-contribuire-alle-spese/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/dolzhen-li-partnyor-soseda-skidyvatsya-chestnyy-test/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/should-a-roommates-partner-chip-in-a-fair-split-test/"/>
   </url>
   <url>
     <loc>https://monee-app.com/blog/how-to-plan-for-annual-bills-and-renewals-without-surprises/</loc>
@@ -13683,6 +13696,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-track-ious-between-friends-without-awkward-reminders/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/de/blog/soll-der-partner-vom-mitbewohner-mitzahlen-fairness-test/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/should-a-roommates-partner-chip-in-a-fair-split-test/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/le-partenaire-du-coloc-doit-il-payer-le-test-equitable/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/debe-pagar-la-pareja-de-tu-companero-de-piso-test-justo/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/parceiro-do-colega-de-casa-deve-pagar-um-teste-justo/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/il-partner-del-coinquilino-deve-contribuire-alle-spese/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/dolzhen-li-partnyor-soseda-skidyvatsya-chestnyy-test/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/should-a-roommates-partner-chip-in-a-fair-split-test/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/de/blog/so-planen-sie-jahrliche-rechnungen-und-verlangerungen-ohne-uberraschungen/</loc>
     <lastmod>2025-10-05</lastmod>
     <changefreq>monthly</changefreq>
@@ -20543,6 +20569,19 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-tenere-traccia-dei-debiti-tra-amici-senza-imbarazzi/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-uchityvat-dolgi-druzey-bez-nelovkih-napominaniy/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-track-ious-between-friends-without-awkward-reminders/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/fr/blog/le-partenaire-du-coloc-doit-il-payer-le-test-equitable/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/should-a-roommates-partner-chip-in-a-fair-split-test/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/soll-der-partner-vom-mitbewohner-mitzahlen-fairness-test/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/debe-pagar-la-pareja-de-tu-companero-de-piso-test-justo/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/parceiro-do-colega-de-casa-deve-pagar-um-teste-justo/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/il-partner-del-coinquilino-deve-contribuire-alle-spese/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/dolzhen-li-partnyor-soseda-skidyvatsya-chestnyy-test/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/should-a-roommates-partner-chip-in-a-fair-split-test/"/>
   </url>
   <url>
     <loc>https://monee-app.com/fr/blog/comment-planifier-les-factures-annuelles-et-les-renouvellements-sans-mauvaises-surprises/</loc>
@@ -27407,6 +27446,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-track-ious-between-friends-without-awkward-reminders/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/es/blog/debe-pagar-la-pareja-de-tu-companero-de-piso-test-justo/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/should-a-roommates-partner-chip-in-a-fair-split-test/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/soll-der-partner-vom-mitbewohner-mitzahlen-fairness-test/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/le-partenaire-du-coloc-doit-il-payer-le-test-equitable/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/parceiro-do-colega-de-casa-deve-pagar-um-teste-justo/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/il-partner-del-coinquilino-deve-contribuire-alle-spese/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/dolzhen-li-partnyor-soseda-skidyvatsya-chestnyy-test/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/should-a-roommates-partner-chip-in-a-fair-split-test/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/es/blog/como-planificar-facturas-y-renovaciones-anuales-sin-sorpresas/</loc>
     <lastmod>2025-10-05</lastmod>
     <changefreq>monthly</changefreq>
@@ -34267,6 +34319,19 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-tenere-traccia-dei-debiti-tra-amici-senza-imbarazzi/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-uchityvat-dolgi-druzey-bez-nelovkih-napominaniy/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-track-ious-between-friends-without-awkward-reminders/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/pt/blog/parceiro-do-colega-de-casa-deve-pagar-um-teste-justo/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/should-a-roommates-partner-chip-in-a-fair-split-test/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/soll-der-partner-vom-mitbewohner-mitzahlen-fairness-test/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/le-partenaire-du-coloc-doit-il-payer-le-test-equitable/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/debe-pagar-la-pareja-de-tu-companero-de-piso-test-justo/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/il-partner-del-coinquilino-deve-contribuire-alle-spese/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/dolzhen-li-partnyor-soseda-skidyvatsya-chestnyy-test/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/should-a-roommates-partner-chip-in-a-fair-split-test/"/>
   </url>
   <url>
     <loc>https://monee-app.com/pt/blog/como-planejar-contas-e-renovacoes-anuais-sem-surpresas/</loc>
@@ -41131,6 +41196,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-track-ious-between-friends-without-awkward-reminders/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/it/blog/il-partner-del-coinquilino-deve-contribuire-alle-spese/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/should-a-roommates-partner-chip-in-a-fair-split-test/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/soll-der-partner-vom-mitbewohner-mitzahlen-fairness-test/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/le-partenaire-du-coloc-doit-il-payer-le-test-equitable/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/debe-pagar-la-pareja-de-tu-companero-de-piso-test-justo/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/parceiro-do-colega-de-casa-deve-pagar-um-teste-justo/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/dolzhen-li-partnyor-soseda-skidyvatsya-chestnyy-test/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/should-a-roommates-partner-chip-in-a-fair-split-test/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/it/blog/come-pianificare-bollette-e-rinnovi-annuali-senza-sorprese/</loc>
     <lastmod>2025-10-05</lastmod>
     <changefreq>monthly</changefreq>
@@ -47993,6 +48071,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-track-ious-between-friends-without-awkward-reminders/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/ru/blog/dolzhen-li-partnyor-soseda-skidyvatsya-chestnyy-test/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/should-a-roommates-partner-chip-in-a-fair-split-test/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/soll-der-partner-vom-mitbewohner-mitzahlen-fairness-test/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/le-partenaire-du-coloc-doit-il-payer-le-test-equitable/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/debe-pagar-la-pareja-de-tu-companero-de-piso-test-justo/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/parceiro-do-colega-de-casa-deve-pagar-um-teste-justo/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/il-partner-del-coinquilino-deve-contribuire-alle-spese/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/should-a-roommates-partner-chip-in-a-fair-split-test/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/ru/blog/kak-planirovat-ezhegodnye-scheta-i-prodleniya-bez-syurprizov/</loc>
     <lastmod>2025-10-05</lastmod>
     <changefreq>monthly</changefreq>
@@ -54842,6 +54933,19 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/como-controlar-dividas-entre-amigos-sem-cobrancas-chatas/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-tenere-traccia-dei-debiti-tra-amici-senza-imbarazzi/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-uchityvat-dolgi-druzey-bez-nelovkih-napominaniy/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/hi/blog/should-a-roommates-partner-chip-in-a-fair-split-test/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/should-a-roommates-partner-chip-in-a-fair-split-test/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/soll-der-partner-vom-mitbewohner-mitzahlen-fairness-test/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/le-partenaire-du-coloc-doit-il-payer-le-test-equitable/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/debe-pagar-la-pareja-de-tu-companero-de-piso-test-justo/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/parceiro-do-colega-de-casa-deve-pagar-um-teste-justo/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/il-partner-del-coinquilino-deve-contribuire-alle-spese/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/dolzhen-li-partnyor-soseda-skidyvatsya-chestnyy-test/"/>
   </url>
   <url>
     <loc>https://monee-app.com/hi/blog/how-to-plan-for-annual-bills-and-renewals-without-surprises/</loc>
