@@ -2,8 +2,8 @@
 title: "Wie viel sollte man für ein Wichtelgeschenk ausgeben?"
 excerpt: "Für ein Wichtelgeschenk sind 10 bis 25 Euro üblich. Hier steht, welcher Betrag im Büro, unter Freunden und in der Familie passt und wie Sie unter der Grenze bleiben, ohne geizig zu wirken."
 keywords: "Wichtelgeschenk Budget, Wichteln wie viel ausgeben, Wichteln Preisgrenze, Wichtelgeschenk Büro, Secret Santa Budget, Wichteln Kollegen, Schrottwichteln, Weihnachtsgeschenke sparen"
-seoTitle: "Wichtelgeschenk Budget: Wie viel ist angemessen?"
-metaDescription: "Wie viel kostet ein Wichtelgeschenk? Meist 10 bis 25 Euro. So finden Sie das passende Budget für Büro, Freunde und Familie und halten es entspannt ein."
+seoTitle: "Wichtelgeschenk: Wie viel Euro sind üblich?"
+metaDescription: "Für ein Wichtelgeschenk sind 10 bis 25 Euro üblich: im Büro oft 10 bis 15, unter Freunden und in der Familie 20 bis 30, beim Schrottwichteln bis 5 Euro."
 ---
 Sie haben einen Zettel aus der Lostrommel gezogen. Darauf steht ein Name, und Ihnen fällt ein, dass Sie mit dieser Kollegin bisher nur über den kaputten Drucker gesprochen haben. Gleich danach kommt die eigentliche Frage: Wie viel gibt man dafür eigentlich aus?
 

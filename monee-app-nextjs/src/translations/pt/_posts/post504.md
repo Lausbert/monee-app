@@ -2,8 +2,8 @@
 title: "Posso mudar a data de pagamento do financiamento? 4 passos"
 excerpt: "Algumas administradoras de financiamento imobiliário mudam a data de vencimento e muitas não. Veja como conferir seu contrato, fazer as perguntas certas e alinhar a parcela com o dia do salário."
 keywords: "mudar data de pagamento do financiamento, data de vencimento do financiamento imobiliário, período de tolerância do financiamento, multa por atraso no financiamento, data do débito automático, administradora do financiamento, alinhar contas com o dia do salário"
-seoTitle: "Mudar data de pagamento do financiamento: 4 passos"
-metaDescription: "Dá para mudar a data de pagamento do financiamento? Depende da administradora. Veja 4 passos para checar o contrato e alinhar a parcela ao salário."
+seoTitle: "Financiamento nos EUA: como mudar a data de pagamento"
+metaDescription: "Quer mudar a data de pagamento do financiamento imobiliário nos EUA? Algumas administradoras aceitam. Veja 4 passos e o que fazer se a sua não permitir."
 ---
 Talvez. Depende da administradora do seu financiamento imobiliário. Algumas mudam a data de vencimento quando você pede. Outras não alteram a data que consta nos documentos do empréstimo. Mesmo que não seja possível mudar a data oficial de vencimento, muitas vezes você ainda pode escolher quando o pagamento sai da sua conta, desde que seja dentro do período de tolerância.
 

@@ -2,8 +2,8 @@
 title: "How Much Should You Spend on an Anniversary Gift?"
 excerpt: "Most anniversary gifts fall between $50 and $300. Milestone years can justify more. This guide shows how to choose a number that fits your budget and still feels personal."
 keywords: "anniversary gift budget, how much to spend on anniversary gift, anniversary gift cost, milestone anniversary gifts, gift budgeting for couples, cheap anniversary gift ideas, anniversary spending"
-seoTitle: "How Much to Spend on an Anniversary Gift"
-metaDescription: "Most people spend $50 to $300 on an anniversary gift. See budget ranges by year and relationship stage, and learn how to pick a number you won't regret."
+seoTitle: "Average Cost of Anniversary Gifts: What to Spend"
+metaDescription: "The average cost of anniversary gifts isn't well tracked, but $50 to $300 is sensible for most couples. See when to spend less and when to go higher."
 ---
 The date is on the calendar. You open a few browser tabs: a watch, a weekend getaway, a framed print of the place you met. You have a vague feeling the gift should "say something," and you have no idea what that something should cost.
 

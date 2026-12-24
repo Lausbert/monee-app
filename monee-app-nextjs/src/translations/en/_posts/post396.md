@@ -2,6 +2,8 @@
 title: "What Should You Do With Money Left at Month-End?"
 excerpt: "Money left at month-end does not need a perfect plan. Give it one gentle job: leave it as a cushion that makes next month feel safer."
 keywords: "money left at month-end, leftover money, monthly budget, financial cushion, money anxiety, expense tracking"
+seoTitle: "Money Left Over Each Month? Do This One Simple Thing"
+metaDescription: "Not sure what to do with money left over each month? Let it become a cushion for next month. See why a small buffer helps the next few weeks feel less tight."
 ---
 Seeing money left at the end of the month can bring a surprising kind of pressure. You might feel like you need to save it perfectly, spend it wisely, or make some big financial decision before it disappears.
 

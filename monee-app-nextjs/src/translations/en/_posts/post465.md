@@ -2,8 +2,8 @@
 title: "Should You Buy a Slow Cooker? A Cost-per-Meal Test"
 excerpt: "Is a slow cooker worth it? We run the numbers on electricity, upfront price, and a hypothetical batch of chili to show what a slow-cooked meal really costs per serving."
 keywords: "slow cooker cost per meal, is a slow cooker worth it, slow cooker electricity cost, slow cooker vs oven, budget meal prep, cheap batch cooking, crock pot savings"
-seoTitle: "Is a Slow Cooker Worth It? Cost per Meal Breakdown"
-metaDescription: "Is a slow cooker worth it? An 8-hour cook costs about 22 cents in electricity in the US. See the full cost per meal and when the purchase pays off."
+seoTitle: "Is a Slow Cooker Worth It? Yes, If You Use It Weekly"
+metaDescription: "A slow cooker is usually worth it if you use it about once a week. See what a $40 model costs to buy and run, and how the cost per meal works out."
 ---
 Here's the short answer: **a slow cooker is usually worth buying if you'll use it about once a week.** It's cheap to run, and it costs less to buy than many people expect. What really saves you money is what it lets you cook: big batches made from low-cost ingredients.
 
