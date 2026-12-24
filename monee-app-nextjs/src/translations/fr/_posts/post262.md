@@ -1,121 +1,146 @@
 ---
 title: "Combien d’argent liquide garder à la maison ?"
-excerpt: "Garder du cash chez soi peut dépanner en cas de panne bancaire, mais cela expose aussi au vol et à la tentation. Voici une méthode simple pour décider du bon montant."
-keywords: "argent liquide à la maison, combien de cash garder, épargne de précaution, sécurité domicile, panne bancaire, retrait espèces, budget familial, risques vol espèces"
+excerpt: "Comptez environ 70 à 100 € par personne pour tenir 72 heures sans carte ni distributeur. Voici comment adapter ce montant à votre foyer, ce que dit la loi française et où ranger vos billets."
+keywords: "argent liquide à la maison, combien d’argent liquide garder chez soi, cash chez soi, réserve d’espèces, kit d’urgence 72 heures, panne bancaire, vol d’espèces assurance"
+seoTitle: "Combien d’argent liquide garder chez soi ? (2026)"
+metaDescription: "Combien d’argent liquide garder chez soi ? Comptez 70 à 100 € par personne pour 72 heures, soit 280 à 400 € à quatre, en petites coupures."
+modified: "2026-12-24"
 ---
-Un jour, votre carte ne passe plus, les distributeurs sont en panne, et votre téléphone n’a plus de batterie… et là, vous réalisez que « tout dématérialisé » a un angle mort. Garder un peu d’argent liquide à la maison, ce n’est pas parano : c’est de la gestion de risque. La vraie question, c’est combien — sans tomber dans l’excès, ni se raconter des histoires rassurantes.
+**Gardez environ 70 à 100 € par personne, de quoi payer l’essentiel pendant 72 heures.** Cela représente 140 à 200 € pour un couple et 280 à 400 € pour un foyer de quatre. Vous pouvez viser une semaine de dépenses essentielles si vous avez un endroit sûr. Au-delà, le risque de vol ou de perte augmente plus vite que l’utilité.
 
-## Verdict rapide
+Ce repère n’est pas une obligation. Il vient des autorités néerlandaises, autrichiennes et finlandaises, [citées dans une étude publiée par la BCE en 2025](https://www.ecb.europa.eu/press/economic-bulletin/articles/2025/html/ecb.ebart202506_02~1a773e2ca3.en.html). En France, la loi [ne fixe aucun plafond](https://www.moneyvox.fr/votre-argent/actualites/103502/quel-montant-maximal-argent-liquide-pouvez-vous-garder-chez-vous) à l’argent liquide gardé chez soi.
 
-Garder du cash à la maison : **Okay** si c’est une réserve d’urgence raisonnable, **Risky** si ça devient une “caisse parallèle” importante ou mal sécurisée. L’objectif n’est pas d’être “prêt à tout”, mais de couvrir les imprévus plausibles.
+## Quel montant selon votre foyer ?
 
-**Pour vous si…**
-- vous voulez pouvoir payer l’essentiel pendant une panne (réseau, banque, carte) ;
-- vous avez parfois besoin d’espèces (petits commerçants, dépannage, enfants, babysitting) ;
-- vous cherchez une petite réserve “immédiatement accessible”.
+| Foyer | Réserve pour environ 72 heures |
+|---|---|
+| 1 personne | 70 à 100 € |
+| 2 personnes | 140 à 200 € |
+| 3 personnes | 210 à 300 € |
+| 4 personnes | 280 à 400 € |
 
-**Pas pour vous si…**
-- vous vivez en colocation instable, ou avec beaucoup de passages ;
-- vous avez tendance à puiser dans le cash “juste pour un petit truc” ;
-- vous n’avez pas un minimum de sécurité à la maison (ou une cache crédible).
+*Calcul : 70 à 100 € multipliés par le nombre de personnes.*
 
-## Ce qu’on ne vous dit pas : le cash n’est pas “gratuit”
+Avec de jeunes enfants, vous pouvez viser moins. Le repère néerlandais est d’environ [70 € par adulte et 30 € par enfant](https://www.dnb.nl/algemeen-nieuws/persbericht-2025/advies-mob-bereid-je-voor-op-drie-dagen-uitval-pinnen/), soit 200 € pour un couple avec deux enfants. Il couvre le strict nécessaire : eau, nourriture, médicaments et transport.
 
-Le marketing implicite autour du liquide, c’est l’idée de contrôle total. Mais le cash à la maison a des coûts cachés :
+À titre de comparaison, près d’un Français sur deux garde des espèces chez lui, pour une réserve moyenne de [168 €, selon une enquête de la Monnaie de Paris](https://lesinguliersete.fr/le-liquide-ce-refuge-que-les-francais-ne-sont-pas-prets-a-lacher/) publiée en novembre 2026.
 
-- **Risque de vol** : c’est le point numéro un. Et le pire, c’est que vous ne vous en rendez parfois compte que tard.
-- **Risque domestique** : incendie, dégât des eaux, perte, oubli… le billet ne se sauvegarde pas tout seul.
-- **Risque de “fuite”** : le cash est le moyen le plus facile à dépenser sans trace. C’est pratique, mais ça peut saboter un budget.
-- **Coût d’opportunité** : de grosses sommes qui dorment en billets ne servent à rien d’autre qu’à… dormir.
+## Ce que recommandent les autorités
 
-Donc oui, gardez du liquide, mais avec une logique : **urgence courte durée**, pas “épargne sous le matelas”.
+- **France :** l’argent liquide figure dans le [kit d’urgence 72 heures](https://www.ecologie.gouv.fr/dossiers/comprendre-risques-naturels-sen-proteger/preparer-son-kit-durgence-72-h), sans montant indiqué.
+- **Belgique :** le Centre de crise national conseille [de quoi tenir environ 72 heures](https://lalibre.be/economie/digital/2026/12/21/cyberattaques-la-banque-centrale-europeenne-adresse-un-message-aux-citoyens-OUEA2BZ6UBBWZGSSCOQ4MJAYII), sans conserver de sommes importantes.
+- **Suisse :** l’Office fédéral pour l’approvisionnement économique du pays préconise [une réserve minimale en petites coupures](https://www.ge.ch/document/provisions-secours-approvisionnement-economique-du-pays).
+- **Autriche :** le repère va [jusqu’à 100 € par membre du foyer](https://www.oesterreich.gv.at/themen/notfaelle_unfaelle_und_kriminalitaet/katastrophenfaelle/1/Seite.29500329.html), ou environ deux fois les courses de la semaine.
 
-## La règle simple : couvrir 3 niveaux d’urgence
+Le sujet est revenu dans l’actualité en décembre 2026. Anneli Tuominen, membre du conseil de surveillance de la BCE, a conseillé d’avoir assez de liquide pour payer en cas d’urgence, [sans citer de montant](https://lalibre.be/economie/digital/2026/12/21/cyberattaques-la-banque-centrale-europeenne-adresse-un-message-aux-citoyens-OUEA2BZ6UBBWZGSSCOQ4MJAYII). Les incidents informatiques déclarés par les banques sont passés de 45 à 90 en un an. Selon elle, les clients doivent s’attendre à des retards et à des pannes, pas à la disparition de leur argent.
 
-Au lieu d’un chiffre magique valable pour tout le monde, pensez en **3 niveaux**. Additionnez ce que vous voulez couvrir, et vous obtenez votre montant.
+Le risque est concret : lors de la panne d’électricité du 28 avril 2025 en Espagne et au Portugal, les dépenses par carte en magasin ont chuté [d’environ 41 à 42 % dans les zones touchées](https://www.ecb.europa.eu/press/economic-bulletin/articles/2025/html/ecb.ebart202506_02~1a773e2ca3.en.html). Les retraits aux distributeurs y ont aussi plongé. Mieux vaut donc avoir retiré ses billets avant.
 
-### Niveau 1 — 48 heures “panne totale”
-Objectif : manger, se déplacer, gérer un imprévu immédiat.
+## Calculer votre montant en 3 niveaux
 
-Posez-vous ces questions :
-- De quoi avez-vous besoin si la carte et les virements ne fonctionnent pas pendant deux jours ?
-- Quelles dépenses ne peuvent pas attendre (transport, pharmacie, dépannage) ?
+### Niveau 1 : 72 heures sans carte ni distributeur
 
-En pratique, c’est souvent un montant “petit mais suffisant” : **quelques courses + un déplacement + une marge**.
+C’est la base pour presque tous les foyers. Additionnez les courses simples, un déplacement, la pharmacie et une petite marge. Les 70 à 100 € par personne servent de point de départ.
 
-### Niveau 2 — 1 semaine “galère réaliste”
-Objectif : tenir si l’accès à vos moyens de paiement est perturbé plus longtemps (panne, blocage temporaire, incident).
+### Niveau 2 : une semaine d’essentiel
 
-Pensez à :
-- alimentation et produits de base,
-- transports,
-- petit dépannage (serrurier, réparation simple),
-- imprévus pour enfants/animaux.
+Ce niveau est utile si vous vivez loin des commerces, avez des enfants ou dépendez d’un seul moyen de paiement. Il ne s’agit pas de vivre normalement, seulement d’assurer l’indispensable.
 
-Ce niveau est celui où beaucoup de gens surestiment : ce n’est pas “vivre normalement”, c’est **assurer l’essentiel**.
+**Exemple hypothétique, pour une personne :** 80 € de courses, 30 € de transport, 20 € de pharmacie et 30 € de marge, soit 160 € pour la semaine.
 
-### Niveau 3 — “sortie de secours” personnelle
-Objectif : un plan B si vous devez agir vite (déplacement d’urgence, nuit à l’hôtel, retour imprévu).
+### Niveau 3 : votre « sortie de secours »
 
-C’est votre coussin “mobilité”. Pas besoin d’être énorme : c’est une **option**, pas une fortune.
+Ajoutez un montant seulement si un besoin précis le justifie, comme un trajet urgent ou une nuit d’hôtel. Un besoin vague n’est pas une raison de stocker davantage.
 
-## Donc, combien garder concrètement ?
+**En résumé :**
 
-Si vous voulez un cadre clair sans entrer dans les prix (qui changent), utilisez cette approche :
+- **Suffisant :** niveau 1.
+- **Confort prudent :** une semaine d’essentiel, si le rangement est sûr.
+- **Risqué :** plusieurs semaines de dépenses en billets.
 
-- **Minimum raisonnable (Okay)** : couvrir le **niveau 1**.
-- **Confort prudent (Great)** : couvrir **niveau 1 + niveau 2**.
-- **Au-delà (Risky)** : si vous commencez à couvrir “plusieurs semaines” en cash, vous augmentez le risque plus vite que la sécurité.
+Gardez moins si votre logement voit beaucoup de passage, si vous n’avez aucun endroit sûr ou si vous piochez facilement dans la réserve. Pour le reste de votre argent disponible, voyez plutôt [combien garder sur votre compte courant](https://monee-app.com/fr/blog/combien-garder-sur-son-compte-courant-une-regle-simple-de-coussin/).
 
-Autrement dit : la plupart des foyers n’ont pas besoin d’un gros stock. Ils ont besoin d’un stock **bien calibré** et **bien géré**.
+## Quels billets choisir ?
 
-## Où le garder (sans vous piéger)
+Privilégiez les billets de 5, 10 et 20 €, avec quelques pièces. En France, c’est au client de faire l’appoint : un commerçant peut [refuser un billet s’il ne l’a pas fait](https://www.dalloz-actualite.fr/breve/refus-de-recevoir-un-billet-ayant-cours-legal-monnaie-s-il-vous-plait). Quelques grosses coupures seraient donc peu pratiques pendant une panne.
 
-Le cash à la maison, c’est une stratégie… uniquement si la sécurité suit. Quelques principes simples :
+Si vous payez surtout avec votre téléphone, gardez aussi une [carte bancaire physique](https://www.dnb.nl/algemeen-nieuws/persbericht-2025/advies-mob-bereid-je-voor-op-drie-dagen-uitval-pinnen/) à portée de main.
 
-- **Évitez les “cachettes de film”** : tiroir à chaussettes, boîte à bijoux, enveloppe dans un bureau. Ce sont les premiers endroits fouillés.
-- **Ne mettez pas tout au même endroit** : une petite partie facilement accessible, le reste plus discret.
-- **Gardez-le sec et propre** : sachet ou enveloppe protégée, loin de l’humidité.
-- **N’en parlez pas** : moins de personnes le savent, mieux c’est.
-- **Tenez un mini-inventaire** : pas besoin d’un tableau complexe, juste savoir combien vous avez et quand vous l’avez reconstitué.
+## Que dit la loi en France ?
 
-Et surtout : si vous vous dites “je n’ai aucun endroit sûr”, la meilleure décision est parfois de garder **moins** de cash, pas plus.
+**Vous pouvez garder la somme que vous voulez.** Le ministère des Finances dément l’existence du [seuil de 10 000 €](https://www.moneyvox.fr/votre-argent/actualites/103502/quel-montant-maximal-argent-liquide-pouvez-vous-garder-chez-vous) qui circule en ligne. En cas de contrôle, vous pouvez toutefois devoir expliquer l’origine d’une grosse somme. Sans justificatif, vous risquez un redressement fiscal et des pénalités.
 
-## Le piège numéro 1 : la “caisse invisible” qui ruine votre budget
+**Les paiements, eux, sont limités.** Un résident fiscal français peut payer un professionnel en espèces [jusqu’à 1 000 €](https://www.service-public.gouv.fr/particuliers/vosdroits/F10999). Entre particuliers, il n’y a pas de plafond, mais un écrit est nécessaire au-delà de 1 500 €.
 
-Beaucoup de gens perdent le fil non pas à cause du cash stocké, mais à cause du cash utilisé. Le liquide est excellent pour l’urgence, moins pour la routine, parce qu’il crée des dépenses “fantômes”.
+**Redéposer beaucoup de billets peut susciter des questions.** En France, [aucun montant fixe](https://selectra.info/finance/actualites/marche/especes-maison-depot-banque-origine-fonds) ne déclenche une demande de justificatif : la banque regarde surtout si le dépôt est inhabituel. Au-delà de 10 000 € de dépôts ou de retraits en espèces par mois civil, elle informe automatiquement Tracfin, sans que cela traduise un soupçon. Conservez vos relevés de retrait et vos actes de vente ou de donation.
 
-Si vous voulez rester lucide, une règle simple :
-- le cash à la maison = **réserve**, pas **source** de dépenses quotidiennes.
+## Vol, incendie : êtes-vous remboursé ?
 
-Si vous utilisez un suivi de dépenses (que ce soit une app, un tableur, ou un carnet), l’objectif n’est pas d’être parfait, mais de repérer les dérives. Les trackers aident surtout à voir les habitudes… mais ils ne remplacent pas une décision de base : **limiter les sorties de cash non planifiées**.
+Ne comptez pas dessus. En France, les espèces sont [rarement couvertes, avec des plafonds très limités](https://www.justice.fr/fiche/assurance-habitation-vol-conditions-prise-charge). La Matmut indique par exemple que [le vol d’argent liquide n’est pas indemnisé](https://www.matmut.fr/assurance/habitation/conseils/vol-argent-liquide-recours) en cas de cambriolage. Prouver que la somme se trouvait chez vous est également difficile.
 
-## Changer d’avis : est-ce facile de “sortir” du cash ?
+Vérifiez trois points dans votre contrat : les espèces sont-elles garanties, jusqu’à quel plafond et à quelles conditions de rangement ? En cas de vol, portez plainte et prévenez l’assureur rapidement, idéalement [sous deux jours ouvrés](https://www.justice.fr/fiche/assurance-habitation-vol-conditions-prise-charge).
 
-Oui, si vous avez pensé votre système comme modulable :
-- vous pouvez réduire votre réserve en retirant un niveau (par exemple garder seulement 48 h),
-- vous pouvez la reconstituer progressivement si vous vous rendez compte qu’elle est trop faible,
-- vous pouvez fixer une “ligne rouge” : au-dessus d’un certain seuil, vous ne stockez plus en billets.
+Pour des billets abîmés ou en partie brûlés, la Banque de France propose [une procédure de remboursement](https://www.banque-france.fr/billets/analyser-et-anticiper/chiffres-cles-sur-les-billets-et-les-pieces). Commencez par une demande en ligne et n’envoyez jamais les billets par la poste.
 
-Le bon montant, au final, c’est celui qui vous permet de dormir tranquille **sans** créer un nouveau risque. Si votre réserve vous rassure mais vous rend vulnérable (ou vous tente), elle est trop grande. Si elle ne couvre pas un imprévu simple, elle est trop petite.
+## Où ranger l’argent liquide chez soi ?
+
+- **Évitez les cachettes classiques.** Le matelas et les piles de linge sont [bien connus des cambrioleurs](https://www.rtbf.be/article/des-billets-planques-au-fond-d-un-tiroir-pourquoi-garder-jusqu-a-150-euros-en-liquide-chez-soi-11824084).
+- **Restez discret.** Seule une personne de confiance du foyer devrait connaître l’emplacement.
+- **Protégez les billets de l’humidité** avec une pochette étanche.
+- **Gardez la réserve accessible.** Vous devez pouvoir l’atteindre sans électricité.
+- **Notez le montant et la date** du dernier contrôle, sans écrire la cachette.
+
+Si vous n’avez aucun endroit sûr, réduisez la somme.
+
+## Éviter que la réserve ne disparaisse dans le quotidien
+
+Séparez deux usages :
+
+- **la réserve d’urgence**, que vous ne touchez pas en temps normal ;
+- **l’enveloppe courante**, destinée au marché, à la babysitter ou aux petits achats.
+
+Dans votre suivi, un retrait destiné à la réserve n’est pas une dépense : l’argent a seulement changé de place. Dans [Monee](https://monee-app.com/), vous pouvez créer un compte « Réserve maison » et y enregistrer le retrait comme un transfert. Vous ne notez une dépense que lorsque vous utilisez les billets.
+
+Pour l’enveloppe courante, voici comment [suivre vos dépenses en espèces quand vous oubliez de les noter](https://monee-app.com/fr/blog/suivre-ses-depenses-en-especes-quand-on-oublie-de-les-noter/). Si la méthode des enveloppes vous attire, vous pouvez aussi [essayer le cash stuffing sans garder tout votre argent à la maison](https://monee-app.com/fr/blog/comment-essayer-la-tendance-du-cash-stuffing-sans-garder-tout-votre-argent-a-la-maison/).
 
 ## FAQ
 
-### Est-ce dangereux de garder du cash chez soi ?
-**Okay** en petit montant bien caché, **Risky** si c’est une somme importante ou si votre logement est exposé (passages fréquents, sécurité faible). Le danger augmente vite avec le montant.
+### Peut-on garder 10 000 € en liquide chez soi ?
 
-### Et si j’ai besoin d’espèces régulièrement ?
-Dans ce cas, distinguez :
-- une **petite enveloppe “usage courant”** (que vous assumez dépenser),
-- une **réserve d’urgence** que vous touchez rarement.
+Oui, c’est légal en France si l’argent est d’origine licite. C’est en revanche déconseillé : la somme serait difficile à assurer, exposée au vol et vous pourriez devoir en justifier la provenance.
 
-Mélanger les deux, c’est la meilleure façon de voir la réserve fondre.
+### Est-ce dangereux d’avoir du cash chez soi ?
 
-### Combien de temps faut-il pouvoir tenir en cash ?
-Visez d’abord **48 h**, puis éventuellement **1 semaine d’essentiel** si cela vous rassure et si vous pouvez sécuriser correctement. Aller bien au-delà devient souvent plus risqué qu’utile.
+Une petite réserve discrète présente un risque limité. Le danger vient surtout des sommes que vous ne pourriez pas vous permettre de perdre.
 
-### Et si je pars en vacances ou que je m’absente ?
-Laissez le minimum. Une maison vide + du cash important, c’est une combinaison défavorable. La réserve est faite pour vos urgences, pas pour être stockée sans fin.
+### Faut-il retirer toutes ses économies par peur d’une panne ?
 
-### Comment éviter d’oublier que j’en ai ?
-Fixez une routine simple : vérification rapide tous les quelques mois, et reconstitution uniquement après usage réel. Le cash doit rester un outil de secours, pas un “deuxième compte” hors radar.
+Non. Une panne retarde l’accès à votre argent, elle ne le fait pas disparaître. En France, les dépôts sont en outre garantis [jusqu’à 100 000 € par personne et par banque](https://www.economie.gouv.fr/particuliers/garantie-bancaire-des-depots) en cas de faillite de l’établissement.
+
+### Que faire de la réserve pendant les vacances ?
+
+Laissez le moins possible dans un logement vide. L’UFC-Que Choisir conseille de [ne pas garder de grosses sommes à domicile](https://www.quechoisir.org/actualite-operation-tranquillite-vacances-l-inscription-au-dispositif-se-simplifie-n102120/) avant un départ. Vous pouvez en emporter une partie ou redéposer le surplus.
+
+### Comment constituer la réserve sans déséquilibrer son budget ?
+
+Avancez par étapes, par exemple 20 € par semaine. À ce rythme, vous atteignez 100 € en cinq semaines. Contrôlez ensuite le montant une ou deux fois par an et complétez-le après chaque utilisation.
+
+## Références
+
+- [BCE : Keep calm and carry cash, Bulletin économique 6/2025](https://www.ecb.europa.eu/press/economic-bulletin/articles/2025/html/ecb.ebart202506_02~1a773e2ca3.en.html)
+- [De Nederlandsche Bank : se préparer à trois jours sans paiement électronique](https://www.dnb.nl/algemeen-nieuws/persbericht-2025/advies-mob-bereid-je-voor-op-drie-dagen-uitval-pinnen/)
+- [oesterreich.gv.at : que faire en cas de blackout](https://www.oesterreich.gv.at/themen/notfaelle_unfaelle_und_kriminalitaet/katastrophenfaelle/1/Seite.29500329.html)
+- [Ministère de la Transition écologique : préparer son kit d’urgence 72 h](https://www.ecologie.gouv.fr/dossiers/comprendre-risques-naturels-sen-proteger/preparer-son-kit-durgence-72-h)
+- [La Libre : cyberattaques, le message de la BCE aux citoyens](https://lalibre.be/economie/digital/2026/12/21/cyberattaques-la-banque-centrale-europeenne-adresse-un-message-aux-citoyens-OUEA2BZ6UBBWZGSSCOQ4MJAYII)
+- [État de Genève : provisions de secours](https://www.ge.ch/document/provisions-secours-approvisionnement-economique-du-pays)
+- [Le Singulier avec AFP : enquête de la Monnaie de Paris](https://lesinguliersete.fr/le-liquide-ce-refuge-que-les-francais-ne-sont-pas-prets-a-lacher/)
+- [MoneyVox : quel montant maximal d’argent liquide garder chez vous](https://www.moneyvox.fr/votre-argent/actualites/103502/quel-montant-maximal-argent-liquide-pouvez-vous-garder-chez-vous)
+- [Service Public : paiement en espèces](https://www.service-public.gouv.fr/particuliers/vosdroits/F10999)
+- [Dalloz Actualité : refus d’un billet ayant cours légal](https://www.dalloz-actualite.fr/breve/refus-de-recevoir-un-billet-ayant-cours-legal-monnaie-s-il-vous-plait)
+- [Selectra : dépôt d’espèces et origine des fonds](https://selectra.info/finance/actualites/marche/especes-maison-depot-banque-origine-fonds)
+- [Justice.fr : assurance habitation et vol](https://www.justice.fr/fiche/assurance-habitation-vol-conditions-prise-charge)
+- [Matmut : vol d’argent liquide, quels recours](https://www.matmut.fr/assurance/habitation/conseils/vol-argent-liquide-recours)
+- [Banque de France : billets et pièces, questions pratiques](https://www.banque-france.fr/billets/analyser-et-anticiper/chiffres-cles-sur-les-billets-et-les-pieces)
+- [RTBF : pourquoi garder du liquide chez soi](https://www.rtbf.be/article/des-billets-planques-au-fond-d-un-tiroir-pourquoi-garder-jusqu-a-150-euros-en-liquide-chez-soi-11824084)
+- [Ministère de l’Économie : garantie bancaire des dépôts](https://www.economie.gouv.fr/particuliers/garantie-bancaire-des-depots)
+- [UFC-Que Choisir : opération tranquillité vacances](https://www.quechoisir.org/actualite-operation-tranquillite-vacances-l-inscription-au-dispositif-se-simplifie-n102120/)
