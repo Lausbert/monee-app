@@ -17,7 +17,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/blog/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/"/>
@@ -75,7 +75,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/de/blog/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -133,7 +133,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/fr/blog/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -191,7 +191,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/es/blog/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -249,7 +249,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/pt/blog/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -307,7 +307,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/it/blog/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -365,7 +365,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/ru/blog/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -423,7 +423,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/hi/blog/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -5964,7 +5964,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/blog/how-to-split-party-costs-fairly-when-co-hosting/</loc>
-    <lastmod>2026-10-21</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/partykosten-fair-aufteilen-als-co-gastgeber/"/>
@@ -6968,6 +6968,19 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/quanti-soldi-regalare-per-un-battesimo/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/skolko-deneg-darit-na-krestiny/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-much-money-should-you-give-for-a-baptism/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/blog/what-does-damage-protection-for-shipped-items-cover/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/was-deckt-der-schadensschutz-beim-paketversand-ab/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/protection-contre-les-dommages-que-couvre-t-elle/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/que-cubre-la-proteccion-contra-danos-en-los-envios/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/protecao-contra-danos-no-envio-o-que-ela-cobre/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/protezione-danni-sulle-spedizioni-cosa-copre/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/zaschita-posylki-ot-povrezhdeniy-chto-ona-pokryvaet/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/what-does-damage-protection-for-shipped-items-cover/"/>
   </url>
   <url>
     <loc>https://monee-app.com/blog/how-to-reconcile-cash-cards-and-transfers-without-double-counting/</loc>
@@ -9972,7 +9985,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/de/blog/reisekosten-fair-als-paar-aufteilen/</loc>
-    <lastmod>2026-03-08</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-split-travel-costs-fairly-as-a-couple/"/>
@@ -13980,6 +13993,19 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/quanti-soldi-regalare-per-un-battesimo/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/skolko-deneg-darit-na-krestiny/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-much-money-should-you-give-for-a-baptism/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/de/blog/was-deckt-der-schadensschutz-beim-paketversand-ab/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/what-does-damage-protection-for-shipped-items-cover/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/protection-contre-les-dommages-que-couvre-t-elle/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/que-cubre-la-proteccion-contra-danos-en-los-envios/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/protecao-contra-danos-no-envio-o-que-ela-cobre/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/protezione-danni-sulle-spedizioni-cosa-copre/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/zaschita-posylki-ot-povrezhdeniy-chto-ona-pokryvaet/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/what-does-damage-protection-for-shipped-items-cover/"/>
   </url>
   <url>
     <loc>https://monee-app.com/de/blog/wie-du-bargeld-karten-und-uberweisungen-ohne-doppelzahlung-abgleichst/</loc>
@@ -20987,6 +21013,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-much-money-should-you-give-for-a-baptism/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/fr/blog/protection-contre-les-dommages-que-couvre-t-elle/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/what-does-damage-protection-for-shipped-items-cover/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/was-deckt-der-schadensschutz-beim-paketversand-ab/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/que-cubre-la-proteccion-contra-danos-en-los-envios/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/protecao-contra-danos-no-envio-o-que-ela-cobre/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/protezione-danni-sulle-spedizioni-cosa-copre/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/zaschita-posylki-ot-povrezhdeniy-chto-ona-pokryvaet/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/what-does-damage-protection-for-shipped-items-cover/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/fr/blog/comment-rapprocher-especes-cartes-et-transferts-sans-double-comptabilisation/</loc>
     <lastmod>2025-10-06</lastmod>
     <changefreq>monthly</changefreq>
@@ -27990,6 +28029,19 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/quanti-soldi-regalare-per-un-battesimo/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/skolko-deneg-darit-na-krestiny/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-much-money-should-you-give-for-a-baptism/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/es/blog/que-cubre-la-proteccion-contra-danos-en-los-envios/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/what-does-damage-protection-for-shipped-items-cover/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/was-deckt-der-schadensschutz-beim-paketversand-ab/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/protection-contre-les-dommages-que-couvre-t-elle/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/protecao-contra-danos-no-envio-o-que-ela-cobre/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/protezione-danni-sulle-spedizioni-cosa-copre/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/zaschita-posylki-ot-povrezhdeniy-chto-ona-pokryvaet/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/what-does-damage-protection-for-shipped-items-cover/"/>
   </url>
   <url>
     <loc>https://monee-app.com/es/blog/como-conciliar-efectivo-tarjetas-y-transferencias-sin-doble-contabilizacion/</loc>
@@ -34997,6 +35049,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-much-money-should-you-give-for-a-baptism/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/pt/blog/protecao-contra-danos-no-envio-o-que-ela-cobre/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/what-does-damage-protection-for-shipped-items-cover/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/was-deckt-der-schadensschutz-beim-paketversand-ab/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/protection-contre-les-dommages-que-couvre-t-elle/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/que-cubre-la-proteccion-contra-danos-en-los-envios/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/protezione-danni-sulle-spedizioni-cosa-copre/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/zaschita-posylki-ot-povrezhdeniy-chto-ona-pokryvaet/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/what-does-damage-protection-for-shipped-items-cover/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/pt/blog/como-conciliar-dinheiro-cartoes-e-transferencias-sem-dupla-contagem/</loc>
     <lastmod>2025-10-06</lastmod>
     <changefreq>monthly</changefreq>
@@ -42000,6 +42065,19 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/quanto-dar-de-dinheiro-em-um-batizado/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/skolko-deneg-darit-na-krestiny/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-much-money-should-you-give-for-a-baptism/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/it/blog/protezione-danni-sulle-spedizioni-cosa-copre/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/what-does-damage-protection-for-shipped-items-cover/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/was-deckt-der-schadensschutz-beim-paketversand-ab/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/protection-contre-les-dommages-que-couvre-t-elle/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/que-cubre-la-proteccion-contra-danos-en-los-envios/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/protecao-contra-danos-no-envio-o-que-ela-cobre/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/zaschita-posylki-ot-povrezhdeniy-chto-ona-pokryvaet/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/what-does-damage-protection-for-shipped-items-cover/"/>
   </url>
   <url>
     <loc>https://monee-app.com/it/blog/come-riconciliare-contanti-carte-e-trasferimenti-senza-doppio-conteggio/</loc>
@@ -49007,6 +49085,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-much-money-should-you-give-for-a-baptism/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/ru/blog/zaschita-posylki-ot-povrezhdeniy-chto-ona-pokryvaet/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/what-does-damage-protection-for-shipped-items-cover/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/was-deckt-der-schadensschutz-beim-paketversand-ab/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/protection-contre-les-dommages-que-couvre-t-elle/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/que-cubre-la-proteccion-contra-danos-en-los-envios/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/protecao-contra-danos-no-envio-o-que-ela-cobre/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/protezione-danni-sulle-spedizioni-cosa-copre/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/what-does-damage-protection-for-shipped-items-cover/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/ru/blog/kak-sveryat-nalichnye-karty-i-perevody-bez-dvoynogo-uchyota/</loc>
     <lastmod>2025-10-06</lastmod>
     <changefreq>monthly</changefreq>
@@ -55999,6 +56090,19 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/quanto-dar-de-dinheiro-em-um-batizado/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/quanti-soldi-regalare-per-un-battesimo/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/skolko-deneg-darit-na-krestiny/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/hi/blog/what-does-damage-protection-for-shipped-items-cover/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/what-does-damage-protection-for-shipped-items-cover/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/was-deckt-der-schadensschutz-beim-paketversand-ab/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/protection-contre-les-dommages-que-couvre-t-elle/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/que-cubre-la-proteccion-contra-danos-en-los-envios/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/protecao-contra-danos-no-envio-o-que-ela-cobre/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/protezione-danni-sulle-spedizioni-cosa-copre/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/zaschita-posylki-ot-povrezhdeniy-chto-ona-pokryvaet/"/>
   </url>
   <url>
     <loc>https://monee-app.com/hi/blog/how-to-reconcile-cash-cards-and-transfers-without-double-counting/</loc>
