@@ -1,104 +1,152 @@
 ---
 title: "Quanto dare per un regalo di matrimonio?"
-excerpt: "Quanto regalare a un matrimonio dipende dal legame con gli sposi, dall'eventuale accompagnatore, dal viaggio e dal tuo budget. Ecco come orientarti, con le cifre tipiche di Stati Uniti (100-150 dollari a invitato), Regno Unito e Irlanda."
-keywords: "quanto dare per un regalo di matrimonio, quanto regalare a un matrimonio, busta matrimonio quanto mettere, regalo di nozze importo medio, galateo regalo di matrimonio, regalo matrimonio in contanti, regalo matrimonio all'estero, regalo matrimonio coppia"
-seoTitle: "Regalo di matrimonio: quanto dare a testa e in coppia"
-metaDescription: "Quanto dare per un regalo di matrimonio? Parti da budget e legame con gli sposi: negli USA la fascia comune è di 100-150 dollari a invitato."
+excerpt: "In Italia si danno in genere 100-150 euro a persona e circa 150-300 euro in coppia. Ecco le cifre per amici, parenti, colleghi e testimoni, con consigli su busta, bonifico e assenze."
+keywords: "quanto dare per un regalo di matrimonio, quanto regalare a un matrimonio, busta matrimonio quanto mettere, regalo matrimonio coppia, regalo matrimonio testimone, regalo matrimonio se non si partecipa, galateo regalo di nozze"
+seoTitle: "Quanto dare a un matrimonio? 100-150 € a persona"
+metaDescription: "Per un regalo di matrimonio in Italia si danno in genere 100-150 euro a persona e 150-300 in coppia. Ecco le cifre per amici, parenti e testimoni."
+modified: "2026-12-26"
 ---
-Quanto dare per un regalo di matrimonio? Meno se conosci appena gli sposi o se hai poco margine, di più se siete molto legati e puoi permettertelo. Come riferimento, negli Stati Uniti una fascia comune è **da 100 a 150 dollari a invitato**.
+Per un matrimonio in Italia con ricevimento tradizionale, l'ordine di grandezza è di **100-150 euro a persona**, e di circa **150-300 euro in coppia**. Testimoni e parenti stretti danno di solito di più. Se hai poco margine, puoi dare di meno.
 
-Quella fascia è un punto di riferimento, non una regola. L'Emily Post Institute, un'autorità statunitense in materia di galateo, afferma che [non esiste una cifra prestabilita](https://emilypost.com/advice/choosing-a-wedding-gift): valuta le tue finanze e quanto sei legato alla coppia.
+La cifra a persona coincide in due fonti: l'esperta di galateo Elisa Motterle, [intervistata dal Post nel luglio 2026](https://www.ilpost.it/2026/07/27/matrimonio-regalo-di-nozze/), e [Matrimonio.com](https://www.matrimonio.com/articoli/quanto-regalare-ad-un-matrimonio--c9799), che la indica per chi non ha un legame stretto con gli sposi. È un riferimento, non una regola.
 
-## Quanto regalare a un matrimonio in base al rapporto con gli sposi
+## Quanto regalare in base al legame con gli sposi
 
-Ecco come si distribuiscono le cifre negli Stati Uniti, secondo le [indicazioni di massima di Zola](https://www.zola.com/expert-advice/how-much-to-spend-on-a-wedding-gift):
+La tabella confronta due guide italiane del settore nozze, entrambe del 2026. Sono portali commerciali: leggi gli importi come consigli, non come statistiche.
 
-| Il tuo rapporto con gli sposi | Importo suggerito (Stati Uniti) |
-|---|---|
-| Collega, conoscente o parente lontano | 75-100 $ |
-| Amico o parente | 100-150 $ |
-| Amico stretto, familiare stretto, testimone o damigella | 150-200 $ o più |
+| Il tuo legame con gli sposi | Matrimonio.com, fascia consigliata | Nozze Semplici, da solo | Nozze Semplici, in coppia |
+|---|---|---|---|
+| Collega | 100-200 € | 80-120 € | 100-180 € |
+| Amico | 200-300 € | 100-200 € (amico stretto) | 150-300 € (amico stretto) |
+| Cugino | non indicato | 100-200 € | 150-300 € |
+| Zio o zia degli sposi | 200-300 €, fino a 500 € se il legame è molto stretto | 150-250 € | 200-400 € |
+| Fratello o sorella | non indicato | 250-500 € | 300-600 € |
+| Testimone | 300-500 € | non indicato | non indicato |
+| Genitore | da 500 € in su | non indicato | 500-2.000 € e oltre |
 
-Nel suo report del 2026, Zola indica per gli Stati Uniti un regalo medio di 130 dollari, mentre la guida di Fidelity parla di [circa 150 dollari](https://www.fidelity.com/learning-center/smart-money/how-much-to-give-at-a-wedding). Zola gestisce anche un servizio di liste nozze, quindi considera le sue cifre un'indicazione di ciò che è tipico, non un minimo.
+Fonti: [Matrimonio.com, aggiornato a maggio 2026](https://www.matrimonio.com/articoli/quanto-regalare-ad-un-matrimonio--c9799), e [Nozze Semplici, marzo 2026](https://www.nozzesemplici.it/blog/busta-matrimonio-quanto-mettere/).
 
-### E nel Regno Unito e in Irlanda?
+Per studenti e under 25, Nozze Semplici scende a 50-80 euro da soli e 80-120 euro in coppia.
 
-Le usanze variano da paese a paese, quindi convertire i dollari statunitensi non ti dirà che cosa è normale altrove.
+### Che cosa si aspettano gli sposi
 
-- **Regno Unito, persona cara:** in un sondaggio [pubblicato da YouGov nell'agosto 2026](https://yougov.com/en-gb/articles/55446-the-yougov-big-survey-on-weddings-how-should-guest-behave-at-a-wedding), la risposta mediana sulla cifra giusta era compresa tra 76 e 100 sterline.
-- **Regno Unito, persona meno vicina:** nello stesso sondaggio, la risposta mediana era compresa tra 26 e 50 sterline.
-- **Irlanda:** da un sondaggio del 2025 [riportato da The Irish Times](https://www.irishtimes.com/your-money/2026/02/06/how-much-should-you-gift-for-a-wedding) è emerso che chi partecipa da solo dà in genere da 100 a 150 euro, mentre le coppie danno di solito da 200 a 250 euro.
+Non abbiamo trovato una statistica affidabile su quanto gli invitati italiani mettano davvero nella busta. Esiste però un [sondaggio di Matrimonio.com del 2022](https://italiaveranews.it/2022/06/25/quanto-dare-a-un-matrimonio-come-invitato-te-lo-dice-una-calcolatrice/) sulle aspettative dei futuri sposi, con circa 1.400 risposte:
 
-Per un matrimonio in un altro paese o in un'altra cultura, chiedi a un parente o a un altro invitato che cosa si usa fare.
+- il 32,6% si aspettava 100-150 euro a invitato;
+- il 26,8% si aspettava 151-200 euro;
+- il 17,1% non indicava una cifra e lasciava scegliere l'invitato.
+
+### Al Sud si dà più che al Nord?
+
+Le fonti si contraddicono. Nozze Semplici stima per Sud e Isole importi superiori del 20-30% rispetto al Nord. [Money.it](https://www.money.it/quanti-soldi-regalare-matrimonio-istruzioni-non-fare-brutta-figura) segnala invece al Nord cifre fino a 300 euro per invitato e importi più flessibili al Centro-Sud. Le usanze di famiglia contano più della regione: chiedi a un parente o a un altro invitato.
 
 ## Trova la tua cifra in tre passaggi
 
-Proviamo a semplificare. Devi rispondere solo a tre domande, in quest'ordine.
+1. **Quanto puoi permetterti?** Fissa un tetto che non intacchi i soldi per le bollette e non ti costringa a chiedere prestiti.
+2. **Quanto siete legati?** Parti dalla fascia della tabella che corrisponde al vostro rapporto.
+3. **Quanto ti costa già partecipare?** Somma viaggio, alloggio, abbigliamento ed eventuale addio al celibato o al nubilato.
 
-1. **Quanto puoi permetterti?** Fissa un tetto massimo che non intacchi i soldi per le bollette e non ti costringa a chiedere prestiti.
-2. **Quanto siete legati?** Usa come punto di partenza la fascia che corrisponde al vostro rapporto.
-3. **Quanto ti costa già questo matrimonio?** Somma viaggio, alloggio e abbigliamento, poi riduci il regalo se necessario.
+La formula è semplice: **budget totale − costi per partecipare = tetto per il regalo**. Se il tetto e la fascia tipica non coincidono, vince il tetto.
 
-Se il tuo tetto massimo e la fascia tipica non coincidono, **vince il tuo tetto massimo**.
+Un esempio ipotetico: hai 300 euro per il matrimonio di un amico. Treno e hotel ne assorbono 220, quindi ne restano 80. Il regalo sarà di 80 euro, anche se è sotto la fascia.
 
-Immagina questo esempio ipotetico: sei invitato al matrimonio di un amico negli Stati Uniti. La fascia suggerita va da 100 a 150 dollari e tu ne hai 300 per l'intero evento. Viaggio e alloggio ne assorbono 220, quindi ne restano 80. Il tuo regalo sarà dunque di 80 dollari, anche se è al di sotto della fascia.
+Se hai ricevuto diversi inviti, una [matrice per viaggi, regali e abiti nella stagione dei matrimoni](https://monee-app.com/it/blog/come-gestire-il-budget-per-la-stagione-dei-matrimoni-con-la-matrice-viaggio-regalo-abbigliamento/) ti aiuta a vedere tutti i costi insieme.
 
-Se quest'anno hai ricevuto diversi inviti, una [matrice per viaggi, regali e abiti nella stagione dei matrimoni](https://monee-app.com/it/blog/come-gestire-il-budget-per-la-stagione-dei-matrimoni-con-la-matrice-viaggio-regalo-abbigliamento/) può aiutarti a vedere tutti i costi insieme.
+## Bisogna coprire il costo del coperto?
 
-## Bisogna "coprire il costo del coperto"?
+Non sei obbligato. In Italia è un criterio diffuso, ma resta una convenzione. Per Motterle il regalo non è una ["tassa sull'amicizia"](https://www.ilpost.it/2026/07/27/matrimonio-regalo-di-nozze/) né un modo per comprarsi il posto a tavola.
 
-No. È l'idea secondo cui il regalo dovrebbe equivalere a quanto gli sposi spendono per ospitarti. Lizzie Post, esperta di galateo dell'Emily Post Institute, la definisce [un malinteso della cultura americana](https://www.cnbc.com/2018/05/22/when-buying-a-wedding-gift-you-dont-have-to-cover-your-plate.html).
+Se vuoi comunque un'idea dei costi, questi sono i dati disponibili:
 
-Sono stati gli sposi a scegliere la location e il menù. Non devi indovinare il costo né dell'una né dell'altro.
+| Voce | Costo a invitato | Fonte |
+|---|---|---|
+| Pranzo o cena | 150-300 € | Nostro calcolo su dati [Federconsumatori, maggio 2026](https://federconsumatori.it/matrimoni-2026-pronunciare-il-fatidico-si-puo-costare-fino-a-118-07200-e-11-rispetto-al-2025): 15.000-30.000 € per 100 ospiti |
+| Intero matrimonio, in media | 238 € | [Matrimonio.com, Rapporto 2026](https://www.matrimonio.com/articoli/budget-di-matrimonio--c3520), su oltre 3.100 coppie sposate nel 2025 |
 
-Alcuni invitati, però, ci pensano. Nel sondaggio irlandese citato sopra, il 45% ha dichiarato di tenere conto del costo a persona della location. Questo descrive un'abitudine, non un obbligo.
+I due dati non sono confrontabili: il primo si basa sui prezzi di un ricevimento tradizionale, il secondo sulla spesa dichiarata dalle coppie. Il costo effettivo dipende da location e menù, che hanno scelto gli sposi. Non devi indovinarlo.
 
-## Come adattare la cifra alle situazioni più comuni
+## Quanto dare nelle situazioni più comuni
 
 ### Partecipate in coppia
 
-Per una coppia che convive è normale fare un unico regalo insieme. Per l'importo, potete usare l'indicazione di Zola per chi porta un accompagnatore: da 1,5 a 2 volte quello che daresti da solo. Se il tuo regalo individuale fosse di 100 dollari, significa da 150 a 200 dollari in due.
+Fate un unico regalo. Matrimonio.com suggerisce di aggiungere alla quota individuale circa la metà. Money.it arriva quasi a raddoppiarla: 150 euro da soli, 250-300 euro in due.
 
-### Porti un accompagnatore
+Partendo da 100-150 euro, la fascia va quindi da circa 150 a 300 euro. Lo stesso vale se porti un accompagnatore.
 
-Qui vale direttamente l'indicazione di Zola per gli Stati Uniti: da 1,5 a 2 volte l'importo individuale. Se così superi il tuo tetto massimo, resta sulla cifra che puoi permetterti.
+### Venite con i bambini
 
-### È un matrimonio lontano da casa
+[Nozze Semplici](https://www.nozzesemplici.it/blog/busta-matrimonio-quanto-mettere/) propone queste aggiunte:
 
-Il regalo resta consuetudine, ma può essere più contenuto. La guida statunitense di Fidelity offre un principio generale che vale anche qui: [più spendi per partecipare, meno puoi spendere per il regalo](https://www.fidelity.com/learning-center/smart-money/how-much-to-give-at-a-wedding).
+- **sotto i 3 anni:** nulla;
+- **da 3 a 12 anni:** circa 30-50 euro ciascuno;
+- **dai 12 anni:** 50-80 euro.
+
+### Sei testimone
+
+Matrimonio.com indica 300-500 euro. Secondo la wedding planner Claudia Gambacciani, sentita dal Post, testimoni e parenti stretti spesso contribuiscono alle fedi. Se lo fai anche tu, considera la quota come parte del regalo.
 
 ### Non puoi partecipare
 
-Qui i consigli divergono. Secondo Zola, in genere dovresti mandare qualcosa, con maggiore flessibilità se conosci appena gli sposi. Secondo Fidelity puoi dare meno, e un semplice biglietto va bene se hai poco margine e hai risposto all'invito nei tempi previsti.
+Un pensiero è consuetudine, non un dovere. Una [guida di Veb.it del dicembre 2026](https://veb.it/che-regalo-fare-se-non-si-va-a-un-matrimonio-cosa-suggerisce-il-galateo-165344) propone:
 
-Una semplice via di mezzo è un biglietto per un conoscente e un regalo modesto per una persona cara.
+- **conoscente o collega:** 30-50 euro;
+- **amico o parente:** 50-100 euro;
+- **familiare stretto o amico molto caro:** da 100 euro, secondo le tue possibilità.
 
-### Sei invitato anche al bridal shower o alla festa di fidanzamento
+Se il budget non lo permette, bastano una telefonata e auguri sinceri.
 
-Stabilisci un totale per tutti gli eventi, poi dividilo. Zola suggerisce il 20% per il regalo di fidanzamento, il 20% per quello del bridal shower (la festa per la sposa prima delle nozze) e il 60% per quello di matrimonio. Con un totale di 150 dollari, sono 30, 30 e 90 dollari.
+### Sei invitato solo alla cerimonia
+
+La busta non è attesa: va bene un biglietto o un pensiero simbolico. Se preferisci dare denaro, Nozze Semplici indica 30-50 euro.
+
+### Il matrimonio è lontano o all'estero
+
+Per Motterle un regalo va fatto anche se hai speso molto per volo e hotel, ma può avere un valore affettivo più che economico, come una foto incorniciata.
 
 ### Vuoi fare un regalo di gruppo
 
-Mettere insieme i soldi può trasformare tante piccole somme in un unico regalo più importante. Concordate la quota di ciascuno prima che qualcuno proceda all'acquisto. Questa guida spiega come [organizzare un regalo di gruppo senza anticipare i soldi](https://monee-app.com/it/blog/regalo-di-gruppo-come-organizzarlo-senza-anticipare-soldi/).
+Concordate la quota di ciascuno prima dell'acquisto. Qui trovi come [organizzare un regalo di gruppo senza anticipare i soldi](https://monee-app.com/it/blog/regalo-di-gruppo-come-organizzarlo-senza-anticipare-soldi/). Se a sposarsi è un collega, può servirti la guida alla [colletta in ufficio](https://monee-app.com/it/blog/colletta-in-ufficio-quanto-contribuire-per-un-regalo/).
 
-## Contanti o lista nozze?
+## Busta, bonifico o lista nozze?
 
-Vanno bene entrambi. L'Emily Post Institute afferma che contanti e assegni sono accettabili e che la lista nozze è una comodità per gli invitati, non un obbligo.
+Vanno bene tutti e tre: segui le preferenze degli sposi, se le hanno comunicate.
 
-- **Scegli la lista nozze** se vuoi avere la certezza che gli sposi useranno il regalo.
-- **Scegli i contanti o un contributo a un fondo** se gli sposi lo hanno chiesto o se è consuetudine nella loro comunità.
-- **Scegli qualcosa di personale** se conosci bene i loro gusti.
+- **Busta:** si consegna con un biglietto di auguri [durante il ricevimento, in modo riservato](https://dilei.it/matrimonio/lista-nozze-busta-iban-galateo/2703265/), oppure nella wedding box, se c'è. Scrivi i nomi di chi partecipa al regalo.
+- **Bonifico:** è pratico se gli sposi hanno condiviso l'IBAN. Usa una [causale specifica come "regalo matrimonio"](https://brocardi.it/notizie-giuridiche/bonifico-parenti-rischi-pagare-tasse-regali-matrimonio-comunione/7072.html) e aggiungi i nomi.
+- **Lista nozze:** è la scelta più sicura se vuoi fare un regalo che gli sposi useranno.
 
-Il tuo budget resta lo stesso, qualunque sia la scelta. A un articolo della lista da 80 dollari non serve aggiungere contanti per "arrotondare".
+### Limite ai contanti e tasse in Italia
 
-## Quando mandare il regalo?
+A dicembre 2026, in Italia si possono trasferire contanti tra persone diverse solo **sotto i 5.000 euro**. Il limite [vale anche per i regali, compresi quelli tra genitori e figli](https://www.money.it/limite-pagamento-contanti-quanto-si-puo-pagare-o-versare). Da quella soglia in su serve uno strumento tracciabile, come il bonifico.
 
-Cerca di farlo prima del matrimonio o poco dopo. Zola consiglia di inviarlo non oltre tre mesi dopo il giorno delle nozze. L'Emily Post Institute definisce un mito l'anno di tempo a disposizione, ma aggiunge che è meglio tardi che mai.
+Al 3 dicembre era in discussione un emendamento per abbassare il tetto a 1.000 euro. Se il matrimonio è nel 2027, ricontrolla la soglia.
+
+Il denaro ricevuto da parenti e amici per le nozze [non è reddito e non viene tassato come tale](https://brocardi.it/notizie-giuridiche/bonifico-parenti-rischi-pagare-tasse-regali-matrimonio-comunione/7072.html). Per somme importanti, per esempio dai genitori, conviene chiedere prima a un notaio.
+
+## Quando dare il regalo?
+
+Il galateo tradizionale prevede di [farlo arrivare a casa degli sposi prima delle nozze](https://www.diredonna.it/regali-matrimonio-galateo-3311811.html). La busta fa eccezione e si consegna al ricevimento.
+
+Se sei in ritardo, puoi rimediare. Secondo [Skuola.net](https://www.skuola.net/guide/curiosita/galateo-matrimonio-invitati-regole.html) c'è tempo fino a un anno, ma è più premuroso provvedere prima o nei mesi subito successivi.
 
 ## E se hai un budget ridotto?
 
-Dai la cifra più bassa e scrivi un biglietto affettuoso e personale. Non devi scusarti per il regalo né spiegare la tua situazione economica.
+Dai la cifra che puoi e scrivi un biglietto personale. Non devi scusarti né spiegare la tua situazione economica.
 
-Non devi nemmeno ricambiare il valore esatto di qualcosa che gli sposi ti hanno regalato in passato. Se è un pensiero che ti preoccupa, ecco una [semplice regola su come ricambiare il valore di un regalo](https://monee-app.com/it/blog/ricambiare-un-regalo-di-pari-valore-una-regola-semplice/).
+Non devi nemmeno pareggiare al centesimo ciò che gli sposi ti hanno regalato in passato. Se il pensiero ti preoccupa, ecco una [semplice regola per ricambiare un regalo](https://monee-app.com/it/blog/ricambiare-un-regalo-di-pari-valore-una-regola-semplice/).
 
-Per tirare le somme: parti da quello che puoi permetterti, adatta la cifra a quanto siete legati e sottrai quanto ti costa partecipare. La cifra che resta è un buon regalo di matrimonio.
+## Fonti
+
+- [Il Post: Quanti soldi si danno come regalo a un matrimonio? (27 luglio 2026)](https://www.ilpost.it/2026/07/27/matrimonio-regalo-di-nozze/)
+- [Matrimonio.com: Quanto regalare ad un matrimonio? (aggiornato il 7 maggio 2026)](https://www.matrimonio.com/articoli/quanto-regalare-ad-un-matrimonio--c9799)
+- [Matrimonio.com: Budget di matrimonio, con dati del Rapporto sul Settore Nuziale 2026](https://www.matrimonio.com/articoli/budget-di-matrimonio--c3520)
+- [Nozze Semplici: Busta al matrimonio, quanto mettere? (15 marzo 2026)](https://www.nozzesemplici.it/blog/busta-matrimonio-quanto-mettere/)
+- [ItaliaVeranews: sondaggio di Matrimonio.com sulle aspettative degli sposi (25 giugno 2022)](https://italiaveranews.it/2022/06/25/quanto-dare-a-un-matrimonio-come-invitato-te-lo-dice-una-calcolatrice/)
+- [Money.it: Quanti soldi regalare a un matrimonio? (9 maggio 2025)](https://www.money.it/quanti-soldi-regalare-matrimonio-istruzioni-non-fare-brutta-figura)
+- [Federconsumatori: costi dei matrimoni 2026 (19 maggio 2026)](https://federconsumatori.it/matrimoni-2026-pronunciare-il-fatidico-si-puo-costare-fino-a-118-07200-e-11-rispetto-al-2025)
+- [Veb.it: Che regalo fare se non si va a un matrimonio (9 dicembre 2026)](https://veb.it/che-regalo-fare-se-non-si-va-a-un-matrimonio-cosa-suggerisce-il-galateo-165344)
+- [DiLei: Lista nozze, busta o IBAN, cosa dice oggi il galateo (11 settembre 2026)](https://dilei.it/matrimonio/lista-nozze-busta-iban-galateo/2703265/)
+- [Brocardi.it: Bonifici da parenti e regali di matrimonio (25 giugno 2026)](https://brocardi.it/notizie-giuridiche/bonifico-parenti-rischi-pagare-tasse-regali-matrimonio-comunione/7072.html)
+- [Money.it: Quanto si può pagare in contanti nel 2027? (aggiornato il 3 dicembre 2026)](https://www.money.it/limite-pagamento-contanti-quanto-si-puo-pagare-o-versare)
+- [DireDonna: Regali matrimonio, cosa dice il galateo (4 dicembre 2019)](https://www.diredonna.it/regali-matrimonio-galateo-3311811.html)
+- [Skuola.net: Le regole del galateo per gli invitati a un matrimonio (29 ottobre 2026)](https://www.skuola.net/guide/curiosita/galateo-matrimonio-invitati-regole.html)

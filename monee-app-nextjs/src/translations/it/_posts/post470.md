@@ -1,76 +1,140 @@
 ---
 title: "Colletta in ufficio: quanto contribuire per un regalo?"
-excerpt: "Per le collette in ufficio di solito si dà una piccola cifra fissa. Questa guida spiega come scegliere quanto dare, quando dare di più e come dare di meno o non partecipare senza imbarazzo."
-keywords: "colletta in ufficio, quanto dare colletta, galateo colletta ufficio, regalo collega quota, colletta regalo di addio, galateo regali sul lavoro, regalo di gruppo per il capo"
-seoTitle: "Colletta in ufficio: quanto dare per il regalo?"
-metaDescription: "Quanto dare alla colletta in ufficio: di solito si contribuisce con poco, spesso 5–20 $ o 3–10 £. Scopri quando dare di più, di meno o nulla."
+excerpt: "Per una colletta in ufficio in Italia si danno in genere 10-20 € a testa. Ecco le quote per addio, nascita, pensione, matrimonio e lutto, e come dare meno senza imbarazzo."
+keywords: "colletta in ufficio, quanto dare colletta, colletta regalo collega, quota regalo collega, colletta pensionamento collega, galateo colletta ufficio, regalo di gruppo per il capo"
+seoTitle: "Colletta in ufficio, quanto dare? Cifre in euro 2026"
+metaDescription: "Per la colletta in ufficio si danno di solito 10-20 € a testa, 5 € per un pensiero. Ecco le quote per addio, nascita, pensione, nozze e lutto."
+modified: "2026-12-26"
 ---
-**In breve:** contribuisci con una piccola cifra che puoi permetterti senza pensarci due volte. Di solito significa da 5 a 20 $ negli Stati Uniti o da 3 a 10 £ nel Regno Unito. Puoi dare di più per un collega con cui lavori a stretto contatto e di meno, o niente, quando i soldi scarseggiano. Le collette in ufficio sono volontarie, e nessuno dovrebbe controllare quanto metti.
+**In breve:** in Italia, per una normale colletta in ufficio, le guide ai regali indicano in genere **10-20 € a testa**. Per un piccolo pensiero bastano 5 €, mentre per una pensione o un matrimonio si può salire a 20-30 € o più. Partecipare è facoltativo: se il momento è difficile, dai meno o firma soltanto il biglietto.
 
-Il resto di questa guida spiega come scegliere la tua cifra, quando cambiarla e come dire di no senza creare imbarazzo.
+## Quanto dare per ogni occasione
 
-## Quanto danno davvero le persone
+Non abbiamo trovato statistiche ufficiali né sondaggi italiani sulle quote delle collette in ufficio. Le cifre con una fonte vengono quindi da guide commerciali, cioè negozi, servizi e siti che si occupano di regali: prendile come orientamento, non come regola. Dove manca un dato, la nostra stima è indicata come valore editoriale.
 
-Non esistono molti dati affidabili sull'argomento, ma nel Regno Unito ci sono alcuni sondaggi utili:
+| Occasione | Quota a testa | Da dove viene la cifra |
+|---|---|---|
+| Colletta generica tra colleghi | 10-20 € | [Bennati](https://www.bennati.com/module/hiblog/blogdesc?id_post=82-idee-regalo-colleghi&post_rewrite=lavoro), [JungleGift](https://junglegift.com/it-it/blogs/galateo-e-tradizioni/cosa-regalare-a-un-collega) |
+| Compleanno | 5-10 € | Nostro valore editoriale; [Giftruly](https://giftruly.com/it/colletta-regalo-di-gruppo) indica 10-25 € |
+| Addio o cambio di lavoro | 5-15 € | [Regali Aurica](https://regaliaurica.it/blogs/idee-regalo/regalo-collega-cambia-lavoro); Giftruly indica 10-25 € |
+| Nascita di un figlio | 10-25 € | [Giftruly](https://giftruly.com/it/colletta-regalo-di-gruppo) |
+| Pensionamento | 20-30 € in un gruppo di 10 | [Smartbox](https://www.smartbox.com/it/regalo-pensionamento/) |
+| Matrimonio a cui non sei invitato | 20-50 € | [Idearegaloweb](https://idearegaloweb.com/quanto-si-regala-a-un-matrimonio/) |
+| Regalo comune di Natale | 5-15 € | [Momento Donna](https://momentodonna.it/curiosita/regali-colleghi-secret-santa-idee-originali/) |
+| Regalo per il capo | 5-15 € | [Giftruly](https://giftruly.com/it/colletta-regalo-di-gruppo) |
+| Lutto | 5-15 € | Nostro valore editoriale: non abbiamo trovato una fonte italiana affidabile |
 
-- In un [sondaggio instantprint del 2023 su 1.000 impiegati d'ufficio nel Regno Unito](https://instantprint.co.uk/printspiration/be-inspired/workplace-collections), le risposte più comuni sono state 3–5 £ (34%) e 6–10 £ (29%). Solo il 10% circa ha dichiarato di dare abitualmente più di 10 £, mentre il 19% ha detto di non partecipare affatto.
-- La piattaforma britannica per le collette [Collection Pot riporta](https://www.collectionpot.com/news/what-employees-really-think-about-office-gifts/) una donazione media di 10 £ per le collette di addio sul proprio servizio. Tieni presente che l'azienda vende un prodotto per le collette, quindi questo dato riflette solo i suoi utenti.
+Un termine di paragone, che però riguarda gli scambi di doni natalizi e non le collette: per il "Natalino" tra colleghi, il Centro Studi di Confcooperative stima un budget medio di [18 € a persona](https://www.ansa.it/sito/notizie/topnews/2026/12/19/il-natalino-tra-colleghi-e-amici-conquista-litalia-spesa-a-16-miliardi_ae639d1f-a43b-4f02-89b9-33648b886684.html) (dicembre 2026).
 
-Negli Stati Uniti non esiste un sondaggio nazionale paragonabile. Le rubriche di consigli di solito suggeriscono cifre altrettanto contenute. Per esempio, un [editorialista di Penny Hoarder](https://www.thepennyhoarder.com/budgeting/coworker-wedding-gift/) ha suggerito 10 o 20 $ per un regalo di nozze di gruppo destinato a un collega che il lettore conosceva appena. Lo stesso editorialista ha anche precisato che il lettore non aveva alcun obbligo di dare qualcosa.
+### Se sei invitato al matrimonio
 
-Il punto principale è che una piccola cifra è del tutto normale. Non devi eguagliare il contributo di nessun altro.
+In questo caso la colletta non è l'unico riferimento. Per un collega che ti invita alle nozze, le guide parlano di un regalo da [80-150 €](https://idearegaloweb.com/quanto-si-regala-a-un-matrimonio/) o [100-150 € a persona](https://junglegift.com/it-it/blogs/galateo-e-tradizioni/cosa-regalare-a-un-collega). Se il team prepara una busta comune, chiarisci prima se sostituisce il regalo individuale degli invitati.
 
-## Una guida semplice per occasione
+## Come scegliere la tua cifra
 
-Pensaci come alla mancia al bar: non calcoli una percentuale ogni volta. Hai una cifra abituale e ogni tanto la cambi. Queste fasce sono indicazioni generali, non regole:
+- **Quanto conosci la persona.** Per chi incroci solo in corridoio basta la parte bassa della fascia. Per chi lavora con te ogni giorno puoi salire.
+- **Quanti siete.** JungleGift suggerisce [10-20 € in un gruppo ampio e 20-40 € in un team ristretto](https://junglegift.com/it-it/blogs/guide-regalo/regalo-di-gruppo-colletta).
+- **Quante collette ci sono in un anno.** 20 € una volta sola pesano poco, 20 € ogni mese fanno 240 €.
+- **Il tuo budget.** Se arrivi a fine mese a fatica, 2 € o niente vanno benissimo.
 
-1. **Biglietto o torta di compleanno per qualcuno che conosci appena:** 0–5 $ (o 0–3 £). Basta una firma sul biglietto.
-2. **Regalo di addio o pensionamento per un collega del team:** 5–15 $ (o 3–10 £). È il tipo di colletta più comune.
-3. **Matrimonio, nascita di un figlio o lutto di qualcuno con cui lavori a stretto contatto:** 10–20 $ (o 5–15 £).
-4. **Un grande evento nella vita di un collega con cui hai un rapporto di amicizia:** dai di più, se vuoi. In alternativa puoi anche fare un tuo piccolo regalo in privato.
-5. **Regalo per il capo:** contribuisci solo come parte di un gruppo e mantieni la cifra bassa. Secondo l'[Emily Post Institute](https://emilypost.com/advice/five-holiday-gift-giving-pointers-for-the-office), il modo migliore per fare un regalo al capo è farlo come reparto o come gruppo.
+### Il calcolo: dal regalo alla quota
 
-## Cosa dovrebbe far salire o scendere la tua cifra
+**Costo del regalo ÷ persone che partecipano davvero = quota a testa.** Ecco alcuni esempi ipotetici:
 
-- **Quanto conosci la persona.** Il rapporto che hai con lei conta più del suo ruolo.
-- **Quanto spesso si fanno collette.** In un team di 40 persone con una colletta al mese, 20 $ ogni volta diventano presto una bella somma. In un team di 6 con una colletta all'anno, no.
-- **Il tuo budget.** Se stai ripagando dei debiti o arrivi a fine mese a fatica, dai 2 $ o niente. Va benissimo così.
-- **Le abitudini del tuo ufficio.** Alcuni team si aspettano tacitamente una cifra fissa, altri non ci fanno proprio caso. Anna Post dell'Emily Post Institute [ha dichiarato ad ABC News](https://abcnews.go.com/Business/SmartHome/story?id=6418961) che la cosa più importante è considerare la cultura del proprio ufficio, e che vale la pena informarsi prima di dare.
+| Totale del regalo | 6 persone | 10 persone | 20 persone |
+|---|---|---|---|
+| 60 € | 10 € | 6 € | 3 € |
+| 120 € | 20 € | 12 € | 6 € |
+| 200 € | 33,33 € | 20 € | 10 € |
 
-Ciò che *non* dovresti usare per decidere la tua cifra è quello che sembra aspettarsi chi tiene la busta.
+Se la quota supera ciò che il gruppo può spendere senza problemi, meglio scegliere un regalo meno costoso che chiedere di più.
 
-## Un modo rapido per metterlo a budget
+## Quanto dare per il regalo al capo
 
-Le collette sono spese piccole e ricorrenti, un po' come il caffè ogni tanto. Ti preoccuperanno meno se le pianifichi una volta sola invece di decidere ogni volta.
+Meglio un regalo di gruppo, con una quota contenuta. Elisa Motterle, esperta di etichetta, [intervistata da Fanpage](https://www.fanpage.it/stile-e-trend/moda/a-natale-devo-fare-il-regalo-al-capo-risponde-lesperta-di-etichetta-solo-in-un-caso/), lo ritiene opportuno solo se arriva da tutto il team: un dono individuale può sembrare un modo per ingraziarsi il superiore.
 
-*Esempio ipotetico:* supponiamo che il tuo team organizzi circa una colletta al mese e che la tua cifra abituale sia 10 $. Sono circa 120 $ all'anno, cioè 10 $ al mese da mettere da parte come piccola voce "cassa ufficio" nel tuo budget. Quando arriva una colletta, i soldi sono già lì. Se hai già usato la quota del mese, dai di meno o salta questa.
+Se è un responsabile a proporre la colletta, dovrebbe essere ancora più chiaro che si può dire di no. Come osserva [JungleGift](https://junglegift.com/it-it/blogs/galateo-e-tradizioni/cosa-regalare-a-un-collega), la pressione c'è anche quando nessuno la esercita.
 
-Se tieni traccia anche di spostamenti, pranzi e caffè, puoi includere questa voce nel tuo [tetto di costo per giornata in ufficio per gestire il budget del rientro in ufficio](https://monee-app.com/it/blog/come-fare-budget-per-i-giorni-di-rientro-in-ufficio-con-un-tetto-di-costo-per-giorno-in-ufficio/), così tutte le spese legate al lavoro restano in un unico posto.
+## Dipendenti pubblici: la regola dei 150 euro
 
-## Come dare di meno, o non partecipare, senza imbarazzo
+Nella pubblica amministrazione italiana i regali tra superiori e subordinati hanno limiti precisi. L'[articolo 4 del DPR 62/2013](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2013-04-16;62~art4) prevede che:
 
-Non devi giustificarti. Ecco alcune opzioni semplici:
+- il dipendente non possa accettare regali da un subordinato né farne a un superiore, salvo quelli d'uso di modico valore;
+- per modico valore si intenda, in via orientativa, un importo non superiore a **150 €**, anche sotto forma di sconto;
+- ogni amministrazione possa fissare nel proprio codice un limite più basso, fino al divieto totale.
 
-1. **Firma il biglietto e passa la busta.** La maggior parte delle collette è anonima, quindi nessuno può sapere quanto hai dato.
-2. **Metti qualche moneta o una banconota piccola.** Anche poco significa partecipare.
-3. **Usa una frase breve se te lo chiedono:** "Firmo volentieri il biglietto, ma questa volta non partecipo." Non aggiungere altro.
-4. **Fai qualcosa al posto di dare soldi.** Occupati del biglietto, porta qualcosa da mangiare o scrivi un messaggio sentito.
+I 150 € si riferiscono al valore del regalo e non sono una quota consigliata. L'articolo non spiega come trattare una colletta: prima di raccogliere soldi per un dirigente, controlla il codice di comportamento del tuo ente o chiedi all'ufficio competente.
 
-Quasi un terzo degli intervistati nel [sondaggio instantprint](https://instantprint.co.uk/printspiration/be-inspired/workplace-collections) ha dichiarato di sentirsi in dovere di dare perché lo fanno gli altri. Se senti questa pressione, non sei affatto l'unico, e non sei obbligato a cedere.
+Nel settore privato, verifica se il codice etico o il regolamento aziendale prevede regole sui regali.
 
-## Regole speciali per i dipendenti federali negli Stati Uniti
+## Come dare meno o non partecipare
 
-Se lavori per il governo federale degli Stati Uniti, le collette per un superiore sono disciplinate da norme etiche. In base al [5 CFR 2635.304](https://www.ecfr.gov/current/title-5/chapter-XVI/subchapter-B/part-2635/subpart-C/section-2635.304), puoi versare un contributo volontario di importo simbolico per un regalo a un superiore solo in occasioni speciali e non frequenti. Tra queste rientrano matrimonio, malattia, nascita o adozione di un figlio, oppure la fine del rapporto di lavoro, come pensionamento o trasferimento. Sono consentite anche collette occasionali per cibo condiviso in ufficio.
+Non devi giustificarti. Puoi:
 
-I compleanni non rientrano. Nemmeno un compleanno importante è considerato un'"occasione non frequente" ai sensi della norma. Alcune agenzie fissano limiti precisi. Per esempio, il regolamento integrativo del Department of Defense al [5 CFR 3601.104](https://www.law.cornell.edu/cfr/text/5/3601.104) fissa a 10 $ il tetto del contributo simbolico. Rivolgiti all'ufficio etico della tua agenzia prima di dare o raccogliere denaro.
+1. **Firmare il biglietto e basta.** Gli auguri restano sinceri anche senza quota.
+2. **Dare una cifra più piccola.** "Partecipo volentieri con 5 €" è una frase completa.
+3. **Dire di no con semplicità.** "Questa volta non partecipo, ma firmo volentieri il biglietto."
+4. **Dare una mano in altro modo.** Puoi occuparti del biglietto, dell'acquisto o del pacchetto.
 
-I datori di lavoro privati possono stabilire le proprie regole, quindi consulta il regolamento aziendale se hai dubbi.
+Se ti chiedono una quota fissa troppo alta, scrivi in privato a chi organizza: è più facile che discuterne davanti a tutti.
 
-## Se sei tu a organizzare
+## Se organizzi tu la colletta
 
-- **Specifica chiaramente che è facoltativa.** Secondo l'[Emily Post Institute](https://emilypost.com/advice/five-holiday-gift-giving-pointers-for-the-office), è accettabile suggerire una cifra, ma devi chiarire che sia l'importo sia la scelta di partecipare spettano a ciascuno.
-- **Raccogli in forma anonima.** Una busta con una scadenza funziona bene, così nessuno può vedere quanto hanno dato gli altri.
-- **Spendi tutti i soldi per il regalo.** Se avanza qualcosa, aggiungilo al regalo o usalo per la prossima colletta.
-- **Tieni un resoconto semplice.** Annotare il totale e cosa hai comprato garantisce trasparenza senza mettere in evidenza nessuno.
+- **Proponi una fascia e di' che è facoltativa.** Tienila bassa, pensando a chi ha meno disponibilità.
+- **Raccogli con discrezione.** Una busta chiusa evita confronti. Se raccogli a mano o online, non condividere la lista degli importi.
+- **Fissa una scadenza e compra dopo.** Così sai quanto c'è davvero e non rischi di coprire la differenza. Trovi i passaggi nella guida su [come organizzare un regalo di gruppo senza anticipare soldi](https://monee-app.com/it/blog/regalo-di-gruppo-come-organizzarlo-senza-anticipare-soldi/).
+- **Comunica il totale e cosa hai comprato.** Se avanza qualcosa, decidete insieme se aggiungerlo al regalo o tenerlo per la prossima occasione.
 
-Per riassumere: scegli una piccola cifra abituale, adattala in base a quanto sei vicino alla persona e a quanto puoi permetterti, e ricorda che anche firmare il biglietto conta.
+**Messaggio da copiare:** "Ciao a tutti, venerdì salutiamo Laura. Chi vuole può partecipare al regalo entro mercoledì: pensavamo a 5-15 €, ma va bene qualsiasi cifra. Se preferite firmare solo il biglietto, nessun problema!"
+
+### Contanti, Satispay o PayPal?
+
+| Metodo | Costi in Italia | Da sapere |
+|---|---|---|
+| Contanti in busta | Nessuno | È il modo più semplice per non associare un nome a un importo |
+| Satispay | [Inviare e ricevere denaro dai contatti è gratis](https://www.satispay.com/it-it/privati/costi/); se il saldo non basta e mancano più di 1 €, si pagano 0,25 € | L'app ha anche una [funzione Collette](https://www.satispay.com/it-it/privati/collette/) |
+| Colletta PayPal | [Gratuita per contributi in euro dall'Italia](https://www.paypal.com/it/digital-wallet/send-receive-money/money-pools); controlla le condizioni prima di aprirla | [Può contribuire anche chi non ha un conto PayPal](https://www.paypal.com/it/cshelp/article/cosa-sono-le-collette-help1197); nome e importo si possono nascondere agli altri, ma non a chi organizza |
+
+Dati consultati a dicembre 2026.
+
+## Quanto mettere a budget in un anno
+
+*Esempio ipotetico:* con 8 collette all'anno e una quota abituale di 10 €, spendi 80 €, cioè circa 6,70 € al mese. Per il tuo caso, moltiplica il numero di collette per la quota e dividi per 12.
+
+In Monee puoi creare una categoria "Collette ufficio" con un budget dedicato e riportare al periodo successivo ciò che non hai speso. Se vuoi considerare anche pranzi, caffè e spostamenti, puoi fissare un [tetto di costo per ogni giorno in ufficio](https://monee-app.com/it/blog/come-fare-budget-per-i-giorni-di-rientro-in-ufficio-con-un-tetto-di-costo-per-giorno-in-ufficio/).
+
+## Domande frequenti
+
+### 5 euro sono pochi per una colletta?
+
+No. È la soglia bassa indicata da più guide per un addio, un regalo di Natale o il capo. In un gruppo numeroso è una quota del tutto ragionevole: 20 persone che danno 5 € raccolgono 100 €.
+
+### Devo partecipare se conosco appena il collega?
+
+No. Puoi firmare il biglietto oppure dare una cifra simbolica.
+
+### Devo dare quanto gli altri?
+
+No. Una quota uguale semplifica i conti, ma una fascia o un contributo libero funzionano meglio quando ruoli e stipendi sono diversi.
+
+### Si scrive sul biglietto quanto ha dato ciascuno?
+
+No. Bastano le firme. Se qualcuno ha scelto di non contribuire, può comunque firmare gli auguri.
+
+## Fonti
+
+- [ANSA: il "Natalino" tra colleghi e amici, dati Centro Studi Confcooperative](https://www.ansa.it/sito/notizie/topnews/2026/12/19/il-natalino-tra-colleghi-e-amici-conquista-litalia-spesa-a-16-miliardi_ae639d1f-a43b-4f02-89b9-33648b886684.html)
+- [Normattiva: DPR 62/2013, articolo 4](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2013-04-16;62~art4)
+- [Fanpage: il regalo di Natale al capo secondo l'esperta di etichetta](https://www.fanpage.it/stile-e-trend/moda/a-natale-devo-fare-il-regalo-al-capo-risponde-lesperta-di-etichetta-solo-in-un-caso/)
+- [Bennati: idee regalo per colleghi](https://www.bennati.com/module/hiblog/blogdesc?id_post=82-idee-regalo-colleghi&post_rewrite=lavoro)
+- [JungleGift: cosa regalare a un collega](https://junglegift.com/it-it/blogs/galateo-e-tradizioni/cosa-regalare-a-un-collega)
+- [JungleGift: come organizzare la colletta](https://junglegift.com/it-it/blogs/guide-regalo/regalo-di-gruppo-colletta)
+- [Giftruly: colletta per un regalo di gruppo](https://giftruly.com/it/colletta-regalo-di-gruppo)
+- [Regali Aurica: regalo per un collega che cambia lavoro](https://regaliaurica.it/blogs/idee-regalo/regalo-collega-cambia-lavoro)
+- [Smartbox: regalo per il pensionamento](https://www.smartbox.com/it/regalo-pensionamento/)
+- [Idearegaloweb: quanto si regala a un matrimonio](https://idearegaloweb.com/quanto-si-regala-a-un-matrimonio/)
+- [Momento Donna: regali ai colleghi e Secret Santa](https://momentodonna.it/curiosita/regali-colleghi-secret-santa-idee-originali/)
+- [Satispay: costi per i privati](https://www.satispay.com/it-it/privati/costi/)
+- [Satispay: Collette](https://www.satispay.com/it-it/privati/collette/)
+- [PayPal: raccogliere denaro con una colletta](https://www.paypal.com/it/digital-wallet/send-receive-money/money-pools)
+- [PayPal: cosa sono le collette](https://www.paypal.com/it/cshelp/article/cosa-sono-le-collette-help1197)

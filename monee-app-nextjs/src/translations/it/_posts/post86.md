@@ -1,188 +1,192 @@
 ---
 title: "Come impostare un budget per la spesa con Persone × Pasti × Prezzo"
-excerpt: "Un modo chiaro e quasi senza matematica per dimensionare un budget per la spesa davvero applicabile. Usa Persone × Pasti × Prezzo, adegua alla dimensione del nucleo familiare e ottimizza con marche del distributore, prezzo unitario e riduzione degli sprechi."
-keywords: "formula budget spesa, persone x pasti x prezzo, obiettivo per pasto, USDA Food Plans, 21 pasti, adeguamento dimensione nucleo familiare, regola 1/21, prezzo unitario, marche del distributore, Shop Simple, spreco alimentare, inflazione 2025, pianificazione dei pasti, tetto di budget"
+excerpt: "Quanto mettere a budget per la spesa? Parti dalle medie Istat per numero di componenti, calcola il tuo importo settimanale con Persone × Pasti × Prezzo e correggilo dopo quattro settimane con i tuoi scontrini."
+keywords: "budget di spesa, budget spesa alimentare, spesa settimanale famiglia di 4 persone, quanto spendere per la spesa, spesa media Istat, costo per pasto, prezzo al chilo, spreco alimentare"
+seoTitle: "Budget di spesa: quanto a settimana per 1-5 persone"
+metaDescription: "Budget di spesa per una famiglia di 4: in Italia la media Istat è 762 € al mese, circa 176 € a settimana. Calcola il tuo con Persone × Pasti × Prezzo."
+modified: "2026-12-26"
 ---
-Immagina tre cursori: Persone, Pasti, Prezzo. Sposta ciascuno dove si trova la tua famiglia. Quello è il tuo budget per la spesa.
+**Per una famiglia di quattro persone in Italia, un buon punto di partenza è circa 176 € a settimana, cioè 762 € al mese.** È la spesa media Istat 2025 per alimentari e bevande analcoliche. Per una persona sola la media è di circa 86 € a settimana, per due 131 €.
 
-La micro‑formula
-Budget = Persone × Pasti × Prezzo
+Per adattare la cifra a casa tua basta una formula:
 
-- Persone: quante persone mangiano dalla tua cucina
-- Pasti: pasti cucinati in casa per persona a settimana (parti da 21)
-- Prezzo: obiettivo per persona e per pasto basato su un benchmark
+**Budget settimanale = Persone × Pasti × Prezzo**
 
-Non è un gadget. È una lente chiara. Imposti una regola, poi verifichi la realtà rispetto a essa per un mese.
+- **Persone:** quante persone mangiano dalla tua cucina.
+- **Pasti:** quanti pasti a testa a settimana, colazione compresa. Il massimo è 21.
+- **Prezzo:** quanto costa in media un pasto a persona.
 
-Perché funziona adesso
-- La crescita dei prezzi del cibo per consumo domestico si è raffreddata fino a valori bassi a una cifra nel 2024–2025, e il 2025 si colloca intorno a ~2,4% anno su anno. Questo rende di nuovo ragionevole un obiettivo “Prezzo” stabile almeno per quattro settimane. (USDA ERS)
+Per quattro persone: 4 × 21 × 2,09 € ≈ 176 € a settimana. Per il mese moltiplica per 4,33, cioè il numero medio di settimane in un mese.
 
-La regola pratica
-Usa Persone × Pasti × Prezzo per fissare un obiettivo settimanale di spesa. Moltiplica per 4,33 per ottenere un numero mensile. Rivedi ogni mese con i tuoi scontrini.
+## Quanto si spende in media per la spesa in Italia
 
-Come scegliere “Prezzo” (senza andare a tentoni)
-I quattro Food Plans dell’USDA (Thrifty, Low‑Cost, Moderate, Liberal) pubblicano costi mensili pro capite per età e sesso; puoi dividere per ottenere i benchmark per pasto. Usali come ancoraggio del tuo “Prezzo”. (USDA FNS Food Plans; PDF Thrifty/Low/Moderate/Liberal)
+Nel 2025 le famiglie in Italia hanno speso in media [552 € al mese per cibo e bevande analcoliche](https://www.istat.it/comunicato-stampa/spese-per-consumi-delle-famiglie-anno-2025/), il 3,6% in più del 2024. È il 19,8% della spesa totale.
 
-Per restare al minimo di matematica ed evitare unità, tratta Moderate come riferimento (Indice = 1,00). Gli altri livelli si convertono in moltiplicatori rispetto a Moderate:
+La media generale però dice poco, perché conta soprattutto quanti siete. Gli importi mensili qui sotto vengono dalle [tavole Istat 2025 per numero di componenti, riprese da QuantoSpendo](https://quantospendo.app/quanto-spende-famiglia-italiana-al-mese). Le altre due colonne sono un nostro calcolo.
 
-- Thrifty ≈ 0,64–0,94 × Moderate
-- Low‑Cost ≈ 0,69–0,94 × Moderate
-- Moderate = 1,00 (riferimento)
-- Liberal ≈ 1,07–1,44 × Moderate
+| Componenti | Al mese (Istat 2025) | A settimana (÷ 4,33) | Prezzo per pasto a persona (21 pasti) |
+|---|---|---|---|
+| 1 | 373,82 € | circa 86 € | 4,11 € |
+| 2 | 566,63 € | circa 131 € | 3,12 € |
+| 3 | 665,00 € | circa 154 € | 2,44 € |
+| 4 | 761,68 € | circa 176 € | 2,09 € |
+| 5 o più | 878,49 € | circa 203 € | al massimo 1,93 € |
 
-Questi intervalli riflettono gli intervalli per pasto degli adulti nei rapporti USDA di agosto 2025. Scegli un punto in un livello che si adatti al tuo stile di cucina e ai tuoi negozi. Mantienilo per quattro settimane, poi regola.
+Tre avvertenze per leggere bene la tabella:
 
-Come contare “Pasti”
-Parti da 21 pasti per persona a settimana. Sottrai i pasti consumati fuori casa. Un metodo pratico è la regola 1/21: ogni pasto fuori riduce il fabbisogno mensile di spesa di 1/21 del costo del piano mensile; nella pianificazione settimanale, sottrai semplicemente 1 dalla base 21 per ogni pasto fuori. (Iowa State Spend Smart. Eat Smart.)
+- **Conta solo il cibo per casa.** Restano fuori [ristoranti, bar e mense](https://spesotto.app/guide/quanto-si-spende-al-mese-per-la-spesa), ma anche alcolici, detersivi e prodotti per l'igiene. Se li compri al supermercato, aggiungili a parte.
+- **È una media, non un consiglio.** Indica quanto si spende, non quanto si dovrebbe spendere.
+- **L'effetto del numero è già incluso.** Il prezzo per pasto scende al crescere della famiglia, quindi non servono altri correttivi.
 
-Adeguamento alla dimensione del nucleo familiare (economie di scala)
-L’USDA fornisce fattori standard per i costi totali di spesa familiare. Applicali dopo aver calcolato la base (Persone × Pasti × Prezzo):
+Tra le aree del Paese le differenze sono contenute: si va da [circa 526 € al mese nel Nord-ovest a 567 € nel Centro](https://spesotto.app/guide/quanto-si-spende-al-mese-per-la-spesa).
 
-- 1 persona: +20%
-- 2 persone: +10%
-- 3 persone: +5%
-- 4 persone: 0%
-- 5–6 persone: −5%
-- 7+ persone: −10%
-(Metodologia USDA Food Plans)
+### I prezzi a fine 2026
 
-Portalo su base mensile
-- Da settimanale a mensile: moltiplica per 4,33 (settimane medie per mese).
-- Verifica mensilmente usando i tuoi scontrini o un semplice registro. (Iowa State Spend Smart. Eat Smart. guida al tracciamento)
+A novembre 2026 gli alimentari costavano [il 2,5% in più di un anno prima](https://www.ilsole24ore.com/art/inflazione-istat-rivede-ribasso-stima-novembre-54percento-AJl2DknC). I prodotti non lavorati, come frutta, verdura e carne fresca, segnavano +7,4%, quelli lavorati −0,6%.
 
-Scheda tascabile
-- Regola: Budget = Persone × Pasti × Prezzo × FattoreDimensione
-- Quando usarla: vuoi un numero trasparente, orientato al piano, che puoi seguire per 4 settimane e confrontare con i dati reali.
-- Non per: abitudini alimentari molto irregolari in cui i “Pasti a casa” oscillano molto di settimana in settimana.
-- Adatta: regola “Pasti” tramite la regola 1/21 per le uscite a cena; regola “Prezzo” con sostituzioni a marche del distributore, prezzi unitari e alternative surgelate/in scatola quando più economiche; applica i fattori di dimensione USDA.
+Come stima indicativa, 762 € × 1,025 fa circa 781 € al mese, cioè 180 € a settimana per quattro persone. Se compri molto fresco, il tuo aumento può essere più alto.
 
-Mappatura su Monee (minimale)
-- Tetto di categoria: imposta “Spesa” al risultato mensile (Persone × Pasti × Prezzo × FattoreDimensione × 4,33).
-- Etichette: aggiungi note come “scambio marca del distributore”, “vittoria prezzo unitario” o “avanzi” per vedere quali leve hanno aiutato di più.
-- Nuclei condivisi: più persone possono registrare le spese della spesa contro un unico tetto per chiarezza.
+## Come scegliere il tuo Prezzo
 
-Mini‑scenari svolti (solo variabili e percentuali)
+Il valore migliore viene dai tuoi scontrini. Se non li hai, parti dalla media e scegli una fascia. Le fasce «prudente» (−15%) e «ampia» (+20%) sono **valori guida redazionali**, non dati ufficiali.
 
-Scenario 1: Due adulti, la maggior parte dei pasti a casa
-- Impostazione: Persone = 2. Pasti per persona = 21 − 2 pasti fuori = 19. Scegli livello Moderate (Indice Prezzo = 1,00). Fattore di dimensione per 2 persone = +10% → 1,10.
-- Indice settimanale: 2 × 19 × 1,00 × 1,10 = 41,8 “unità‑prezzo” a settimana.
-- Indice mensile: 41,8 × 4,33 ≈ 181,0 “unità‑prezzo”.
-- Interpretazione: mantieni questo obiettivo per 4 settimane, traccia gli scontrini. Se il reale è alto, agisci prima sulla leva “Prezzo” con sostituzioni a marche del distributore (risparmi tipici 20–30%) e prezzi unitari. (CDC; MyPlate)
+| Componenti | Prudente, a settimana | Media Istat, a settimana | Ampia, a settimana |
+|---|---|---|---|
+| 1 | 73 € | 86 € | 104 € |
+| 2 | 111 € | 131 € | 157 € |
+| 3 | 131 € | 154 € | 184 € |
+| 4 | 150 € | 176 € | 211 € |
+| 5 o più | 172 € | 203 € | 243 € |
 
-Scenario 2: Famiglia di quattro persone, qualche cena fuori, livello Low‑Cost
-- Impostazione: Persone = 4. Pasti per persona = 21 − 3 pasti fuori = 18. Indice Prezzo = Low‑Cost. Usa un valore medio rispetto a Moderate: scegli 0,85 all’interno dell’intervallo 0,69–0,94 per semplicità. Fattore dimensione per 4 persone = 1,00.
-- Indice settimanale: 4 × 18 × 0,85 × 1,00 = 61,2.
-- Indice mensile: 61,2 × 4,33 ≈ 265,0.
-- Regolazioni da provare per prime: pianifica 1–2 pasti di avanzi a settimana, costruisci la lista a partire dai volantini delle offerte e confronta i prezzi unitari; prediligi frutta/verdura surgelata/in scatola quando è l’acquisto migliore. (MyPlate Make a Plan; Shop Smart)
+Per confronto, la guida commerciale di [Money.it](https://www.money.it/quanto-spendere-per-spesa-settimanale-e-mensile) (giugno 2026) indica 60-80 € a settimana per un single, 100-130 € per una coppia e 160-210 € per una famiglia di quattro.
 
-Scenario 3: Una persona, orari irregolari, livello Thrifty
-- Impostazione: Persone = 1. Pasti per persona = 21 − 7 pasti fuori = 14. Indice Prezzo = Thrifty. Scegli 0,80 come punto semplice all’interno di 0,64–0,94. Fattore dimensione per 1 persona = +20% → 1,20.
-- Indice settimanale: 1 × 14 × 0,80 × 1,20 = 13,44.
-- Indice mensile: 13,44 × 4,33 ≈ 58,2.
-- Mossa di stabilità: blocca questo per quattro settimane. Se i reali superano, verifica se hai sovrastimato i “Pasti a casa”, poi premi la leva “Prezzo” con sostituzioni a marche del distributore e prezzi unitari. (Iowa State; CDC)
+La fascia prudente richiede più pianificazione. Quella ampia è più realistica con figli adolescenti, diete particolari o molto prodotto fresco.
 
-Modalità di fallimento (e come evitarle)
-- Contare pasti di fantasia: pianificare 21 quando la tua settimana reale è 16 a casa farà sballare. Usa l’aggiustamento 1/21 per ogni pasto fuori. (Iowa State)
-- Ignorare le economie di scala: i nuclei più grandi hanno vere efficienze pro capite. Usa i fattori USDA (+20% fino a −10%). (USDA Food Plans)
-- Mescolare i livelli: se un adulto mangia come “Moderate” e un altro preferisce “Liberal”, dividi “Prezzo” per persona o scegli un indice misto e traccia. Il metodo lo consente.
-- Deriva dell’inflazione: i prezzi del cibo per consumo domestico cambiano moderatamente nel tempo. Controlla un nuovo piano mensile USDA circa una volta a trimestre e mantieni “Prezzo” stabile per un blocco di quattro settimane. (USDA ERS; USDA Food Plans)
-- Perdita dovuta agli sprechi: prodotti non utilizzati e avanzi dimenticati aumentano silenziosamente il tuo “Prezzo” realizzato. Attacca lo spreco con controlli di inventario, avanzi e buone abitudini di conservazione. (EPA; MyPlate Make a Plan)
+## Come contare i Pasti senza sbagliare
 
-Le tue due grandi leve su “Prezzo”
+Una settimana ha 21 pasti a persona: 7 colazioni, 7 pranzi e 7 cene. Togli quelli che non escono dalla tua cucina, come mensa, bar, ristorante o cene da parenti. Il pranzo portato da casa invece conta.
 
-1) Prima le marche del distributore (fa risparmiare tempo e percentuale)
-- I risparmi tipici sono del 20–30% rispetto alle marche famose. È una riduzione diretta del tuo indice “Prezzo” senza cambiare i pasti. (CDC)
-- Mossa pratica: imposta come predefinita la marca del distributore a meno che un controllo del prezzo unitario non dica diversamente. Usa etichette come “scambio marca del distributore” per individuare i successi nel mese.
+Attenzione: la media Istat comprende già famiglie che ogni tanto mangiano fuori. Se usi 2,09 € e togli tutti i pasti fuori, il budget rischia di essere troppo basso. Conviene procedere in due tempi:
 
-2) Prezzo unitario + alternative surgelate/in scatola
-- Confronta il costo per oncia/libbra; passa all’opzione con il prezzo unitario più basso che svolge il compito nella tua ricetta. (MyPlate Shop Smart)
-- Frutta e verdura surgelate o in scatola possono eguagliare la nutrizione e spesso battere il prezzo, soprattutto fuori stagione. Usale per mantenere “Prezzo” stabile quando il fresco sale. (MyPlate Shop Smart)
-- Costruisci le liste a partire dalle offerte e pianifica gli avanzi prima di fare la spesa; questo trasforma l’intenzione in un “Prezzo” realizzato più basso. (MyPlate Make a Plan)
+1. **Primo mese:** usa 21 pasti e il prezzo della tabella. Ottieni un tetto di partenza.
+2. **Dal secondo mese:** conta i pasti reali e calcola il tuo prezzo con gli scontrini.
 
-Riduci i tuoi “Pasti” senza mangiare meno
-- Pianifica avanzi intenzionali: cucinare una volta per mangiare due volte. In molte famiglie, è almeno una riduzione di un pasto per persona a settimana. (MyPlate Make a Plan)
-- Usa la regola 1/21 per le uscite a cena così il piano spesa si riduce proporzionalmente. (Iowa State)
+**Il tuo Prezzo = spesa di 4 settimane ÷ (persone × pasti a casa a settimana × 4)**
 
-Lo spreco è la tassa nascosta
-- Il costo dello spreco alimentare è elevato sia a livello pro capite sia familiare. Ridurre lo spreco è una delle vie più rapide per colmare il divario tra obiettivo e reali. (EPA)
-- Tattiche che funzionano: inventario prima, conservazione corretta, pianifica di usare gli avanzi. (EPA; MyPlate Make a Plan)
+### Esempio ipotetico: quattro persone, pranzi fuori nei giorni feriali
 
-Imposta, esegui, affina (ciclo di 4 settimane)
-Settimana 0 — Imposta
-- Scegli il livello: seleziona Thrifty/Low/Moderate/Liberal in base agli USDA Food Plans. Traduce in un Indice Prezzo semplice (es., Moderate = 1,00).
-- Conta i Pasti: 21 meno i pasti fuori per persona; scrivilo.
-- Applica il fattore di dimensione: usa gli aggiustamenti USDA per dimensione del nucleo.
-- Calcola l’obiettivo settimanale, poi mensile (× 4,33). Imposta un tetto di categoria.
+- Pasti a casa: 21 − 5 = 16 a persona, quindi 64 a settimana in tutto.
+- Scontrini di quattro settimane: 720 €.
+- Prezzo reale: 720 ÷ 256 pasti = 2,81 €.
+- Nuovo budget: 64 × 2,81 € ≈ 180 € a settimana, circa 779 € al mese.
 
-Settimane 1–4 — Esegui
-- Registra ogni spesa. Mantieni le note brevi: marca del distributore? prezzo unitario? piano avanzi?
-- Se condividi la casa, fate registrare a tutti sulla stessa categoria per avere un quadro accurato.
+Ora il budget segue la vita vera. In una settimana con soli 40 pasti a casa scende a circa 112 €. Con ospiti a cena aggiungi un pasto per ciascuno. Per i menù di Natale e Capodanno, più cari del solito, è meglio un [budget separato per le feste](https://monee-app.com/it/blog/spesa-per-le-feste-come-fare-il-budget-senza-esagerare/).
 
-Fine della settimana 4 — Affina
-- Confronta reale vs obiettivo.
-- Se reale > obiettivo:
-  - Per prima cosa, spingi la leva “Prezzo”: predefinisci marche del distributore, sostituzioni a prezzo unitario, surgelati/in scatola quando più economici, offerte locali tramite Shop Simple. (CDC; MyPlate Shop Smart)
-  - Poi, verifica il realismo dei “Pasti”: i pasti fuori sono stati più alti del previsto? Applica l’aggiustamento 1/21 il mese prossimo. (Iowa State)
-  - Terzo, riduci lo spreco: pianifica avanzi, conserva meglio, usa uno scaffale “mangia‑me”. (EPA; MyPlate Make a Plan)
-- Se reale < obiettivo:
-  - Sei stabile. Mantieni il livello e rivedi tra un trimestre o quando la vita cambia.
+## Con 200 franchi o 200 euro a settimana, come organizzo la spesa per quattro persone?
 
-Variante più sicura (quando la vita è caotica)
-Aggiungi una protezione: limita “Prezzo” a un livello e bloccalo per quattro settimane; non inseguire le offerte settimanali oltre i controlli del prezzo unitario. Poi regola un solo cursore il mese successivo:
-- Mese A: fissa “Prezzo”, regola “Pasti” per adattarli al tuo programma reale.
-- Mese B: mantieni “Pasti”, rivaluta “Prezzo” con i dati mensili USDA aggiornati se necessario. (USDA Food Plans; contesto ERS)
+In entrambi i casi hai 200 ÷ (4 × 21) = 2,38 a pasto per persona. Il margine però cambia molto da un Paese all'altro.
 
-Moltiplicatori di riferimento rapido
+- **In Italia, 200 €** a settimana sono circa 866 € al mese, il 14% in più della media Istat per quattro persone. È un budget nella norma, con un po' di margine.
+- **In Svizzera, 200 franchi** bastano appena. Le linee guida di Budgetberatung Schweiz, [riportate da Rappn](https://rappn.ch/en/family-of-four-grocery-budget-switzerland), prevedono 850-1'100 franchi al mese per due adulti e due bambini, secondo il reddito. Sono circa 196-254 franchi a settimana, più un supplemento per i figli dai 12 anni.
 
-- Pasti per persona a settimana: 21 − pasti fuori (regola 1/21 per aggiustamenti mensili) (Iowa State)
-- Livello di prezzo (pasti adulti, relativo a Moderate):
-  - Thrifty ≈ 0,64–0,94×
-  - Low‑Cost ≈ 0,69–0,94×
-  - Moderate = 1,00×
-  - Liberal ≈ 1,07–1,44×
-  (Intervalli piano USDA agosto 2025)
-- Fattore dimensione nucleo familiare:
-  - 1: +20% (1,20)
-  - 2: +10% (1,10)
-  - 3: +5% (1,05)
-  - 4: 0% (1,00)
-  - 5–6: −5% (0,95)
-  - 7+: −10% (0,90)
-  (Metodologia USDA Food Plans)
+Per dividere i 200 puoi partire da come spendono in media le famiglie in Italia. Le quote sono calcolate sulle [voci di spesa Istat 2025 riportate da Spesotto](https://spesotto.app/guide/quanto-si-spende-al-mese-per-la-spesa). Descrivono le abitudini, non una dieta consigliata.
 
-Piccola metafora visiva da ricordare
-Tre cursori: Persone | Pasti | Prezzo
-- Persone: quante “piatti”
-- Pasti: quanto spesso li riempi (su 21)
-- Prezzo: quanto “pieno” è ciascun piatto in termini di costo (livello)
-Blocca un cursore ogni mese. Regola gli altri due solo quando la matematica te lo indica.
+| Voce | Quota media | Su 200 a settimana |
+|---|---|---|
+| Carne | 21% | 42 |
+| Pesce | 8% | 16 |
+| Pane, pasta e cereali | 15% | 30 |
+| Verdura, patate e legumi | 13% | 25 |
+| Frutta | 8% | 17 |
+| Latticini e uova | 12% | 25 |
+| Tutto il resto (olio, caffè, acqua, dolci, piatti pronti) | 22% | 45 |
 
-Casi limite e come gestirli
-- Adulti e bambini insieme: i piani USDA pubblicano costi mensili specifici per età. Se vuoi più precisione, puoi basare “Prezzo” sulla fascia d’età di ciascuno dai rapporti, poi sommare. Se sembra pesante, usa il fattore di dimensione familiare e rivedi dopo un mese. (PDF USDA Food Plans)
-- Viaggi e festività: tratta quelle settimane come minori “Pasti” a casa; riusa la regola 1/21 per ogni pasto fuori. (Iowa State)
-- Differenze regionali di prezzo: usa lo strumento MyPlate Shop Simple per trovare offerte locali che riducano il “Prezzo” scelto senza cambiare livello. (MyPlate Shop Simple)
-- Inflazione o deflazione rapida: se il movimento dei prezzi accelera, riduci il periodo di blocco a due settimane e consulta gli ultimi rapporti mensili USDA; altrimenti, il mensile va bene. (USDA ERS; USDA Food Plans)
+Un modo semplice di gestirli, come guida redazionale:
 
-Mettere tutto insieme: una formula da mantenere
-- Budget (settimanale) = Persone × Pasti × Prezzo × FattoreDimensione
-- Budget (mensile) = Budget (settimanale) × 4,33
-- Ordine di regolazione: prima Prezzo (marche del distributore, prezzo unitario, surgelati/in scatola), poi realismo dei Pasti (1/21), infine Spreco (inventario + avanzi).
+1. **150 per la spesa principale**, con lista e menù della settimana.
+2. **30 per il fresco** a metà settimana: frutta, verdura, pane, latte.
+3. **20 di riserva** per imprevisti o scorte in offerta.
 
-Questo è un sistema in una pagina. Nessun foglio di calcolo necessario. Solo tre cursori e un controllo ogni quattro settimane.
+Se il totale non torna, comincia dalle voci più pesanti. Sostituire uno o due piatti di carne con legumi o uova incide più che rinunciare al caffè. Per il menù può aiutarti una [rotazione di 10 pasti economici](https://monee-app.com/it/blog/pianificazione-dei-pasti-con-un-budget-crea-una-rotazione-di-10-pasti-per-ridurre-i-costi-della-spesa/).
 
-## Fonti:
-- [USDA FNS — Rapporti sul costo mensile del cibo (panoramica)](https://www.fns.usda.gov/research/cnpp/usda-food-plans/cost-food-monthly-reports)
-- [USDA Thrifty Food Plan — Agosto 2025 (costi pro capite; famiglia di riferimento; metodo)](https://www.fns.usda.gov/sites/default/files/resource-files/cnpp-costfood-tfp-august2025.pdf)
-- [USDA Low/Moderate/Liberal Plans — Agosto 2025 (intervalli di costo adulti; metodo; fattori di dimensione)](https://www.fns.usda.gov/sites/default/files/resource-files/cnpp-costfood-3levels-august2025.pdf)
-- [USDA Food Plans — Panoramica (piani, aggiornamenti, rivalutazione 2021)](https://www.fns.usda.gov/research/cnpp/usda-food-plans)
-- [USDA ERS — Food Price Outlook (risultati riassuntivi 2025)](https://www.ers.usda.gov/index.php/data-products/food-price-outlook/summary-findings)
-- [USDA ERS Amber Waves — L’inflazione dei prezzi alimentari è rallentata nel 2023 e 2024](https://www.ers.usda.gov/amber-waves/2025/june/food-price-inflation-slowed-in-2023-and-2024)
-- [Iowa State Spend Smart. Eat Smart. — What You Spend (metodo 1/21; calcolatore)](https://spendsmart.extension.iastate.edu/plan/what-you-spend/)
-- [Iowa State Spend Smart. Eat Smart. — Traccia le spese alimentari](https://spendsmart.extension.iastate.edu/plan/track-food-expenses/)
-- [MyPlate — Shop Smart (prezzo unitario; alternative surgelate/in scatola)](https://www.myplate.gov/eat-healthy/healthy-eating-budget/shop-smart)
-- [MyPlate — Make a Plan (pianificazione dei pasti; avanzi; lista della spesa)](https://www.myplate.gov/eat-healthy/healthy-eating-budget/make-plan)
-- [MyPlate — Shop Simple (strumento di risparmio alimentare locale)](https://www.myplate.gov/app/shopsimple)
-- [CDC — 6 consigli per mangiare sano con un budget (risparmi marca del distributore)](https://www.cdc.gov/diabetes/healthy-eating/6-tips-eating-healthy-on-budget.html)
-- [EPA — Stima del costo dello spreco alimentare (livello consumatore)](https://www.epa.gov/land-research/estimating-cost-food-waste-american-consumers)
-- [EPA — Prevenire lo spreco di cibo a casa (azioni pratiche)](https://www.epa.gov/recycle/preventing-wasted-food-home)
-- [NC Cooperative Extension — Pianificare il budget alimentare](https://orange.ces.ncsu.edu/2024/10/planning-your-food-budget/)
+## Come abbassare il Prezzo senza saltare i pasti
+
+### Scegli bene dove compri
+
+Altroconsumo ha confrontato [1.158 punti vendita in 67 città italiane](https://www.altroconsumo.it/alimentazione/fare-la-spesa/news/indagine-supermercati-convenienti-2026) tra febbraio e marzo 2026. Per una famiglia di quattro persone stima una spesa di 9.450 € l'anno. Il dato comprende anche [prodotti di uso quotidiano](https://www.greenme.it/lifestyle/sai-cosa-compri/prodotti-a-marchio-del-supermercato-ecco-dove-si-risparmia-di-piu-nel-2026-secondo-altroconsumo/), quindi non va confrontato direttamente con quello Istat.
+
+Il [risparmio massimo stimato](https://www.puntovendita.info/Primo-Piano/supermercati-la-classifica-altroconsumo-2026-risparmio-annuo-fino-a-3-790-euro-scegliendo-l-insegna-giusta.html) dipende da cosa metti nel carrello:
+
+| Tipo di spesa (famiglia di 4, Italia) | Insegna più conveniente | Risparmio massimo all'anno |
+|---|---|---|
+| Prodotti più economici | Eurospin | 3.790 € |
+| Marca del supermercato | Spazio Conad | 3.305 € |
+| Spesa mista al discount | Eurospin e In's | 2.790 € |
+| Solo prodotti di marca | Ipercoop e Spazio Conad | 420 € |
+| Spesa mista in super e ipermercati | Dok | 245 € |
+
+Sono valori massimi, non un risparmio garantito. Il messaggio è chiaro: conta più **che cosa** compri che cercare lo stesso prodotto di marca altrove. Prova la marca del supermercato sui prodotti base, come pasta, passata, latte, farina e legumi. Non abbiamo trovato un dato italiano affidabile sullo sconto medio rispetto alla grande marca, quindi confronta i cartellini.
+
+### Guarda il prezzo al chilo
+
+In Italia i negozi devono esporre, oltre al prezzo di vendita, il [prezzo per unità di misura](https://www.brocardi.it/codice-del-consumo/parte-ii/titolo-ii/capo-iii/sezione-i/art14.html), salvo alcune eccezioni. Lo prevede l'articolo 14 del Codice del consumo. L'obbligo vale anche per volantini e cataloghi che riportano il prezzo di vendita.
+
+Confronta sempre €/kg o €/litro, non il prezzo della confezione. Il formato famiglia non è automaticamente il più conveniente. Per frutta e verdura fuori stagione controlla anche i surgelati.
+
+### Butta meno cibo
+
+Secondo il rapporto Waste Watcher di settembre 2026, in Italia ogni persona spreca in casa [493,7 grammi di cibo a settimana, circa 112 € l'anno](https://www.money.it/come-non-sprecare-cibo-consigli-per-risparmiare). Per quattro persone sono circa 448 € l'anno, cioè quasi 9 € a settimana.
+
+- Controlla frigo e dispensa prima di scrivere la lista.
+- Prevedi una cena a settimana con gli avanzi.
+- Metti davanti ciò che scade prima.
+- Leggi bene le date: [«da consumarsi entro» riguarda la sicurezza, «preferibilmente entro» la qualità](https://efsa.europa.eu/it/safe2eat/food-date-labelling). Nel secondo caso il prodotto, se conservato bene, spesso è ancora buono dopo la data.
+
+## Il ciclo di 4 settimane
+
+**Prima di iniziare.** Scegli Persone, Pasti e Prezzo e scrivi il totale settimanale. Decidi anche che cosa conta come «spesa»: solo cibo, oppure anche detersivi e igiene. Poi non cambiare criterio.
+
+**Settimane 1-4.** Registra ogni scontrino, compresi mercato, panetteria e consegne a domicilio. Se avanzi 10 €, portali alla settimana dopo.
+
+**Alla fine.** Confronta spesa reale e budget:
+
+- **Hai speso di più?** Controlla prima i pasti: ne hai cucinati più del previsto? Se il numero era giusto, lavora sul prezzo. Nell'esempio sopra, passare da 2,81 € a 2,60 € a pasto riduce la spesa di circa 59 € al mese.
+- **Hai speso di meno?** Mantieni il budget per un altro mese, poi abbassalo se il risultato si ripete.
+- **Le settimane sono molto diverse tra loro?** Tieni fisso il Prezzo e cambia solo il numero di pasti. Per snack e acquisti fuori lista puoi fissare un [piccolo budget per la spesa extra](https://monee-app.com/it/blog/come-fissare-un-budget-settimanale-per-la-spesa-extra/).
+
+### Come seguirlo con Monee
+
+In [Monee](https://monee-app.com) crei una categoria «Spesa», imposti il budget e vedi subito quanto resta. Puoi riportare avanzi e sforamenti al periodo successivo. Se fate la spesa in più persone, un conto condiviso raccoglie tutto in un unico budget, anche tra iPhone e Android. Una nota come «marca del supermercato» o «ospiti» ti aiuta a capire il mese. Monee è gratis, senza pubblicità e senza registrazione.
+
+## Domande frequenti
+
+### Quanto spende al mese una coppia per la spesa?
+
+In Italia, nel 2025, una famiglia di due persone ha speso in media 566,63 € al mese per alimentari e bevande analcoliche, circa 131 € a settimana.
+
+### Che percentuale dello stipendio va alla spesa?
+
+Money.it suggerisce [il 15-20% del reddito netto](https://www.money.it/quanto-spendere-per-spesa-settimanale-e-mensile). È una regola orientativa: con un reddito basso o una famiglia numerosa la quota può essere più alta. Persone × Pasti × Prezzo parte invece da quanto mangiate davvero.
+
+### I bambini contano come una persona intera?
+
+Per iniziare sì, perché le medie Istat contano i componenti senza distinguere l'età. Dal secondo mese il prezzo ricavato dai tuoi scontrini riflette già le porzioni reali.
+
+### Ogni quanto aggiorno il budget?
+
+Ricalcola il Prezzo ogni tre mesi, oppure subito se cambia qualcosa: un trasloco, un figlio, più lavoro da casa o rincari evidenti sui prodotti che compri spesso.
+
+## Fonti
+
+- [Istat – Spese per consumi delle famiglie, anno 2025](https://www.istat.it/comunicato-stampa/spese-per-consumi-delle-famiglie-anno-2025/)
+- [QuantoSpendo – Spesa delle famiglie per numero di componenti, su dati Istat 2025](https://quantospendo.app/quanto-spende-famiglia-italiana-al-mese)
+- [Spesotto – Spesa alimentare per area e per voce, su dati Istat 2025](https://spesotto.app/guide/quanto-si-spende-al-mese-per-la-spesa)
+- [Il Sole 24 Ore – Inflazione di novembre 2026, dati definitivi Istat](https://www.ilsole24ore.com/art/inflazione-istat-rivede-ribasso-stima-novembre-54percento-AJl2DknC)
+- [Money.it – Quanto spendere per la spesa settimanale](https://www.money.it/quanto-spendere-per-spesa-settimanale-e-mensile)
+- [Rappn – Budget per la spesa di una famiglia di quattro persone in Svizzera](https://rappn.ch/en/family-of-four-grocery-budget-switzerland)
+- [Altroconsumo – Indagine supermercati 2026](https://www.altroconsumo.it/alimentazione/fare-la-spesa/news/indagine-supermercati-convenienti-2026)
+- [greenMe – Prodotti a marchio del supermercato, indagine Altroconsumo 2026](https://www.greenme.it/lifestyle/sai-cosa-compri/prodotti-a-marchio-del-supermercato-ecco-dove-si-risparmia-di-piu-nel-2026-secondo-altroconsumo/)
+- [Punto Vendita – Classifica Altroconsumo 2026 e risparmi per paniere](https://www.puntovendita.info/Primo-Piano/supermercati-la-classifica-altroconsumo-2026-risparmio-annuo-fino-a-3-790-euro-scegliendo-l-insegna-giusta.html)
+- [Brocardi – Codice del consumo, articolo 14](https://www.brocardi.it/codice-del-consumo/parte-ii/titolo-ii/capo-iii/sezione-i/art14.html)
+- [Money.it – Spreco alimentare, dati Waste Watcher 2026](https://www.money.it/come-non-sprecare-cibo-consigli-per-risparmiare)
+- [EFSA – Le date sulle etichette alimentari](https://efsa.europa.eu/it/safe2eat/food-date-labelling)

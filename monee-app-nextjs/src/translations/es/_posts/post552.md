@@ -1,111 +1,150 @@
 ---
 title: "¿Cuánto dinero se regala en un bautizo?"
-excerpt: "¿No sabes cuánto dinero poner en el sobre de un bautizo? Compara los importes habituales en EE. UU. (25-50 USD para la mayoría de los invitados y a menudo 100 USD o más para los padrinos), Reino Unido y Alemania, con consejos sencillos para presupuestos ajustados."
-keywords: "cuánto dinero se regala en un bautizo, cuánto dinero dar en un bautizo, regalo de bautizo en dinero, regalo de los padrinos de bautizo, sobre para bautizo, cuánto regalar en un bautizo"
-seoTitle: "Cuánto dinero regalar en un bautizo según parentesco"
-metaDescription: "El dinero que se regala en un bautizo depende del parentesco: en EE. UU., suelen ser 25-50 USD para invitados y 100 USD o más para padrinos."
+excerpt: "¿No sabes cuánto poner en el sobre de un bautizo? Compara los importes orientativos en España, en euros, y en México, en pesos, para conocidos, amigos, familiares y padrinos, con consejos para presupuestos ajustados."
+keywords: "cuánto dinero se regala en un bautizo, cuánto dinero dar en un bautizo, regalo de bautizo en dinero, cuánto dan los padrinos en un bautizo, sobre para bautizo, regalo de bautizo España, regalo de bautizo México"
+seoTitle: "Cuánto dinero regalar en un bautizo (España y México)"
+metaDescription: "Para regalar dinero en un bautizo, lo habitual son unos 50 € por invitado en España y de 300 a 800 pesos en México. Mira los importes por parentesco."
+modified: "2026-12-26"
 ---
-**Cuánto dinero regalar en un bautizo depende sobre todo de tu relación con la familia y de las costumbres del lugar. Como referencia, entre 25 y 50 USD es una cantidad razonable para la mayoría de los invitados en EE. UU.; los amigos cercanos y familiares suelen dar entre 50 y 150 USD, y los padrinos, 100 USD o más.** En el Reino Unido, lo orientativo suele ser entre 10 y 50 £. En Alemania, los amigos suelen dar entre 10 y 30 €, aproximadamente.
+**En España, un invitado que va solo suele regalar unos 50 € en un bautizo; los tíos, abuelos y padrinos, entre 100 y 200 €. En México, la referencia es de 300 a 500 pesos para conocidos, de 500 a 800 pesos para amigos de los papás y de 1,000 a 2,500 pesos para familiares cercanos.** Los padrinos mexicanos no tienen una cifra fija: a menudo pagan el ropón, la vela o el bolo, además del regalo o en lugar de él.
 
-Son costumbres, no reglas. Proceden de guías de regalos, comercios y un banco, no de encuestas sobre lo que la gente da en realidad. Nadie va a cotejar tu sobre con una tabla, y es muy posible que el protagonista se pase toda la celebración durmiendo.
+Son costumbres, no reglas. No hemos encontrado encuestas ni estadísticas oficiales sobre lo que se da en realidad: las cifras proceden de guías comerciales de regalos y celebraciones. Nadie va a cotejar tu sobre con una tabla, y es muy posible que el protagonista se pase toda la fiesta durmiendo.
 
-## Cuánto se suele regalar en un bautizo en EE. UU.
+## Cuánto se regala según tu relación
 
-Estos rangos combinan dos guías estadounidenses de 2026, de [White Loft](https://shopwhiteloft.com/blogs/news/what-to-give-for-a-baptism-when-youre-not-sure-of-the-etiquette) y [PocketWell](https://www.pocketwellapp.com/blog/baptism-money-gift-etiquette-us). Ambas empresas venden productos o servicios relacionados con los regalos, así que toma las cifras como una orientación aproximada.
-
-| Tu relación | Rango habitual en EE. UU. |
-|---|---|
-| Compañero de trabajo o vecino | 20-30 USD, o solo una tarjeta |
-| Amigo de la familia o pariente lejano | 25-50 USD |
-| Amigo cercano de los padres | 50-100 USD |
-| Tía o tío | 50-150 USD |
-| Padrino o madrina | 100-250 USD |
-| Abuelo o abuela | 100-300 USD o más |
-
-Otras guías estadounidenses son más flexibles. Shutterfly sitúa el [rango habitual entre 20 y 100 USD](https://www.shutterfly.com/ideas/baptism-gift-etiquette/), según tu relación. LoveToKnow sugiere [entre 100 y 150 USD para los padrinos](https://www.lovetoknow.com/parenting/baby/baptism-etiquette), unos 50 USD para la familia cercana y cualquier cantidad para los demás invitados.
-
-**¿Bastan 50 USD?** Para la mayoría de los invitados en EE. UU., sí. Solo quedan por debajo del rango habitual si eres padrino, madrina, abuelo o abuela, e incluso entonces tu presupuesto es lo primero.
-
-## Importes habituales en el Reino Unido y Alemania
-
-No te limites a convertir las cifras de EE. UU. Las costumbres locales son distintas.
-
-### Reino Unido
-
-Wicked Uncle, una tienda de regalos británica, dice que los regalos de bautizo [suelen costar entre 10 y 50 £](https://www.wickeduncle.co.uk/blog/?p=15291). Los amigos y parientes lejanos tienden a situarse en la parte baja, y los padrinos y abuelos, en la parte alta.
-
-Su regla general resulta práctica: gasta más o menos lo mismo que en un regalo de cumpleaños. Otra tienda británica, Dotty About Paper, sugiere [hasta 100 £ por parte de la familia](https://www.dottyaboutpaper.co.uk/blogs/event-planning/money-give-christening), aunque ese consejo es de 2020.
-
-### Alemania
-
-| Tu relación | [Sparkasse](https://www.sparkasse.de/aktuelles/weihnachten-geldgeschenke.html) (banco) | [familie.de](https://www.familie.de/feiern/geldgeschenk-zur-taufe-originelle-verpackungen-kaufen-oder-nachbasteln--01JKT7AAXYTBFRJ50KA71NWFPC) (web sobre crianza, 2025) |
+| Tu relación | España (euros) | México (pesos mexicanos) |
 |---|---|---|
-| Conocidos | Unos 10-20 € | 10-30 € |
-| Amigos | Unos 20-30 € | 10-30 € |
-| Padrinos | Desde 30 € | 50-100 € |
-| Abuelos y familia cercana | Desde 30 € | Desde 100 € |
+| Conocido, vecino o compañero de trabajo | 30-50 € | $300-$500 |
+| Amigo de los padres | 50-100 € | $500-$800 |
+| Tíos | 100-200 € | $1,000-$2,500 |
+| Abuelos | 100-200 € o más | Sin cifra fija; según la costumbre familiar |
+| Padrinos | 100-200 € | Sin cifra fija; suelen dar más o pagar algo concreto |
 
-La diferencia entre las dos columnas demuestra lo flexibles que son en realidad estas «normas».
+**Fuentes de la tabla.** España: guías de [Felizia](https://felizia.es/blog/bodas/cuanto-dinero-dar-en-un-bautizo-guia-2025-practica) (junio de 2025) y [BabyWish](https://babywish.app/es/blog/ideas-de-regalos-para-bautizo) (actualizada en octubre de 2026), que toma sus rangos de la primera. México: guía de [De mi para ti](https://demiparati.mx/blog/mesa-de-regalos-bautizo), una plataforma de mesas de regalos (octubre de 2026). Es la única fuente con importes en pesos por parentesco que hemos localizado, así que tómala como orientación.
 
-## Cómo decidir cuánto dar
+No conviertas euros en pesos ni al revés: cada columna refleja las costumbres de su país. Si vives en otro país de Latinoamérica, tampoco traslades estas cifras. Pregunta a alguien de la familia qué es lo normal allí.
 
-Si llevas un rato mirando el sobre y dándole demasiadas vueltas, responde a estas cuatro preguntas:
+### ¿Es poco dar 50 € en España?
 
-1. **¿Qué tan cercana es la relación?** Esto importa más que el lugar, el bufé o lo bonita que fuera la invitación.
-2. **¿Cuánto te puedes permitir?** Elige una cantidad que no te obligue a pagar facturas con la tarjeta de crédito ni te deje sin dinero antes de cobrar.
-3. **¿Cuánto te cuesta ya ese día?** El viaje, el hotel y los días sin trabajar son gastos reales. No pasa nada por dar menos debido a ellos.
-4. **¿Qué es lo normal en esta familia?** Las costumbres varían según la cultura y la comunidad. Si tienes dudas, pregunta a algún familiar que vaya a asistir.
+No, si vas solo y no eres familiar directo. [Fluxenna](https://fluxenna.com/blogs/fluxenna-es/que-regalar-bautizo-guia-2026-presupuesto), una tienda de regalos, también sitúa en unos 50 € la aportación de un invitado individual (agosto de 2026).
 
-Esa última conversación puede resultar incómoda. Prueba con: «Estamos pensando en dar unos 40 USD para el bautizo. ¿Te parece adecuado para tu familia?». Son cinco segundos de incomodidad en lugar de una semana de conjeturas.
+Otras guías comerciales, sin fecha visible, muestran lo flexible que es la «norma»:
 
-Un ejemplo hipotético: eres un amigo cercano y normalmente darías 75 USD, pero el billete de tren cuesta 60 USD. Dar 30 USD con una nota cariñosa es perfectamente razonable. No hace falta que incluyas el recibo del tren.
+- [Musaxa](https://www.musaxa.com/que-regalar-bautizo-invitado/) propone solo 30-50 € para amigos íntimos y 50-150 € para familiares próximos y padrinos.
+- [Billetearte](https://billetearte.com/regalar-en-bautizo) sube a 100-300 € para abuelos y tíos.
 
-## ¿Y si eres el padrino o la madrina?
+### ¿Está bien dar 500 pesos en México?
 
-De los padrinos se suele esperar algo más personal o más generoso. Aun así, que te pidan ser padrino o madrina no es una factura.
+Sí. Es el tope del rango para un conocido y el punto de partida para un amigo de los papás. Si eres tío, tía, primo o prima, la referencia empieza en 1,000 pesos, siempre que tu bolsillo lo permita.
 
-Una parroquia de la Iglesia de Inglaterra lo expresa muy bien: los regalos más importantes son [tu tiempo, tu presencia y tus oraciones](https://www.achurchnearyou.com/church/15168/page/85282/view/).
+## ¿Cuánto dan las parejas y las familias?
 
-Si el rango habitual es demasiado alto para ti, puedes:
+Lo normal es un solo regalo por hogar.
 
-- Combinar un pequeño recuerdo, como una Biblia infantil o un objeto grabado, con una cantidad modesta de dinero.
-- Compartir un regalo más grande con el otro padrino o madrina.
-- Escribirle al niño o a la niña una carta para que la abra cuando sea mayor.
+- **España:** Felizia propone [80-100 € por pareja y 100-120 € si vais con niños pequeños](https://felizia.es/blog/bodas/cuanto-dinero-dar-en-un-bautizo-guia-2025-practica). Fluxenna sube a [130-150 € por pareja](https://fluxenna.com/blogs/fluxenna-es/que-regalar-bautizo-guia-2026-presupuesto).
+- **México:** no hemos encontrado una cifra fiable por pareja. Como valor orientativo de nuestra redacción, puedes calcular 1.5 veces el importe individual: entre 750 y 1,200 pesos para una pareja de amigos.
 
-Recuerda que este puede ser el primero de muchos regalos. Una cantidad que puedas asumir con comodidad es mejor que un estreno por todo lo alto que luego no puedas mantener.
+Basta una tarjeta con los nombres de todos. Los niños no necesitan sobre propio.
 
-## ¿Las parejas y familias dan más?
+## ¿Cuánto ponen el padrino y la madrina?
 
-Lo normal es un regalo conjunto por hogar. White Loft sugiere [aproximadamente 1,5 veces la cantidad de un invitado](https://shopwhiteloft.com/blogs/news/what-to-give-for-a-baptism-when-youre-not-sure-of-the-etiquette) para una pareja o familia en EE. UU. Si un invitado diera 40 USD, serían unos 60 USD en conjunto.
+### En España
 
-Pongan los nombres de todos en una sola tarjeta. Tus hijos no necesitan sobres propios.
+El rango más citado es de 100 a 200 € por padrino o madrina, aunque algunas guías empiezan en 50 €. Antes de decidir, aclara con los padres si también esperan que pagues algo de la celebración: el reparto cambia de una familia a otra.
+
+### En México
+
+Aquí el sobre es solo una parte. Según [Azteca Jalisco](https://www.aztecajalisco.com/arte-y-cultura/que-regalan-los-padrinos-en-un-bautizo-primera-comunion-y-confirmacion), es costumbre que el padrino compre el ropón, regale una medallita y lance el bolo.
+
+La guía de costos de [Tandazo](https://tandazo.com.mx/blog/cuanto-cuesta-un-bautizo-en-mexico/), una empresa de financiamiento, da estos precios (julio de 2026):
+
+| Gasto en México | Precio orientativo | Quién suele pagarlo |
+|---|---|---|
+| Ropón | $1,500-$6,000 | Padrinos |
+| Vela, concha y cirio | $400-$1,500 | Padrinos |
+| Bolo y recuerdos, en conjunto | $2,500-$7,000 | Padrinos el bolo; papás los recuerdos |
+
+Solo el ropón y el juego de vela suman entre 1,900 y 7,500 pesos. Si ya los pagas tú, un sobre pequeño, o ninguno, es perfectamente razonable. Para hacer tu propia cuenta, sustituye esos precios por los de tu tienda.
+
+El bolo tampoco tiene un mínimo: TV Azteca habla de [monedas de cinco o diez pesos y, a veces, billetes](https://www.tvazteca.com/aztecauno/especiales-azteca/ni-lo-creeras-este-es-el-verdadero-origen-del-bolo-en-los-bautizos-mexicanos), y recuerda que cada padrino da lo que puede o quiere.
+
+### Si se sale de tu presupuesto
+
+Que te pidan ser padrino o madrina no es una factura. La Iglesia católica [no obliga a los padrinos a hacer un regalo](https://www.aztecajalisco.com/arte-y-cultura/que-regalan-los-padrinos-en-un-bautizo-primera-comunion-y-confirmacion). Puedes:
+
+- Combinar un recuerdo sencillo con una cantidad modesta.
+- Compartir los gastos con el otro padrino o madrina.
+- Escribir una carta para que el niño o la niña la abra cuando sea mayor.
+
+## Cómo decidir tu cantidad
+
+1. **¿Qué tan cercana es la relación?** Es el factor que más pesa.
+2. **¿Cuánto te puedes permitir?** Elige una cantidad que no te obligue a endeudarte ni a llegar justo a fin de mes.
+3. **¿Cuánto te cuesta ya ese día?** El viaje, el hotel y la ropa también cuentan.
+4. **¿Cómo es la celebración?** En España, Felizia calcula [30-60 € por persona si es en casa y 60-100 € si hay banquete](https://felizia.es/blog/bodas/cuanto-dinero-dar-en-un-bautizo-guia-2025-practica). En México, la comida cuesta a los papás [entre 350 y 700 pesos por invitado](https://tandazo.com.mx/blog/cuanto-cuesta-un-bautizo-en-mexico/). Es un dato útil, pero no tienes obligación de «pagar tu plato».
+
+**Dos ejemplos hipotéticos:**
+
+- **España:** eres amigo cercano y pensabas dar 75 €, pero el tren cuesta 45 €. Dar 30 € con una nota cariñosa está bien.
+- **México:** pensabas dar 800 pesos, pero el autobús cuesta 400. Un sobre de 400 pesos es un buen detalle.
+
+¿Sigues con dudas? Pregunta a otro invitado de confianza: «Estamos pensando en dar unos 50 €», o «unos 600 pesos», «¿te parece adecuado?». Son cinco segundos de incomodidad en lugar de una semana de conjeturas.
 
 ## ¿Es obligatorio regalar dinero?
 
-No. LoveToKnow señala que los invitados en EE. UU. [no están necesariamente obligados a llevar un regalo](https://www.lovetoknow.com/parenting/baby/baptism-etiquette), aunque es habitual hacerlo. En el Reino Unido, Wicked Uncle dice que [muchos padres no esperan regalos](https://www.wickeduncle.co.uk/blog/?p=15291) y que una tarjeta con un mensaje cuidado es una alternativa adecuada.
+No. La experta en protocolo María José Gómez y Verdú explica en [El Debate](https://www.eldebate.com/familia/20260420/regalo-bautizo-como-hay-vestir-puedo-hacer-fotos-responde-experta-protocoloyetiqueta_408244.html) (España, abril de 2026) que el bautizo no exige obsequio, aunque suele verse como una muestra de afecto. Un libro, una joya sencilla o un objeto personalizado son tan válidos como el dinero.
 
-Si la invitación dice «sin regalos», créetelo. Una tarjeta sigue siendo un detalle bonito.
+Si la invitación dice «sin regalos», créetelo. Y si no puedes asistir, basta con una tarjeta o una pequeña cantidad, si te apetece.
 
-**Si no puedes asistir,** el regalo es opcional. Una tarjeta o una pequeña cantidad enviada en torno a la fecha es más que suficiente.
+## Cómo entregar el sobre
 
-## Cómo entregar el dinero sin momentos incómodos
+- **Cuándo:** [en la celebración posterior a la ceremonia o antes del día](https://www.eldebate.com/familia/20260420/regalo-bautizo-como-hay-vestir-puedo-hacer-fotos-responde-experta-protocoloyetiqueta_408244.html), siempre con un mensaje breve.
+- **A quién:** en mano, al padre o a la madre. Así no queda efectivo sobre una mesa.
+- **Con tu nombre completo:** los padres sabrán a quién dar las gracias.
+- **Por transferencia:** pregunta antes a los padres qué cuenta prefieren.
 
-- **Usa una tarjeta.** Escribe tu nombre completo y un mensaje breve para que los padres sepan a quién dar las gracias.
-- **Espera a la fiesta.** Entrégalo en la celebración posterior, no durante la ceremonia. Si no hay fiesta, dáselo al padre o a la madre después del oficio.
-- **Entrega el efectivo en mano al padre o a la madre.** LoveToKnow aconseja [no dejar dinero en la mesa de regalos](https://www.lovetoknow.com/parenting/baby/baptism-etiquette).
-- **En EE. UU., extiende los cheques a nombre del padre o de la madre.** PocketWell advierte de que los bancos no aceptan un cheque a nombre de un bebé. De todos modos, la firma del bebé aún es mejorable.
-- **Pregunta antes de ingresar dinero en una cuenta de ahorro.** En el Reino Unido, [cualquiera puede aportar dinero a la Junior ISA de un menor](https://www.gov.uk/junior-individual-savings-accounts/add-money-to-an-account), una cuenta de ahorro libre de impuestos. Por lo general, el dinero queda bloqueado hasta que el menor cumple 18 años, así que consúltalo antes con los padres.
+Un mensaje sencillo funciona: «Felicidades por tu bautizo, Emma. Nos hace muy felices celebrarlo contigo. Aquí tienes un pequeño detalle para tu futuro».
 
-¿No sabes qué escribir? Que sea sencillo: «Felicidades por tu bautizo, Emma. Nos hace muy felices celebrarlo contigo. Aquí tienes un pequeño detalle para tu futuro».
+## Si el dinero va a una cuenta del bebé
+
+### España
+
+Si el menor es titular de la cuenta, cada aportación gratuita se considera una donación independiente, según el criterio de la Dirección General de Tributos que recoge [El Español](https://www.elespanol.com/mujer/interiorismo/20261222/irene-gil-abogada-abrir-cuenta-ahorro-hijo-donacion-declarar-hacienda-barbaridad/1003744501822_0.html) (diciembre de 2026). El contribuyente es el menor, y sus padres o representantes hacen el trámite. El plazo general es de 30 días hábiles, con diferencias autonómicas.
+
+En la práctica, la [OCU](https://www.ocu.org/dinero/renta-impuestos/consejos/donacion-impuestos) señala que Hacienda no suele perseguir los regalos de pequeña cuantía, pero eso no es una exención legal. Las reglas varían por comunidad: Madrid, por ejemplo, [bonifica al 100 % las donaciones de hasta 1.000 €](https://www.elespanol.com/mujer/interiorismo/20261222/irene-gil-abogada-abrir-cuenta-ahorro-hijo-donacion-declarar-hacienda-barbaridad/1003744501822_0.html), sumando las del mismo donante en los tres años anteriores. Para importes altos, consulta a la administración tributaria de tu comunidad.
+
+### México
+
+Los donativos de padres y abuelos a hijos y nietos están [exentos de ISR sin límite](https://expansion.mx/finanzas-personales/2026/02/04/ingresos-que-no-pagan-impuestos-sat-2026). Los de otras personas, como tíos, amigos o padrinos sin parentesco en línea recta, lo están hasta tres UMA anuales.
+
+Con la [UMA anual de 2026, de 42,794.64 pesos](https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/uma/uma2026.pdf), el tope es de 128,383.92 pesos (3 × 42,794.64). Se aplica [al total recibido en el año](https://praxiumconsultores.com/blog/que-pasa-si-mis-padres-me-depositan-dinero), no a cada sobre. Un regalo de bautizo normal queda muy por debajo.
 
 ## Planifica el próximo sobre
 
-Los bautizos suelen compartir calendario con bodas, cumpleaños y la colecta de la oficina para alguien a quien has visto dos veces. Las cantidades habituales cambian según la ocasión, así que consulta las guías específicas sobre [cuánto regalar en una boda](https://monee-app.com/es/blog/cuanto-dinero-dar-como-regalo-de-boda/), [regalos de bar y bat mitzvá](https://monee-app.com/es/blog/cuanto-dinero-regalar-en-un-bar-o-bat-mitzva/) y [colectas de la oficina](https://monee-app.com/es/blog/cuanto-dinero-aportar-a-una-colecta-en-la-oficina/).
+Las cantidades cambian según la ocasión, así que consulta también [cuánto dinero dar en una boda](https://monee-app.com/es/blog/cuanto-dinero-dar-como-regalo-de-boda/), [cuánto regalar en un bar o bat mitzvá](https://monee-app.com/es/blog/cuanto-dinero-regalar-en-un-bar-o-bat-mitzva/) y [cuánto aportar a una colecta de la oficina](https://monee-app.com/es/blog/cuanto-dinero-aportar-a-una-colecta-en-la-oficina/).
 
-Un pequeño presupuesto para regalos quita algo de presión. Haz una lista de los eventos que ya conoces, asigna una cantidad aproximada a cada uno y divide el total entre los meses que te quedan. Por ejemplo, 240 USD en regalos a lo largo de un año son 20 USD al mes.
+Haz una lista de los eventos del año, asigna una cantidad a cada uno y divide el total entre los meses que quedan. Por ejemplo, 240 € en regalos a lo largo de un año son 20 € al mes; 3,600 pesos son 300 pesos al mes.
 
 Puedes hacerlo en papel o en una app. En [Monee](https://monee-app.com/), que es gratuita, puedes crear una categoría «Regalos», asignarle un presupuesto y pasar lo que sobre al siguiente período.
 
 ## En resumen
 
-Para la mayoría de los invitados en EE. UU., entre 25 y 50 USD en una tarjeta es un buen detalle para un bautizo. Da más si tienes una relación cercana con la familia y te lo puedes permitir, y menos si no puedes. Es mucho más probable que los padres recuerden que fuiste que si eran 30 o 50 USD.
+En España, 50 € es un buen punto de partida para un invitado que va solo; en México, entre 300 y 800 pesos si eres conocido o amigo. Da más si la relación es cercana y te lo puedes permitir, y menos si no puedes. Es mucho más probable que los padres recuerden que fuiste que la cifra exacta del sobre.
+
+## Referencias
+
+- [Felizia: ¿Cuánto dinero dar en un bautizo? (España, 2025)](https://felizia.es/blog/bodas/cuanto-dinero-dar-en-un-bautizo-guia-2025-practica)
+- [BabyWish: Qué regalar en un bautizo (España, 2026)](https://babywish.app/es/blog/ideas-de-regalos-para-bautizo)
+- [Fluxenna: Qué regalar en un bautizo (España, 2026)](https://fluxenna.com/blogs/fluxenna-es/que-regalar-bautizo-guia-2026-presupuesto)
+- [Musaxa: Qué regalar en un bautizo si eres invitado (España)](https://www.musaxa.com/que-regalar-bautizo-invitado/)
+- [Billetearte: Guía para regalar en un bautizo (España)](https://billetearte.com/regalar-en-bautizo)
+- [El Debate: Regalos y protocolo en un bautizo (España, 2026)](https://www.eldebate.com/familia/20260420/regalo-bautizo-como-hay-vestir-puedo-hacer-fotos-responde-experta-protocoloyetiqueta_408244.html)
+- [El Español: Cuentas de ahorro para hijos y donaciones (España, 2026)](https://www.elespanol.com/mujer/interiorismo/20261222/irene-gil-abogada-abrir-cuenta-ahorro-hijo-donacion-declarar-hacienda-barbaridad/1003744501822_0.html)
+- [OCU: Donación de dinero: ¿toca pagar? (España, 2026)](https://www.ocu.org/dinero/renta-impuestos/consejos/donacion-impuestos)
+- [De mi para ti: Mesa de regalos para bautizo (México, 2026)](https://demiparati.mx/blog/mesa-de-regalos-bautizo)
+- [Tandazo: Cuánto cuesta un bautizo en México (2026)](https://tandazo.com.mx/blog/cuanto-cuesta-un-bautizo-en-mexico/)
+- [Azteca Jalisco: Qué regalan los padrinos en un bautizo (México, 2026)](https://www.aztecajalisco.com/arte-y-cultura/que-regalan-los-padrinos-en-un-bautizo-primera-comunion-y-confirmacion)
+- [TV Azteca: El origen del bolo en los bautizos mexicanos](https://www.tvazteca.com/aztecauno/especiales-azteca/ni-lo-creeras-este-es-el-verdadero-origen-del-bolo-en-los-bautizos-mexicanos)
+- [Expansión: Ingresos que no pagan impuestos (México, 2026)](https://expansion.mx/finanzas-personales/2026/02/04/ingresos-que-no-pagan-impuestos-sat-2026)
+- [Inegi: Valor de la UMA 2026 (México)](https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/uma/uma2026.pdf)
+- [Praxium: Donativos y topes de exención del ISR (México, 2026)](https://praxiumconsultores.com/blog/que-pasa-si-mis-padres-me-depositan-dinero)
