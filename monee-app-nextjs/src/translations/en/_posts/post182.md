@@ -1,217 +1,172 @@
 ---
 title: "Leftover FSA Money? Use It Before You Lose It with a 3‑Step Spend‑Down Checklist"
-excerpt: "A simple rule to avoid forfeiting leftover FSA funds: verify your plan’s exact deadlines, spend down in a smart order, and submit clean claims fast—using a 3‑step checklist and safer fallback."
-keywords: "FSA spend down, use it or lose it, health FSA deadline, FSA carryover, FSA grace period, run-out period, eligible medical expenses, FSA reimbursement, end of year benefits"
+excerpt: "Unused FSA money is usually forfeited at the end of the plan year unless your employer offers a carryover or grace period. Check your deadlines, buy eligible items you can receive in time, and file claims."
+keywords: "how to spend FSA money last minute, unused FSA funds, FSA rollover rules, FSA carryover 2026, FSA grace period, FSA spend down list, FSA run-out period"
+seoTitle: "How to Spend FSA Money Last Minute: 2026 Checklist"
+metaDescription: "Spend FSA money last minute on prescriptions, OTC medicine or eyewear you receive by the deadline. See 2026 rollover rules and how to file claims."
+modified: "2026-12-26"
 ---
-If you have leftover FSA money, here’s the one rule that prevents most “oops, it expired” moments:
+**Unused money in a US health FSA is generally forfeited at the end of the plan year, unless your employer's plan offers a carryover or a grace period.** A plan can offer one of these or neither, [but not both](https://www.irs.gov/publications/p969). If your plan allows carryover, up to [$680 can move from a 2026 plan year into 2027](https://www.mercer.com/insights/law-and-policy/2027-health-fsa-other-health-and-fringe-benefit-limits-now-set/).
 
-**Rule-of-thumb (the “20% Buffer Rule”): Try to be at or below _20% of your yearly election_ with at least _2 pay cycles_ left in your plan year.**
+**To spend it last minute:**
 
-Why 20%? Because IRS guidance ties the *maximum* permitted carryover (when your employer offers carryover) to **20% of the annual salary-reduction limit**. Your plan might allow less—or none. But as a “don’t-get-burned” buffer, 20% is easy to remember and usually conservative. ([irs.gov](https://www.irs.gov/irb/2020-22_IRB?utm_source=openai))
+1. **Confirm your deadlines** and whether you have a carryover or grace period.
+2. **Buy eligible things you already need** and can receive before the deadline, such as prescription refills, over-the-counter medicine, bandages or in-stock contact lenses.
+3. **Save itemized receipts and submit your claims** before the separate claims deadline.
 
-This post is educational only—not individualized tax or financial advice. Always follow your plan’s rules.
+This article covers US health FSAs under federal rules as of December 26, 2026. It is general education, not individualized tax advice. Your plan's own rules can be stricter.
 
----
+## What happens to unused FSA funds at the end of the year?
 
-## First, translate “deadline” into three dates (because FSA has three clocks)
+It depends on which version your employer chose:
 
-Most forfeits happen because people track the wrong “end.”
+| Your plan has | What happens to leftover money | What to do |
+|---|---|---|
+| **Neither option** | You lose what you didn't use for expenses incurred by the end of the plan year. | Aim for a zero balance. |
+| **Carryover** | An amount up to your plan's cap moves to the next plan year. Anything above it is forfeited. | Spend only the amount above the cap. |
+| **Grace period** | You get up to 2½ more months to incur expenses, then lose the rest. | Schedule care or buy what you need within that window. |
 
-1) **Plan year end**: last day you can normally *incur* an expense.  
-2) **Grace period end (if your plan offers it)**: an optional window (up to the 15th day of the 3rd month after plan year end) where you can still *incur* expenses using prior-year funds. ([irs.gov](https://www.irs.gov/irb/2007-39_IRB?utm_source=openai))  
-3) **Run-out (claims) deadline**: the last day you can *submit* claims for expenses you already incurred (during the plan year, and during the grace period if you have one). This run-out period is set by the employer/plan and can be different across plans. ([irs.gov](https://www.irs.gov/irb/2007-39_IRB?utm_source=openai))  
+These rules are set out in [IRS Publication 969](https://www.irs.gov/publications/p969). Your employer [isn't permitted to refund the balance to you](https://www.irs.gov/publications/p969) as cash.
 
-One more key rule most people miss:
+Under the [proposed IRS cafeteria plan regulations](https://www.irs.gov/irb/2007-39_IRB), the employer may keep forfeited amounts or use them for plan administration costs. It may also allocate them among employees on a reasonable and uniform basis.
 
-- **Carryover and grace period don’t stack for health FSAs**—a plan that allows the carryover feature generally cannot also offer the grace period for the health FSA. ([irs.gov](https://www.irs.gov/irb/2020-22_IRB?utm_source=openai))  
+## FSA rollover rules for 2026 and 2027
 
-So your first job is not “spend.” Your first job is: **find out which clock you’re on.**
+| Plan year | Maximum employee contribution | Maximum carryover to the next plan year |
+|---|---|---|
+| **2026** | $3,400 | $680 (into 2027) |
+| **2027** | $3,500 | $700 (into 2028) |
 
----
+Sources: [IRS Bulletin 2025-45](https://www.irs.gov/irb/2025-45_IRB) for 2026 and [Mercer's summary of the 2027 limits](https://www.mercer.com/insights/law-and-policy/2027-health-fsa-other-health-and-fringe-benefit-limits-now-set/).
 
-## The 3‑Step Spend‑Down Checklist (simple, fast, boring—in a good way)
+- **The $700 figure doesn't apply to your 2026 leftovers.** For money moving from 2026 into 2027, the cap is $680.
+- **Your employer can set a lower cap** or [offer no carryover at all](https://www.irs.gov/publications/p969).
+- **A carryover doesn't reduce what you can contribute** [through salary the next year](https://www.irs.gov/publications/p969).
+- **You may need to re-enroll.** The federal employee program, FSAFEDS, requires [a new election of at least $100](https://fedimpact.com/dont-leave-money-on-the-table-your-year-end-fsa-and-hsa-checklist/) to carry money into 2027. Ask whether your plan has a similar condition.
 
-### Step 1) Confirm your plan’s “use it” rules in 5 minutes
-Pull your plan docs (often the Summary Plan Description) or your administrator portal and write down:
+**Switching to an HSA?** Ask your administrator first. Leftover general-purpose FSA money can affect your eligibility. For example, coverage during a grace period is allowed only if your FSA [had a zero balance at the end of the prior plan year](https://www.irs.gov/publications/p969).
 
-- **Do I have carryover, grace period, or neither?** (Health FSA usually has one or neither.) ([irs.gov](https://www.irs.gov/irb/2020-22_IRB?utm_source=openai))  
-- **What’s my run-out (claims submission) deadline?** ([irs.gov](https://www.irs.gov/irb/2007-39_IRB?utm_source=openai))  
-- **What’s the “incur-by” deadline?** (Plan year end, or grace-period end.) ([irs.gov](https://www.irs.gov/irb/2007-39_IRB?utm_source=openai))  
-- **Any special exclusions or documentation rules?** (Some items require itemized receipts; some require prescriptions/letters of medical necessity depending on the item and your plan’s substantiation process.) ([irs.gov](https://www.irs.gov/publications/p502?utm_source=openai))  
+## The 3-step spend-down checklist
 
-If you only do one thing today: **identify your run-out deadline**. Many people lose money even after buying eligible things—because the paperwork missed the deadline. ([irs.gov](https://www.irs.gov/irb/2007-39_IRB?utm_source=openai))  
+### Step 1: Confirm three dates
 
----
+Check your administrator's portal or your Summary Plan Description for:
 
-### Step 2) Sort your remaining balance into “Sure / Flexible / Risky”
-Don’t shop randomly. Sort your options by how likely they are to reimburse cleanly and on time.
+- [ ] **Plan year end:** normally the last day to *incur* an expense. It is often December 31, but not in every plan.
+- [ ] **Grace period end, if you have one:** this can run no later than [the 15th day of the third month after the plan year ends](https://www.irs.gov/irb/2007-39_IRB). For a calendar-year plan, that is March 15.
+- [ ] **Run-out deadline:** the last day to *submit* claims for expenses you already incurred. [Your employer sets it](https://www.irs.gov/irb/2007-39_IRB), and it doesn't give you extra time to shop.
 
-#### A) “Sure things” (high certainty, low drama)
-Think: expenses clearly tied to medical care, easy to document, and likely to be eligible.
+FSAFEDS shows how these dates differ. For its 2026 health care FSA, expenses must be incurred by [December 31, 2026, while claims are due by April 30, 2027](https://fedimpact.com/dont-leave-money-on-the-table-your-year-end-fsa-and-hsa-checklist/).
 
-- Visits, exams, treatments, and diagnostic devices that meet the IRS definition of medical care (diagnosis, cure, mitigation, treatment, prevention, or affecting a body function). ([irs.gov](https://www.irs.gov/publications/p502?utm_source=openai))  
-- Prescriptions and refills (where applicable), plus standard medical supplies that are clearly medical in nature. ([irs.gov](https://www.irs.gov/publications/p502?utm_source=openai))  
+Also note your carryover cap. Then work out what is truly at risk:
 
-#### B) “Flexible things” (good, but plan-dependent)
-These are common, but eligibility can depend on the exact item and how it’s classified.
+**Amount at risk = current balance − claims not yet submitted − carryover your plan allows**
 
-- Dental/vision items and services (often eligible; details vary). ([irs.gov](https://www.irs.gov/publications/p502?utm_source=openai))  
-- Over-the-counter products that may be eligible under current rules (again: check your plan’s portal list and substantiation requirements). ([irs.gov](https://www.irs.gov/publications/p502?utm_source=openai))  
+### Step 2: Choose what to buy
 
-#### C) “Risky things” (avoid near the finish line)
-These are the classic “denied claim” traps when you’re close to deadlines:
+Before spending anything new, look for eligible costs you already paid out of pocket this plan year. Copays, prescriptions and dental bills are easy to miss.
 
-- Items that are “general health” or lifestyle-adjacent (often not medical care). ([irs.gov](https://www.irs.gov/publications/p502?utm_source=openai))  
-- Purchases that usually need extra paperwork (letters, special invoices, diagnosis codes, or details you may not get quickly).  
-- Anything you can’t confidently document with an itemized receipt showing what was purchased and when.
+Then use this spend-down list.
 
-**Simple rule:** As you get closer to the deadline, shift harder toward “Sure things.”
+**Usually straightforward**
 
----
+- Prescription refills, if your pharmacy can fill them now
+- [Over-the-counter medicine, with no prescription needed, and menstrual care products](https://www.irs.gov/individuals/frequently-asked-questions-about-medical-expenses-related-to-nutrition-wellness-and-general-health)
+- [Bandages, condoms, breast pumps and lactation supplies](https://www.irs.gov/publications/p502)
+- [Contact lenses needed for medical reasons, plus saline solution and enzyme cleaner](https://www.irs.gov/publications/p502)
+- [Thermometers, many first-aid kits, and broad-spectrum sunscreen with SPF 15 or higher](https://www.fidelity.com/learning-center/smart-money/hsa-and-fsa-eligible-expense)
 
-### Step 3) Execute in this order: incur → document → submit
-Most people do “buy stuff” and stop. That’s how money gets forfeited.
+**Eligible, but timing matters**
 
-Use this order:
+- [Dental, eye and physical exams](https://www.irs.gov/individuals/frequently-asked-questions-about-medical-expenses-related-to-nutrition-wellness-and-general-health)
+- [Dental treatment, such as fillings](https://www.irs.gov/publications/p502)
+- [Prescription glasses](https://www.irs.gov/publications/p502)
 
-1) **Incur the expense** by your plan’s deadline (plan year end, or grace period end). ([irs.gov](https://www.irs.gov/irb/2007-39_IRB?utm_source=openai))  
-2) **Capture documentation immediately**:
-   - Itemized receipt/invoice (not just a card slip)
-   - Date of service (for services)
-   - Provider/merchant name
-   - Description of the item/service  
-3) **Submit claims early in the run-out window** (don’t wait for “later”). Your plan can set the run-out deadline; after it passes, the claim can be out even if the expense was timely. ([irs.gov](https://www.irs.gov/irb/2007-39_IRB?utm_source=openai))  
+**Check with your plan first**
 
-If you get a denial: respond fast. Denials often mean “need better documentation,” not “never eligible.”
+- **Massage therapy:** it may qualify, but typically [only with a letter of medical necessity](https://www.fidelity.com/learning-center/smart-money/hsa-and-fsa-eligible-expense).
+- **Supplements:** a practitioner must recommend them [to treat a specific condition diagnosed by a physician](https://www.irs.gov/individuals/frequently-asked-questions-about-medical-expenses-related-to-nutrition-wellness-and-general-health).
+- **Wearables:** they must be mainly for diagnosing, treating or preventing a specific disease. A [general wish to monitor your health isn't enough](https://www.irs.gov/individuals/frequently-asked-questions-about-medical-expenses-related-to-nutrition-wellness-and-general-health).
 
----
+**Skip**
 
-## Pocket-card (save this)
+- [Teeth whitening, toothbrushes and toothpaste](https://www.irs.gov/publications/p502)
+- [General exercise, such as dance or swim lessons](https://www.irs.gov/individuals/frequently-asked-questions-about-medical-expenses-related-to-nutrition-wellness-and-general-health), even if a doctor recommends it
+- [Health insurance premiums](https://www.irs.gov/publications/p969)
 
-> **Pocket-Card: The 20% Buffer Rule**
->
-> **Rule:** Be at or below **20% of your yearly election** with **2 pay cycles** left in your plan year.  
-> **When to use:** You’re unsure whether you have carryover or grace period; you want a simple safety buffer.  
-> **When not to:** You already confirmed a grace period and have plenty of time, or your plan has very strict item rules that make last-minute spending risky.  
-> **How to adapt:** If you have **no carryover and no grace period**, treat the buffer as **0%** (aim to fully spend by the incur-by deadline). If documentation is hard, move earlier and stick to “Sure things.” ([irs.gov](https://www.irs.gov/irb/2020-22_IRB?utm_source=openai))  
+### Step 3: Incur, document, submit
 
----
+**Incur it in time.** Under the proposed IRS regulations, what counts is when care is provided, [not when you are billed or pay](https://www.irs.gov/irb/2007-39_IRB). Paying in December for a January cleaning generally won't use up December money. Prepaid orthodontia can be an exception [if your plan allows it](https://www.irs.gov/irb/2007-39_IRB).
 
-## Mini-scenarios (no currency, just clean math)
+**Be careful with online orders.** One US benefits administrator says glasses are generally incurred [when they are provided, not when they are ordered](https://www.basusa.com/blog/question-of-the-week-purchase-date-vs-delivery-date-for-fsa-optical-expense/). Ask your administrator which date it uses. If you can't get an answer, buy in a store and take the items home before the deadline.
 
-### Scenario 1: You don’t know your plan’s carryover/grace rule
-- Yearly election = **E**
-- Remaining balance today = **R**
-- You have **2 pay cycles** left
+**Document it.** Your proof must come from an independent third party and show [the service or product, the date and the amount](https://www.irs.gov/irb/2007-39_IRB). A card slip often lacks the product description, so get an itemized receipt. An insurer's explanation of benefits can also work for care. Keep receipts for FSA card purchases too.
 
-**Use the rule:** target **R ≤ 0.20 × E** by the start of the last 2 pay cycles.
+**Submit it.** File as soon as you have the paperwork. If a claim is denied, ask what is missing and resubmit before the run-out deadline.
 
-- If you end up having **carryover**: you likely fit under the maximum permitted carryover cap (though your employer may allow less). ([irs.gov](https://www.irs.gov/irb/2020-22_IRB?utm_source=openai))  
-- If you end up having **no carryover**: you still reduced the “forfeit blast radius.”
+## How should I spend $500 in FSA funds before the deadline?
 
-**Safer version:** If you truly can’t confirm the plan design, treat your target as **R ≤ 0.00 × E** by plan year end.
+First subtract unsubmitted claims and any carryover. If your plan allows a $680 carryover and you meet its conditions, you may not need to spend the $500 at all.
 
----
+If the full amount is at risk, here is a **hypothetical** split. The amounts are illustrations, not typical prices:
 
-### Scenario 2: You have a grace period, but paperwork is your bottleneck
-- You confirmed: grace period exists (up to the 15th day of the 3rd month after plan year end). ([irs.gov](https://www.irs.gov/irb/2007-39_IRB?utm_source=openai))  
-- Your risk: you’re slow at collecting invoices and details.
+| Priority | Example use | Amount |
+|---|---|---|
+| 1 | Unclaimed copays from earlier in the plan year | $120 |
+| 2 | Prescription refills | $80 |
+| 3 | In-stock contact lenses and solution | $200 |
+| 4 | Over-the-counter medicine and first-aid supplies you'll use | $100 |
+| | **Total** | **$500** |
 
-**Simple move:** Spend on items with **one-step proof** (clean itemized receipt) first, then services that require provider paperwork.
+Buy only what your household will realistically use before it expires. If your partner has an FSA too, compare both balances and deadlines first. This guide to [budget planning for two](https://monee-app.com/blog/budget-planning-for-two-step-by-step-guide/) can help you coordinate shared costs.
 
-**Why:** A grace period extends *incurring* time, but it doesn’t magically fix the run-out submission deadline or your ability to substantiate. Run-out is still a real clock. ([irs.gov](https://www.irs.gov/irb/2007-39_IRB?utm_source=openai))  
+## Can I get my FSA funds back after they expire?
 
----
+Usually not, but check these before you give up:
 
-### Scenario 3: You’re close to the end and thinking about “creative” spending
-- Remaining = **R**
-- Time left is short
-- You’re tempted by borderline “wellness” items
+1. **Is the run-out period still open?** You can still claim eligible expenses incurred before the cutoff.
+2. **Do you have a grace period or carryover?** The money may still be usable.
+3. **Was a claim denied over paperwork?** Ask about resubmitting or appealing, and by when.
+4. **Did you leave your job?** You may still be able to claim earlier expenses. Some people can also continue a health FSA through COBRA. Delaware's state employee plan, for example, offers this only to those who [contributed more than they were reimbursed](https://dhr.delaware.gov/benefits/cobra/fsa/continue-coverage.shtml).
 
-**Reality check:** IRS guidance distinguishes medical care (diagnosis/treatment/prevention, affecting body function) from items “merely beneficial to general health.” The second bucket is where denials live. ([irs.gov](https://www.irs.gov/publications/p502?utm_source=openai))  
+If the run-out deadline has passed and none of these applies, expect the money to be gone.
 
-**Safer version:** Use a **two-bucket finish**:
-- **80% of R**: “Sure things” only  
-- **20% of R**: “Maybe” items *only if* your plan portal explicitly lists them as eligible and you can document cleanly
+## How to avoid losing FSA money next year
 
----
+**Use the 20% Buffer Rule as an early warning.** Aim to have no more than 20% of your yearly election left when two pay cycles remain in the plan year.
 
-## Where the rule breaks (and what to do instead)
+This is a rule of thumb, not an IRS rule. It borrows from the federal carryover cap, which is [20% of the maximum annual contribution](https://www.irs.gov/irb/2020-22_IRB), not 20% of your own election.
 
-### Break #1: Your plan has **no carryover and no grace period**
-Then 20% is not a buffer. It’s still money at risk.
+**Hypothetical example:** with a $2,000 election, your target is $400 or less. That fits under the $680 federal cap for 2026, but your plan's cap may be lower.
 
-**Safer version:** **The “Zero-by-Incur-By Rule”**  
-Aim to reach **R = 0** by the **incur-by deadline** (plan year end). ([irs.gov](https://www.irs.gov/irb/2007-39_IRB?utm_source=openai))  
+- **No carryover or grace period?** Your target is zero by the end of the plan year.
+- **Not sure what you have?** Act as if there is no carryover until your administrator confirms one.
+- **Choosing next year's election?** Start with predictable costs, such as regular prescriptions, eyewear and planned dental work.
+- **Paying out of pocket first?** Track what you're owed. In Monee, you can mark an expense as unsettled until the claim is paid, then record the refund in its original category.
 
-### Break #2: Your plan has carryover, but your employer’s carryover is smaller
-IRS sets the maximum permitted carryover; employers can choose a lower cap or no carryover. ([irs.gov](https://www.irs.gov/irb/2020-22_IRB?utm_source=openai))  
+FSA money can only go toward eligible expenses. For ordinary cash you have left over, see [what to do with money left at month-end](https://monee-app.com/blog/what-should-you-do-with-money-left-at-month-end/).
 
-**Safer version:** Use **20% as the first target**, but if your plan’s cap is lower, use the plan’s number (express it as a percent of E for your own tracking).
+## Does this apply to a dependent care FSA?
 
-### Break #3: You’re buying things that are hard to substantiate
-Even eligible expenses can be denied if you can’t prove what it was, when it was incurred, and that it’s medical care.
+Not entirely. A dependent care FSA pays for care expenses, not medical ones, and the health FSA carryover doesn't apply to it. A plan may offer a grace period. FSAFEDS participants, for example, have [until March 15, 2027](https://fedimpact.com/dont-leave-money-on-the-table-your-year-end-fsa-and-hsa-checklist/) to incur eligible care expenses with 2026 funds.
 
-**Safer version:** Near the deadline, stick to:
-- clearly medical purchases/services
-- clean receipts/invoices
-- providers/vendors who can produce documentation quickly
-
-### Break #4: You confuse “incur-by” with “submit-by”
-This is the #1 administrative faceplant:
-- You incur in time
-- You submit late
-- You forfeit anyway
-
-Run-out periods exist, but are plan-set and must be followed. ([irs.gov](https://www.irs.gov/irb/2007-39_IRB?utm_source=openai))  
-
-**Safer version:** Submit as soon as you have documentation—don’t wait.
-
----
-
-## Common mistakes (quick hits)
-
-- **Mistake:** Assuming all FSAs work the same way.  
-  **Fix:** Confirm *your* plan’s carryover vs grace period vs neither. ([irs.gov](https://www.irs.gov/irb/2020-22_IRB?utm_source=openai))  
-
-- **Mistake:** Treating the run-out deadline as optional.  
-  **Fix:** Put the submit-by date somewhere you’ll actually see it. ([irs.gov](https://www.irs.gov/irb/2007-39_IRB?utm_source=openai))  
-
-- **Mistake:** Last-minute “shopping cart medicine.”  
-  **Fix:** Prioritize “Sure things,” and avoid general-health items that don’t meet the medical care definition. ([irs.gov](https://www.irs.gov/publications/p502?utm_source=openai))  
-
-- **Mistake:** Relying on a non-itemized receipt.  
-  **Fix:** Get itemized proof (what, when, who, how much) so substantiation is easy.
-
-- **Mistake:** Forgetting that grace period extends **incurring**, not necessarily your ability to collect paperwork.  
-  **Fix:** Keep documentation tight and submit early. ([irs.gov](https://www.irs.gov/irb/2007-39_IRB?utm_source=openai))  
-
----
-
-## A simple “spend-down menu” without guessing your eligibility
-I’m not going to throw a massive list at you. That invites bad purchases.
-
-Instead, use this filter:
-
-1) Does it clearly fit IRS’s definition of medical care (diagnosis/treatment/prevention or affecting body function)? ([irs.gov](https://www.irs.gov/publications/p502?utm_source=openai))  
-2) Can you document it cleanly with what your FSA administrator requires?  
-3) Can you incur it before the incur-by deadline and submit it before the run-out deadline? ([irs.gov](https://www.irs.gov/irb/2007-39_IRB?utm_source=openai))  
-
-If any answer is “no,” it’s not a great end-game expense.
-
----
+The annual US tax exclusion for dependent care assistance rose to [$7,500 for 2026, or $3,750 if married filing separately](https://www.irs.gov/publications/p15b).
 
 ## Bottom line
-**Don’t “try to spend.” Try to close the loop.** Confirm your plan clocks, spend down in a smart order, and submit claims with clean proof.
 
-If you remember only one thing: **be at or below 20% of your yearly election with 2 pay cycles left**—and if you can’t confirm your plan rules, **act like carryover doesn’t exist**.
+Find out what is truly at risk, then claim expenses you've already paid. Spend the rest on eligible items you need and can receive in time. The job isn't finished until your claim is submitted with an itemized receipt.
 
----
+## References
 
-## Sources
-- [Internal Revenue Bulletin: 2025-45 (includes Rev. Proc. 2025-32 excerpt showing §125(i) limit and carryover)](https://www.irs.gov/irb/2025-45_IRB)
-- [Internal Revenue Bulletin: 2024-45 (Rev. Proc. 2024-40)](https://www.irs.gov/irb/2024-45_IRB)
-- [Internal Revenue Bulletin: 2007-39 (grace period and run-out period definitions in cafeteria plan regs)](https://www.irs.gov/irb/2007-39_IRB)
-- [Internal Revenue Bulletin: 2020-22 (Notice 2020-33: carryover indexed to 20% of §125(i) limit; carryover vs grace period)](https://www.irs.gov/irb/2020-22_IRB)
-- [IRS Publication 502: Medical and Dental Expenses (definition of medical care; general vs medical benefit)](https://www.irs.gov/publications/p502)
-- [FSAFEDS FAQ explaining a run-out period example](https://www.fsafeds.gov/support/faq/all/605)
+- [IRS Publication 969: Health Savings Accounts and Other Tax-Favored Health Plans](https://www.irs.gov/publications/p969)
+- [IRS Publication 502: Medical and Dental Expenses](https://www.irs.gov/publications/p502)
+- [IRS Publication 15-B: Employer's Tax Guide to Fringe Benefits](https://www.irs.gov/publications/p15b)
+- [IRS FAQ: Medical expenses related to nutrition, wellness and general health](https://www.irs.gov/individuals/frequently-asked-questions-about-medical-expenses-related-to-nutrition-wellness-and-general-health)
+- [Internal Revenue Bulletin 2025-45: 2026 limits](https://www.irs.gov/irb/2025-45_IRB)
+- [Internal Revenue Bulletin 2020-22: Notice 2020-33 on carryovers](https://www.irs.gov/irb/2020-22_IRB)
+- [Internal Revenue Bulletin 2007-39: Proposed cafeteria plan regulations](https://www.irs.gov/irb/2007-39_IRB)
+- [Mercer: 2027 health FSA, other health and fringe benefit limits](https://www.mercer.com/insights/law-and-policy/2027-health-fsa-other-health-and-fringe-benefit-limits-now-set/)
+- [FedImpact: Year-end FSA and HSA checklist](https://fedimpact.com/dont-leave-money-on-the-table-your-year-end-fsa-and-hsa-checklist/)
+- [Benefit Administration Services: Purchase date vs. delivery date for FSA optical expenses](https://www.basusa.com/blog/question-of-the-week-purchase-date-vs-delivery-date-for-fsa-optical-expense/)
+- [Fidelity: HSA- and FSA-eligible expenses](https://www.fidelity.com/learning-center/smart-money/hsa-and-fsa-eligible-expense)
+- [State of Delaware: Continuing FSA coverage](https://dhr.delaware.gov/benefits/cobra/fsa/continue-coverage.shtml)

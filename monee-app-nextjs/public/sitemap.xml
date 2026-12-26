@@ -17,7 +17,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/blog/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/"/>
@@ -75,7 +75,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/de/blog/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -133,7 +133,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/fr/blog/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -191,7 +191,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/es/blog/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -249,7 +249,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/pt/blog/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -307,7 +307,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/it/blog/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -365,7 +365,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/ru/blog/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -423,7 +423,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/hi/blog/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -1739,7 +1739,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/blog/leftover-fsa-money-use-it-before-you-lose-it-with-a-3step-spenddown-checklist/</loc>
-    <lastmod>2025-12-23</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/ubriges-fsa-geld-nutze-es-bevor-du-es-verlierst-mit-einer-3schritteabbaucheckliste/"/>
@@ -6981,6 +6981,19 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/protezione-danni-sulle-spedizioni-cosa-copre/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/zaschita-posylki-ot-povrezhdeniy-chto-ona-pokryvaet/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/what-does-damage-protection-for-shipped-items-cover/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/blog/how-to-price-used-items-so-they-actually-sell/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/gebrauchtes-so-bepreisen-dass-es-sich-wirklich-verkauft/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/comment-fixer-le-prix-dun-objet-doccasion-et-le-vendre/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/como-poner-precio-a-articulos-usados-para-que-se-vendan/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/como-definir-o-preco-de-itens-usados-para-vender-de-verdade/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-dare-un-prezzo-allusato-e-venderlo-davvero/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-otsenit-bu-veschi-chtoby-oni-deystvitelno-prodalis/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-price-used-items-so-they-actually-sell/"/>
   </url>
   <url>
     <loc>https://monee-app.com/blog/how-to-reconcile-cash-cards-and-transfers-without-double-counting/</loc>
@@ -13027,7 +13040,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/de/blog/wie-viel-sollte-man-fur-ein-babyparty-geschenk-ausgeben/</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-much-should-you-spend-on-a-baby-shower-gift/"/>
@@ -14006,6 +14019,19 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/protezione-danni-sulle-spedizioni-cosa-copre/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/zaschita-posylki-ot-povrezhdeniy-chto-ona-pokryvaet/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/what-does-damage-protection-for-shipped-items-cover/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/de/blog/gebrauchtes-so-bepreisen-dass-es-sich-wirklich-verkauft/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-price-used-items-so-they-actually-sell/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/comment-fixer-le-prix-dun-objet-doccasion-et-le-vendre/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/como-poner-precio-a-articulos-usados-para-que-se-vendan/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/como-definir-o-preco-de-itens-usados-para-vender-de-verdade/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-dare-un-prezzo-allusato-e-venderlo-davvero/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-otsenit-bu-veschi-chtoby-oni-deystvitelno-prodalis/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-price-used-items-so-they-actually-sell/"/>
   </url>
   <url>
     <loc>https://monee-app.com/de/blog/wie-du-bargeld-karten-und-uberweisungen-ohne-doppelzahlung-abgleichst/</loc>
@@ -21026,6 +21052,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/what-does-damage-protection-for-shipped-items-cover/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/fr/blog/comment-fixer-le-prix-dun-objet-doccasion-et-le-vendre/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-price-used-items-so-they-actually-sell/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/gebrauchtes-so-bepreisen-dass-es-sich-wirklich-verkauft/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/como-poner-precio-a-articulos-usados-para-que-se-vendan/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/como-definir-o-preco-de-itens-usados-para-vender-de-verdade/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-dare-un-prezzo-allusato-e-venderlo-davvero/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-otsenit-bu-veschi-chtoby-oni-deystvitelno-prodalis/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-price-used-items-so-they-actually-sell/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/fr/blog/comment-rapprocher-especes-cartes-et-transferts-sans-double-comptabilisation/</loc>
     <lastmod>2025-10-06</lastmod>
     <changefreq>monthly</changefreq>
@@ -28042,6 +28081,19 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/protezione-danni-sulle-spedizioni-cosa-copre/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/zaschita-posylki-ot-povrezhdeniy-chto-ona-pokryvaet/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/what-does-damage-protection-for-shipped-items-cover/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/es/blog/como-poner-precio-a-articulos-usados-para-que-se-vendan/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-price-used-items-so-they-actually-sell/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/gebrauchtes-so-bepreisen-dass-es-sich-wirklich-verkauft/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/comment-fixer-le-prix-dun-objet-doccasion-et-le-vendre/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/como-definir-o-preco-de-itens-usados-para-vender-de-verdade/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-dare-un-prezzo-allusato-e-venderlo-davvero/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-otsenit-bu-veschi-chtoby-oni-deystvitelno-prodalis/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-price-used-items-so-they-actually-sell/"/>
   </url>
   <url>
     <loc>https://monee-app.com/es/blog/como-conciliar-efectivo-tarjetas-y-transferencias-sin-doble-contabilizacion/</loc>
@@ -35062,6 +35114,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/what-does-damage-protection-for-shipped-items-cover/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/pt/blog/como-definir-o-preco-de-itens-usados-para-vender-de-verdade/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-price-used-items-so-they-actually-sell/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/gebrauchtes-so-bepreisen-dass-es-sich-wirklich-verkauft/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/comment-fixer-le-prix-dun-objet-doccasion-et-le-vendre/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/como-poner-precio-a-articulos-usados-para-que-se-vendan/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-dare-un-prezzo-allusato-e-venderlo-davvero/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-otsenit-bu-veschi-chtoby-oni-deystvitelno-prodalis/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-price-used-items-so-they-actually-sell/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/pt/blog/como-conciliar-dinheiro-cartoes-e-transferencias-sem-dupla-contagem/</loc>
     <lastmod>2025-10-06</lastmod>
     <changefreq>monthly</changefreq>
@@ -42078,6 +42143,19 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/protecao-contra-danos-no-envio-o-que-ela-cobre/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/zaschita-posylki-ot-povrezhdeniy-chto-ona-pokryvaet/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/what-does-damage-protection-for-shipped-items-cover/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/it/blog/come-dare-un-prezzo-allusato-e-venderlo-davvero/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-price-used-items-so-they-actually-sell/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/gebrauchtes-so-bepreisen-dass-es-sich-wirklich-verkauft/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/comment-fixer-le-prix-dun-objet-doccasion-et-le-vendre/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/como-poner-precio-a-articulos-usados-para-que-se-vendan/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/como-definir-o-preco-de-itens-usados-para-vender-de-verdade/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-otsenit-bu-veschi-chtoby-oni-deystvitelno-prodalis/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-price-used-items-so-they-actually-sell/"/>
   </url>
   <url>
     <loc>https://monee-app.com/it/blog/come-riconciliare-contanti-carte-e-trasferimenti-senza-doppio-conteggio/</loc>
@@ -49098,6 +49176,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/what-does-damage-protection-for-shipped-items-cover/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/ru/blog/kak-otsenit-bu-veschi-chtoby-oni-deystvitelno-prodalis/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-price-used-items-so-they-actually-sell/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/gebrauchtes-so-bepreisen-dass-es-sich-wirklich-verkauft/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/comment-fixer-le-prix-dun-objet-doccasion-et-le-vendre/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/como-poner-precio-a-articulos-usados-para-que-se-vendan/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/como-definir-o-preco-de-itens-usados-para-vender-de-verdade/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-dare-un-prezzo-allusato-e-venderlo-davvero/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-price-used-items-so-they-actually-sell/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/ru/blog/kak-sveryat-nalichnye-karty-i-perevody-bez-dvoynogo-uchyota/</loc>
     <lastmod>2025-10-06</lastmod>
     <changefreq>monthly</changefreq>
@@ -56103,6 +56194,19 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/protecao-contra-danos-no-envio-o-que-ela-cobre/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/protezione-danni-sulle-spedizioni-cosa-copre/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/zaschita-posylki-ot-povrezhdeniy-chto-ona-pokryvaet/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/hi/blog/how-to-price-used-items-so-they-actually-sell/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-price-used-items-so-they-actually-sell/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/gebrauchtes-so-bepreisen-dass-es-sich-wirklich-verkauft/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/comment-fixer-le-prix-dun-objet-doccasion-et-le-vendre/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/como-poner-precio-a-articulos-usados-para-que-se-vendan/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/como-definir-o-preco-de-itens-usados-para-vender-de-verdade/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-dare-un-prezzo-allusato-e-venderlo-davvero/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-otsenit-bu-veschi-chtoby-oni-deystvitelno-prodalis/"/>
   </url>
   <url>
     <loc>https://monee-app.com/hi/blog/how-to-reconcile-cash-cards-and-transfers-without-double-counting/</loc>

@@ -1,134 +1,152 @@
 ---
 title: "Wie viel sollte man für ein Babyparty-Geschenk ausgeben?"
-excerpt: "Wie viel ist angemessen für ein Babyparty-Geschenk? Hier findest du Orientierungswerte je nach Nähe zu den Eltern, Ideen für jedes Budget und Antworten auf typische Unsicherheiten."
-keywords: "Babyparty Geschenk, Babyparty Geschenk Budget, wie viel ausgeben Babyparty, Baby Shower Geschenk, Geschenk zur Geburt, Gruppengeschenk Baby, Geschenkbudget"
-seoTitle: "Babyparty-Geschenk: Wie viel solltest du ausgeben?"
-metaDescription: "Wie viel für ein Babyparty-Geschenk? Meist reichen 20 bis 50 Euro, bei enger Bindung auch mehr. So findest du ein Budget, das zu dir passt."
+excerpt: "Wie viel Geld gibt man bei einer Babyparty und wie viel zur Geburt? Hier findest du Richtwerte für Bekannte, Freunde, Tanten und Großeltern, dazu Geschenkideen für jedes Budget und den typischen Ablauf."
+keywords: "Babyparty Geschenk, wie viel Geld Babyparty, wie viel Geld zur Geburt schenken, Geldgeschenk Geburt Tante, Baby Shower Geschenke, Babyparty Ideen, Gruppengeschenk Baby"
+seoTitle: "Wie viel Geld gibt man bei einer Babyparty?"
+metaDescription: "Bei einer Babyparty gibt man meist 20 bis 50 Euro, als Bekannte oder Kollegin 10 bis 25 Euro. Zur Geburt liegen Tanten bei etwa 30 bis 100 Euro."
+modified: "2026-12-26"
 ---
-Die kurze Antwort: Für die meisten Gäste sind **etwa 20 bis 50 Euro** ein guter Rahmen. Bei Bekannten darf es auch weniger sein. Bist du eng befreundet oder gehörst zur Familie, kannst du mehr ausgeben, wenn du das möchtest und es dir leisten kannst.
+Die kurze Antwort: Für die meisten Gäste sind bei einer Babyparty **etwa 20 bis 50 Euro** ein guter Rahmen, egal ob als Sachgeschenk oder als Geld. Bei Bekannten und im Kollegenkreis reichen **10 bis 25 Euro**. Beste Freundinnen und enge Familie geben oft **50 bis 100 Euro**.
 
-Feste Regeln gibt es dafür nicht. Es gibt keinen offiziellen „Knigge-Betrag“ für Babypartys. Die Zahlen in diesem Artikel sind deshalb **Orientierungswerte**. Sie sollen dir helfen, dich zu entscheiden, aber sie sind keine Pflicht.
+Eine feste Regel gibt es nicht. Die Zahlen sind **Orientierungswerte für Deutschland** und keine Pflicht. Sie beruhen auf Ratgebern, die überwiegend von Baby- und Geschenkeshops stammen, nicht auf einer repräsentativen Umfrage.
 
-## Warum die Frage so verunsichert
+## Richtwerte für Babyparty und Geburt
 
-Die Babyparty, auch Baby Shower genannt, kommt ursprünglich aus den USA. In Deutschland wird sie zwar beliebter, viele Familien feiern aber nach wie vor eher nach der Geburt, zum Beispiel beim „Babypinkeln“.
+| Deine Beziehung zu den Eltern | Zur Babyparty | Zur Geburt |
+|---|---|---|
+| Kolleg\*innen, Bekannte | ca. 10–25 € | ca. 10–20 € |
+| Freund\*innen | ca. 20–50 € | ca. 20–50 € |
+| Beste Freund\*innen | ca. 50–100 € | individuell |
+| Geschwister, Tante, Onkel | ca. 50–100 € | ca. 30–100 € |
+| Pat\*innen | individuell | ca. 50–150 € |
+| Großeltern | individuell, oft größere Anschaffungen | oft ab 100 € |
 
-Deshalb gibt es hierzulande kaum gewachsene Gewohnheiten. Vielleicht fragst du dich:
+Die Spannen fassen mehrere Ratgeber zusammen:
 
-- Ist das ein großes Fest oder ein kleines Treffen?
-- Schenke ich jetzt *und* nach der Geburt noch einmal?
-- Was bringen die anderen mit?
+- **Babyparty:** [Deinlätzchen](https://www.deinlaetzchen.de/blogs/blog/personalisierte-geschenke-zur-babyparty-sinnvolle-ideen) nennt 20 bis 50 Euro als üblich, für Bekannte 15 bis 25 Euro und für enge Familie und beste Freundinnen 50 bis 100 Euro. Das [Rookie Magazin](https://rookie-baby.com/en/blogs/rookie-magazin/babyparty-geschenke) kommt auf ähnliche Werte, setzt bei Bekannten aber schon bei 10 Euro an.
+- **Geburt:** Grundlage sind die Richtwerte von [Deinlätzchen](https://www.deinlaetzchen.de/blogs/blog/wie-viel-geld-schenkt-man-zur-geburt-richtwerte-fur-jede-beziehung) und dem [Rookie Magazin](https://rookie-baby.com/en/blogs/rookie-magazin/wie-viel-geld-zur-geburt).
 
-Mit dieser Unsicherheit bist du nicht allein. Die gute Nachricht: Ein durchdachtes Geschenk kommt fast immer besser an als ein teures.
+## Wie viel Geld schenkt man zur Geburt als Tante oder Onkel?
 
-## Orientierungswerte nach Beziehung
+Als Tante oder Onkel liegst du mit **rund 50 Euro** gut. Die Empfehlungen gehen allerdings auseinander:
 
-Die folgende Übersicht ist eine redaktionelle Einschätzung für Deutschland und keine statistische Erhebung. Passe sie an dein eigenes Budget an.
+- Deinlätzchen nennt [30 bis 100 Euro für die enge Familie](https://www.deinlaetzchen.de/blogs/blog/wie-viel-geld-schenkt-man-zur-geburt-richtwerte-fur-jede-beziehung) und 30 bis 50 Euro als üblich, wenn du nicht zugleich Patin oder Pate bist.
+- Das Rookie Magazin setzt mit [50 bis 150 Euro](https://rookie-baby.com/en/blogs/rookie-magazin/wie-viel-geld-zur-geburt) höher an.
+- Bist du auch Taufpat\*in, hält [familie.de](https://www.familie.de/testberichte/geschenk-ideen/geldgeschenke-zur-geburt-so-wird-was-schoenes-draus/) mindestens 50 Euro für angebracht, sofern du es dir leisten kannst.
 
-| Deine Beziehung zu den Eltern | Orientierungswert (Deutschland) |
-|---|---|
-| Kolleg*innen, Nachbar*innen, Bekannte | ca. 10–25 € |
-| Freund*innen | ca. 20–50 € |
-| Enge Freund*innen | ca. 40–80 € |
-| Familie (z. B. Geschwister, Tante, Onkel) | ca. 50–150 € |
-| Großeltern, Pat*innen | individuell, oft größere Anschaffungen |
+Großeltern, die Geld schenken möchten, empfiehlt familie.de einen Betrag ab 100 Euro, ebenfalls nur, wenn es finanziell passt. Für entfernte Verwandte seien 20 Euro in Ordnung, für kaum bekannte Nachbarn auch 10 Euro.
 
-Ein paar Gedanken dazu:
+## Schenkt man zur Babyparty und zur Geburt?
 
-**Bei Bekannten zählt die Geste.** Ein Paket Feuchttücher, ein Lätzchen oder ein schönes Pappbilderbuch sind völlig in Ordnung.
+Du musst nicht zweimal groß schenken. Nach einem Babyparty-Geschenk genügt zur Geburt [eine Karte oder eine Aufmerksamkeit um 20 Euro](https://www.deinlaetzchen.de/blogs/blog/personalisierte-geschenke-zur-babyparty-sinnvolle-ideen).
 
-**Bei Freund*innen hast du mehr Spielraum.** Hier kannst du etwas Persönliches oder etwas von der Wunschliste wählen.
+Leg am besten vorab einen Gesamtbetrag fest. Ein hypothetisches Beispiel: Du planst 60 Euro ein und gibst 40 Euro für die Babyparty und 20 Euro zur Geburt aus.
 
-**Bei der Familie geht es oft um Größeres.** Kinderwagen, Hochstuhl oder Babybett übernehmen häufig die Großeltern oder mehrere Verwandte gemeinsam.
+Gibt es vorher noch eine Feier zur Verkündung des Geschlechts, hilft dir unser Artikel, ob man [zur Gender-Reveal-Party ein Geschenk mitbringt](https://monee-app.com/de/blog/bringt-man-zur-gender-reveal-party-ein-geschenk-mit/).
 
-## Was den passenden Betrag wirklich bestimmt
+## Was den passenden Betrag bestimmt
 
 ### Dein eigenes Budget
 
-Das ist der wichtigste Punkt. Ein Geschenk, für das du dein Konto überziehst, macht niemanden glücklich, auch die werdenden Eltern nicht.
+Das ist der wichtigste Punkt. Für ein Geschenk solltest du dein Konto nicht überziehen.
 
-Gerade wenn das Geld knapp ist, darfst du ehrlich zu dir sein. In Deutschland lag die Inflationsrate im September 2026 laut [Statistischem Bundesamt bei 3,3 %](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_364_611.html), dem höchsten Wert seit Dezember 2023. Viele Haushalte rechnen gerade genauer. Das ist vernünftig und kein Grund, sich zu schämen.
+Die Preise steigen in Deutschland weiter, wenn auch langsamer: Die Inflationsrate lag im [November 2026 bei 2,6 %](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html), nach [3,3 % im September](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_364_611.html), dem höchsten Wert seit Dezember 2023. Wenn du gerade genauer rechnest, ist das kein Grund, dich zu schämen.
 
 ### Wie viele Anlässe noch kommen
 
-Eine Babyparty ist selten der einzige Anlass. Danach folgen oft die Geburt, vielleicht eine Taufe und der erste Geburtstag.
-
-Wenn du für alle Anlässe schenken möchtest, kann es sinnvoll sein, den Betrag aufzuteilen. Etwa so: ein kleineres Geschenk zur Babyparty und ein etwas größeres nach der Geburt. Wie du solche Anlässe übers Jahr verteilst, erklärt unser Artikel zum [jährlichen Geschenkbudget](https://monee-app.com/de/blog/geburtstags-budget-ein-jahrliches-geschenkbudget-festlegen-ohne-zu-raten/).
+Auf die Babyparty folgen vielleicht noch Geburt, Taufe und erster Geburtstag. Wie du solche Ausgaben übers Jahr verteilst, erklärt unser Artikel zum [jährlichen Geschenkbudget](https://monee-app.com/de/blog/geburtstags-budget-ein-jahrliches-geschenkbudget-festlegen-ohne-zu-raten/). Zieht die Familie außerdem um, findest du hier Hilfe zum [Budget für ein Einweihungsgeschenk](https://monee-app.com/de/blog/wie-viel-sollte-man-fur-ein-einweihungsgeschenk-ausgeben/).
 
 ### Ob es eine Wunschliste gibt
 
-Viele Eltern legen eine Geschenkeliste an. Das nimmt dir viel Rätselraten ab. Du siehst sofort, was gebraucht wird und in welcher Preisklasse die Wünsche liegen.
+Eine Liste zeigt dir, was gebraucht wird und in welcher Preisklasse die Wünsche liegen. Passt nichts in dein Budget, bring etwas Kleines mit oder frag nach einem Gruppengeschenk.
 
-Steht dort nichts in deinem Budget, darfst du trotzdem etwas Kleines von außerhalb der Liste mitbringen. Oder du fragst, ob jemand ein Gruppengeschenk organisiert.
+## Was schenkt man zur Babyparty vor der Geburt?
 
-## Gruppengeschenke: Mehr Wirkung für weniger Geld
-
-Wenn ein Wunsch teurer ist, etwa ein Babyphone oder eine Babytrage, lohnt sich ein Gruppengeschenk. Ein hypothetisches Beispiel: Fünf Freund*innen legen je 30 Euro zusammen. So entstehen 150 Euro für etwas, das die Eltern wirklich brauchen.
-
-Das hat Vorteile für alle:
-
-- Du bleibst in deinem Rahmen.
-- Die Eltern bekommen ein Geschenk, das ihnen spürbar hilft.
-- Niemand muss sich mit einem „zu kleinen“ Geschenk unwohl fühlen.
-
-Wichtig ist nur, dass niemand zum Mitmachen gedrängt wird. Ein freundliches „Wer möchte, kann sich beteiligen“ reicht.
-
-## Ideen für jedes Budget
+Gut geeignet ist alles, was [ohne Namen und Geburtsdatum auskommt](https://www.deinlaetzchen.de/blogs/blog/personalisierte-geschenke-zur-babyparty-sinnvolle-ideen). Personalisiertes passt besser nach der Geburt. Die Preisgruppen sind grobe Einschätzungen, denn je nach Marke und Ausführung schwanken die Preise.
 
 ### Bis etwa 20 €
 
-- Feuchttücher, Windeln in der nächsten Größe oder Wundschutzcreme
-- Ein Pappbilderbuch mit persönlicher Widmung
+- Windeln, Feuchttücher oder eine kleine selbst gemachte Windeltorte
 - Mullwindeln oder Spucktücher
-- Ein Gutschein für Babysitting oder ein gekochtes Abendessen
+- ein Pappbilderbuch mit Widmung
+- ein selbst gemachter Gutschein für Babysitting oder ein gekochtes Abendessen
 
 ### Etwa 20–50 €
 
-- Ein Schlafsack oder ein Set Bodys in einer etwas größeren Größe
-- Eine Wickeltasche oder ein Wickelauflagenbezug
-- Ein kleines Pflegeset für das Baby *und* etwas Gutes für die Eltern
+- ein Set Bodys in einer etwas größeren Größe
+- ein Babyschlafsack
+- ein Pflegeset fürs Baby und etwas Gutes für die Eltern
 
 ### Ab etwa 50 €
 
-- Ein größerer Wunsch von der Liste
-- Ein Beitrag zu einer teureren Anschaffung
-- Ein Gutschein für einen Lieferservice in den ersten Wochen
+- ein größerer Wunsch von der Liste
+- ein Beitrag zu Babyphone, Trage oder Kinderwagen
+- ein Gutschein für einen Lieferservice in den ersten Wochen
 
-Ein kleiner Tipp: Kleidung in Größe 50/56 bekommen viele Eltern reichlich. Größe 68 oder 74 wird später oft dankbarer genutzt.
+**Kleidung:** Frag nach, welche Größen noch fehlen. Die kleinsten passen nur kurz, mit etwas größeren liegst du oft sicherer.
 
-## Selbstgemachtes und Zeit sind auch Geschenke
+**Schlafen:** Das Bayerische Landesamt für Gesundheit rät zum [Schlafsack statt zu einer losen Decke](https://www.lgl.bayern.de/gesundheit/praevention/kindergesundheit/sicherer_babyschlaf/) und von Kissen und Nestchen im Babybett ab. Der Schlafsack darf nicht zu groß sein, und die Halsöffnung darf nicht weiter sein als der Kopfumfang. Kauf ihn deshalb nicht auf Vorrat zum Hineinwachsen.
 
-Du musst nicht viel Geld ausgeben, um etwas Wertvolles zu schenken. Viele frischgebackene Eltern freuen sich besonders über Entlastung.
+## Gruppengeschenk: Wie viel pro Person?
 
-Zum Beispiel:
+Für ein Gruppengeschenk nennt das Rookie Magazin [20 bis 40 Euro pro Person](https://rookie-baby.com/en/blogs/rookie-magazin/babyparty-geschenke) bei fünf bis acht Gästen. Ein hypothetisches Beispiel: Fünf Freund\*innen geben je 30 Euro, zusammen sind das 150 Euro.
 
-- ein Gutschein für zwei Stunden Babysitting
+Wichtig ist, dass niemand gedrängt wird. Ein freundliches „Wer möchte, kann sich beteiligen“ reicht.
+
+Sprecht große Anschaffungen wie Kinderwagen, Autositz oder Babybett immer mit den Eltern ab. Manche wollen sie gar nicht neu kaufen. Mehr dazu liest du unter [Babyausstattung mieten oder kaufen?](https://monee-app.com/de/blog/babyausstattung-mieten-oder-kaufen-der-nutzzeit-test/)
+
+## Geld zur Babyparty schenken: Ist das okay?
+
+Ja. Persönlicher wirkt es, wenn du das Geld mit einer Kleinigkeit kombinierst oder [einen konkreten Zweck nennst](https://www.deinlaetzchen.de/blogs/blog/personalisierte-geschenke-zur-babyparty-sinnvolle-ideen), etwa die Babyausstattung. Du kannst es zum Beispiel in eine Spardose stecken oder in ein Pappbuch legen.
+
+Wie Eltern die Ausgaben nach der Geburt planen können, zeigt unser Ratgeber, wie man [das erste Babyjahr budgetiert](https://monee-app.com/de/blog/wie-ihr-das-erste-babyjahr-budgetiert-ohne-zu-raten/).
+
+## Wie läuft eine Babyparty ab?
+
+Die Babyparty, auch Baby Shower genannt, [kommt aus Amerika](https://www.philips.de/c-e/mutter-und-kinderpflege-blog/geschenkideen-fuer-babys/baby-shower). Meist findet sie rund zwei Monate vor dem Geburtstermin statt. Beim norddeutsch geprägten [Babypinkeln](https://www.familie.de/feiern/babypinkeln/) wird dagegen erst nach der Geburt angestoßen.
+
+Organisation und Kosten übernehmen [in der Regel die Freundinnen](https://www.volksstimme.de/leben/familie/fuer-werdende-muetter-kein-alkohol-keine-maenner-so-feiert-man-baby-shower-partys-3927202). Klär deshalb vorab, ob du dich neben dem Geschenk auch an Essen oder Deko beteiligst, und rechne das in dein Budget ein.
+
+Ein festes Programm gibt es nicht. Mit [zwei bis drei Stunden](https://visu.network/de/artikel/babyparty-checkliste-woche-fuer-woche/) lässt sich gut planen, zum Beispiel so:
+
+1. Ankommen, Getränke und Zeit zum Reden
+2. Essen, etwa Brunch oder Kaffee und Kuchen
+3. ein oder zwei Spiele
+4. Kuchen und eine kurze Ansprache
+5. Geschenke überreichen und auspacken
+6. Verabschiedung
+
+### Einfache Babyparty-Ideen
+
+- [Babybrei verkosten und die Sorte erraten](https://www.volksstimme.de/leben/familie/fuer-werdende-muetter-kein-alkohol-keine-maenner-so-feiert-man-baby-shower-partys-3927202)
+- Wettkarten zu Geburtstermin und Gewicht ausfüllen
+- „Baby-Stadt-Land-Fluss“ spielen
+- [Bodys bemalen](https://www.philips.de/c-e/mutter-und-kinderpflege-blog/geschenkideen-fuer-babys/baby-shower), was zugleich ein günstiges Geschenk ergibt
+
+Richtet euch dabei nach der Schwangeren. Nicht jede mag Überraschungen oder Spiele rund um den Bauch.
+
+## Wenn du wenig ausgeben kannst
+
+Auch Zeit und Hilfe sind Geschenke:
+
+- zwei Stunden Babysitting
 - vorgekochte Mahlzeiten zum Einfrieren
-- Hilfe beim Einkaufen in den ersten Wochen
-- eine handgeschriebene Karte mit guten Wünschen
+- Einkaufen in den ersten Wochen
+- eine handgeschriebene Karte
 
-Solche Geschenke kosten wenig, bleiben aber oft lange in Erinnerung.
+Vergleiche dich nicht mit den anderen Gästen. Dein Geschenk soll zu dir, deinem Budget und eurer Beziehung passen.
 
-## Was du lieber nicht machen solltest
+## Quellen
 
-**Dich mit anderen vergleichen.** Was andere schenken, sagt nichts darüber aus, was für *dich* richtig ist.
-
-**Große Anschaffungen ohne Absprache kaufen.** Kinderwagen, Autositz oder Babybett hängen stark vom Geschmack und von Sicherheitsanforderungen ab. Viele Eltern überlegen auch, ob sie solche Dinge überhaupt kaufen oder lieber mieten. Mehr dazu liest du in unserem Artikel [Babyausstattung mieten oder kaufen?](https://monee-app.com/de/blog/babyausstattung-mieten-oder-kaufen-der-nutzzeit-test/)
-
-**Dich schlecht fühlen, weil du wenig ausgeben kannst.** Die meisten Eltern freuen sich vor allem darüber, dass du an sie denkst.
-
-## Geld schenken: Ist das okay?
-
-Ja, Geld kann sehr hilfreich sein. Das erste Babyjahr bringt viele Ausgaben mit sich, die man vorher schwer abschätzen kann. Wenn du wissen möchtest, welche Posten da zusammenkommen, hilft dir unser Ratgeber, wie man [das erste Babyjahr budgetiert](https://monee-app.com/de/blog/wie-ihr-das-erste-babyjahr-budgetiert-ohne-zu-raten/).
-
-Damit Geld nicht unpersönlich wirkt, kannst du es kreativ verpacken. Zum Beispiel in einer kleinen Spardose, zusammen mit einem Pappbuch oder mit einer Karte, auf der steht, wofür es gedacht sein könnte.
-
-## Kurz zusammengefasst
-
-- Für die meisten Gäste sind **20 bis 50 Euro** ein guter Rahmen.
-- Bei Bekannten reichen oft **10 bis 25 Euro**, bei der Familie kann es deutlich mehr sein.
-- Dein eigenes Budget hat immer Vorrang.
-- Wunschlisten und Gruppengeschenke machen vieles leichter.
-- Zeit, Hilfe und persönliche Worte zählen genauso wie ein Preisschild.
-
-Am Ende geht es bei einer Babyparty darum, die werdenden Eltern zu feiern. Dein Geschenk muss nicht beeindrucken. Es soll von Herzen kommen und zu dir passen.
+- [Deinlätzchen: Geschenke zur Babyparty](https://www.deinlaetzchen.de/blogs/blog/personalisierte-geschenke-zur-babyparty-sinnvolle-ideen)
+- [Deinlätzchen: Wie viel Geld schenkt man zur Geburt?](https://www.deinlaetzchen.de/blogs/blog/wie-viel-geld-schenkt-man-zur-geburt-richtwerte-fur-jede-beziehung)
+- [Rookie Magazin: Babyparty-Geschenke](https://rookie-baby.com/en/blogs/rookie-magazin/babyparty-geschenke)
+- [Rookie Magazin: Wie viel Geld schenkt man zur Geburt?](https://rookie-baby.com/en/blogs/rookie-magazin/wie-viel-geld-zur-geburt)
+- [familie.de: Geldgeschenke zur Geburt](https://www.familie.de/testberichte/geschenk-ideen/geldgeschenke-zur-geburt-so-wird-was-schoenes-draus/)
+- [familie.de: Babypinkeln](https://www.familie.de/feiern/babypinkeln/)
+- [Statistisches Bundesamt: Inflationsrate im November 2026](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html)
+- [Statistisches Bundesamt: Inflationsrate im September 2026](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_364_611.html)
+- [Bayerisches Landesamt für Gesundheit und Lebensmittelsicherheit: Sicherer und gesunder Babyschlaf](https://www.lgl.bayern.de/gesundheit/praevention/kindergesundheit/sicherer_babyschlaf/)
+- [Philips: Baby Shower](https://www.philips.de/c-e/mutter-und-kinderpflege-blog/geschenkideen-fuer-babys/baby-shower)
+- [Volksstimme/dpa: So feiert man Baby-Shower-Partys](https://www.volksstimme.de/leben/familie/fuer-werdende-muetter-kein-alkohol-keine-maenner-so-feiert-man-baby-shower-partys-3927202)
+- [VISU: Checkliste für die Babyparty](https://visu.network/de/artikel/babyparty-checkliste-woche-fuer-woche/)
