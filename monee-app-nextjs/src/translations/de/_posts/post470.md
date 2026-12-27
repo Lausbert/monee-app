@@ -1,71 +1,117 @@
 ---
 title: "Wie viel solltest du bei Sammlungen im Büro geben?"
-excerpt: "Geburtstag, Abschied, Hochzeit: Für Sammlungen im Büro sind meist 5 bis 10 Euro angemessen, bei großen Anlässen etwas mehr. Diese Faktoren bestimmen deinen Beitrag, und so behältst du die Kosten im Blick."
-keywords: "Sammlung Büro, Kollegen Geschenk Geld, wie viel geben Kollegen, Abschiedsgeschenk Kollegen, Geburtstag Kollege Sammlung, Gruppengeschenk Arbeit, Knigge Kollegen"
-seoTitle: "Sammlung im Büro: Wie viel Geld solltest du geben?"
-metaDescription: "Für eine Sammlung im Büro sind meist 5 bis 10 Euro angemessen, bei Abschied oder Hochzeit bis etwa 20 Euro. Was zählt und wann weniger völlig okay ist."
+excerpt: "Für die meisten Sammlungen im Büro reichen 5 bis 10 Euro, zum Geburtstag oft auch weniger. Hier findest du Richtwerte für Geburtstag, Abschied, Hochzeit und Ruhestand sowie eine Vorlage zum Geldsammeln."
+keywords: "Sammlung Büro, Geld sammeln für Kollegen, wie viel Geld Abschiedsgeschenk Kollege, Geburtstag Kollege Geschenk, Geburtstagskasse, Geschenk Ruhestand Kollege, Geld sammeln Vorlage"
+seoTitle: "Geld sammeln für Kollegen: Wie viel gibt man?"
+metaDescription: "Wie viel Geld gibt man bei einer Sammlung für Kollegen? Meist reichen 5 bis 10 Euro, zum Geburtstag oft weniger. Mit Richtwerten und Textvorlage."
+modified: "2026-12-27"
 ---
-Die kurze Antwort: Für Sammlungen im Büro sind in Deutschland **5 bis 10 Euro** ein üblicher Beitrag, etwa für einen Geburtstag. Bei größeren Anlässen wie Abschied, Ruhestand, Hochzeit oder Geburt sind **10 bis 20 Euro** angemessen, besonders wenn du der Person nahestehst. Die Beiträge sind freiwillig. Weniger zu geben oder ganz auszusetzen ist legitim.
+Bei den meisten Sammlungen im Büro sind in Deutschland **5 bis 10 Euro** angemessen. Zum Geburtstag reichen oft schon **2 bis 5 Euro**. Bei Hochzeit, Abschied oder Ruhestand sind **10 bis 20 Euro** passend, wenn du der Person nahestehst. Die Teilnahme ist freiwillig: Du darfst weniger geben oder ganz aussetzen.
 
-Diese Spannen sind Faustregeln, keine festen Vorgaben. Welcher Betrag für dich passt, hängt von ein paar einfachen Faktoren ab.
-
-## Was ist eigentlich „üblich“?
-
-Eine offizielle Regel gibt es nicht. Knigge-Fachleute in Deutschland betonen aber vor allem einen Punkt: Linda Kaiser, stellvertretende Vorsitzende der Deutschen-Knigge-Gesellschaft, sagt, dass sich bei einem Geschenk unter Kollegen „niemand finanziell verausgaben“ müsse. Ihr Grundsatz lautet: „Jeder gibt, was er möchte, unter Umständen auch nichts“ ([leinetal24](https://www.leinetal24.de/wirtschaft/geschenk-rente-finden-selbstgemacht-diy-geld-lustig-knigge-expertin-kollege-arbeit-freund-zr-92573853.html)).
-
-Eine Sammlung funktioniert wie ein Potluck-Essen. Nicht der einzelne Teller zählt, sondern das gemeinsame Buffet. Ein Beitrag von 5 Euro ist kein Geiz. Mit vielen anderen Beiträgen ergibt er ein ordentliches Geschenk.
-
-## Vier Faktoren für deinen Beitrag
-
-1. **Nähe zur Person:** Mit der Kollegin, mit der du täglich zusammenarbeitest, verbindet dich mehr als mit jemandem aus einer anderen Abteilung, den du zweimal im Jahr auf dem Flur siehst. Dein Beitrag darf diesen Unterschied ruhig zeigen.
-2. **Anlass:** Ein Geburtstag kommt jedes Jahr wieder. Ein Abschied in den Ruhestand passiert nur einmal. Bei einmaligen Anlässen geben viele etwas mehr.
-3. **Größe der Gruppe:** In einem Team mit 30 Leuten reichen kleinere Beträge. In einem Team mit fünf Leuten muss jeder etwas mehr geben, damit ein Geschenk zusammenkommt.
-4. **Dein Budget:** Dein Gehalt verpflichtet dich nicht zu einem bestimmten Betrag. Wer gerade knapp bei Kasse ist, gibt weniger, und das ist völlig in Ordnung.
+Das sind Faustregeln, keine festen Vorgaben.
 
 ## Richtwerte nach Anlass
 
-Diese Werte sind eine redaktionelle Orientierung, keine Erhebung:
+Eine repräsentative Erhebung haben wir nicht gefunden. Die mittlere Spalte ist deshalb unsere redaktionelle Orientierung, die rechte zeigt, was deutsche Ratgeberseiten nennen.
 
-| Anlass | Üblicher Beitrag | Wenn du der Person nahestehst |
+| Anlass | Unsere Orientierung pro Person | Was Ratgeber nennen |
 |---|---|---|
-| Geburtstag | 2–5 € | bis 10 € |
-| Genesungswünsche, Beileid | 2–5 € | bis 10 € |
-| Hochzeit, Geburt | 5–10 € | bis 20 € |
-| Abschied, Ruhestand, Jubiläum | 5–15 € | bis 20 € |
+| Geburtstag | 2–5 €, bei Nähe bis 10 € | 2–5 € ([desired.de](https://www.desired.de/karriere/geburtstag-im-buero-feiern-dos-and-don-ts--01HF6PA653AF1BR1V6CT2GR1MD)), 3–5 € ([Wishlist](https://wishlist.de/blog/geld-sammeln-fuer-kollegen-komplett-guide)), 5–10 € ([Teamkarte](https://teamkarte.de/geschenke-kollegen-wieviel-geld/)) |
+| Abschied, Jobwechsel | 5–10 €, bei Nähe bis 20 € | 5–10 € (Wishlist), 5–20 € (Teamkarte) |
+| Geburt eines Kindes | 5–10 €, bei Nähe bis 20 € | 5–10 € (Wishlist), 10–30 € (Teamkarte) |
+| Hochzeit | 5–10 €, bei Nähe bis 20 € | 10–20 € (Wishlist), 10–30 € (Teamkarte) |
+| Ruhestand | 10–20 € | 15–30 € (Wishlist) |
+| Genesung, Beileid | 2–5 €, bei Nähe bis 10 € | keine Angabe in diesen Quellen |
 
-Bist du selbst zur Hochzeit eingeladen, ist das eine andere Situation als eine Sammlung im Team. Ein deutsches Ratgeberportal hält für Bekannte und Kollegen dann 30 bis 50 Euro als Geldgeschenk für angemessen ([inFranken.de](https://www.infranken.de/ratgeber/feiertage-tradition/hochzeit-wie-viel-geld-verschenke-ich-freunden-kollegen-verwandten-art-5059486)).
+Die höheren Werte musst du nicht als Maßstab nehmen, denn Wishlist und Teamkarte sind selbst Anbieter rund um Geschenke und Gruppenkarten.
 
-## Vom Ziel her rechnen
+Bist du selbst zur Hochzeit eingeladen, gilt ein anderer Rahmen: Für Bekannte und Kollegen nennt ein Ratgeber von 2023 ein Geldgeschenk von 30 bis 50 Euro ([inFranken.de](https://www.infranken.de/ratgeber/feiertage-tradition/hochzeit-wie-viel-geld-verschenke-ich-freunden-kollegen-verwandten-art-5059486)).
 
-Wenn du unsicher bist, rechne rückwärts. Ein **hypothetisches Beispiel**: Das Team möchte ein Geschenk für etwa 80 Euro kaufen, und 16 Leute machen mit. Dann kommt das Geschenk schon mit 5 Euro pro Person zusammen. Ein höherer Betrag ist nett, aber nicht nötig.
+## Muss ich einem Kollegen etwas zum Geburtstag schenken?
 
-Fragst du kurz nach, was geplant ist, musst du nicht raten. So weißt du, ob dein Beitrag passt, wie beim Kochen: Erst schaust du ins Rezept, dann gibst du das Salz dazu.
+Nein. Ein freundlicher Glückwunsch oder deine Unterschrift auf der Karte genügt. Linda Kaiser, stellvertretende Vorsitzende der Deutschen-Knigge-Gesellschaft, sagt über Geschenke unter Kollegen: „Jeder gibt, was er möchte, unter Umständen auch nichts“ ([leinetal24](https://www.leinetal24.de/wirtschaft/geschenk-rente-finden-selbstgemacht-diy-geld-lustig-knigge-expertin-kollege-arbeit-freund-zr-92573853.html)).
 
-## Kleine Beträge, die sich summieren
+Fair wird es, wenn das Team alle gleich behandelt. Der Rat von desired.de: Entweder bekommen alle ein Geschenk zum (runden) Geburtstag oder niemand ([desired.de](https://www.desired.de/karriere/geburtstag-im-buero-feiern-dos-and-don-ts--01HF6PA653AF1BR1V6CT2GR1MD)).
 
-Einzeln fällt eine Sammlung kaum ins Gewicht. Über ein Jahr hinweg sieht das anders aus. Ein **hypothetisches Beispiel**: Ein Team mit 20 Leuten hat 20 Geburtstage im Jahr, dazu ein paar Abschiede und vielleicht eine Hochzeit. Bei durchschnittlich 5 Euro pro Anlass kommen schnell 120 Euro oder mehr zusammen.
+## Vier Faktoren für deinen Beitrag
 
-Diese Ausgaben lassen sich gut planen. Leg dir einen kleinen festen Monatsbetrag für „Büro-Soziales“ zurück, so wie für Kaffee, Kantine oder Pendeln. Wie du die Nebenkosten fürs Büro grundsätzlich im Griff behältst, erfährst du in unserem Artikel darüber, [wie du Rückkehr-ins-Büro-Tage mit einer Kostenobergrenze pro Bürotag budgetierst](https://monee-app.com/de/blog/so-budgetierst-du-ruckkehr-ins-buro-tage-mit-einer-kostenobergrenze-pro-burotag/).
+1. **Nähe zur Person:** Für die Kollegin, mit der du täglich arbeitest, darfst du mehr geben als für jemanden, den du nur vom Flur kennst.
+2. **Anlass:** Ein Geburtstag kommt jedes Jahr wieder, der Abschied in den Ruhestand meist nur einmal.
+3. **Größe der Gruppe:** Je mehr Leute mitmachen, desto kleiner kann der einzelne Beitrag sein.
+4. **Dein Budget:** Entscheidend ist, was du gut entbehren kannst. Auch ein gutes Gehalt verpflichtet dich nicht zu einem höheren Betrag.
+
+Bist du unsicher, frag nach dem geplanten Geschenk und rechne rückwärts. Ein **hypothetisches Beispiel**: Das Geschenk soll 80 Euro kosten und 16 Leute machen mit. Dann reichen 5 Euro pro Person.
 
 ## Weniger geben oder aussetzen, ohne dass es peinlich wird
 
-- **Umschlag statt Liste:** Bei einem verschlossenen Umschlag oder einer Spardose sieht niemand, wer wie viel gegeben hat.
-- **Glückwunsch zählt mit:** Eine persönliche Zeile auf der Karte kommt oft besser an als ein paar Euro mehr.
-- **Kein Rechtfertigungszwang:** Ein freundliches „Diesmal bin ich nicht dabei, aber ich unterschreibe gern die Karte“ reicht.
-- **Eigene Grenze setzen:** Wenn sich die Sammlungen häufen, kannst du dich auf bestimmte Anlässe beschränken, etwa nur auf Abschiede und Hochzeiten.
+- **Kurz absagen:** „Diesmal bin ich nicht dabei, aber ich unterschreibe gern die Karte“ reicht. Einen Grund musst du nicht nennen.
+- **Persönlich gratulieren:** Ein paar herzliche Worte gehen auch ohne Geldbeitrag.
+- **Eigene Grenze setzen:** Häufen sich die Sammlungen, beteiligst du dich zum Beispiel nur an Abschieden und Hochzeiten oder nur im eigenen Team.
 
-## Wenn du selbst sammelst
+## Geld sammeln für Kollegen: Vorlage und Tipps
 
-1. **Vorab einen Rahmen festlegen:** Fachbeiträge empfehlen, dass sich das Team vorab auf einen einheitlichen und angemessenen Preisrahmen einigt. So überbietet sich niemand gegenseitig, und die beschenkte Person fühlt sich nicht überfordert ([ZWP online](https://www.zwp-online.info/zwpnews/dental-news/branchenmeldungen/oh-du-heimliche-geschenke-knigge-unter-kollegen)).
-2. **Zielbetrag statt Pflichtbetrag nennen:** „Wir planen ein Geschenk für rund 80 Euro“ ist eine Orientierung. „Jeder gibt 10 Euro“ setzt Leute unter Druck.
-3. **Anonym einsammeln:** Ein Umschlag oder ein Sparschwein auf dem Tisch nimmt allen den Druck.
-4. **Nach dem Arbeitgeber fragen:** Teure Geschenke sollten laut Knigge-Expertin Kaiser eher von der Geschäftsleitung kommen, sofern das im Unternehmen Tradition ist ([leinetal24](https://www.leinetal24.de/wirtschaft/geschenk-rente-finden-selbstgemacht-diy-geld-lustig-knigge-expertin-kollege-arbeit-freund-zr-92573853.html)).
+In die Rundmail gehört, wer sammelt, was geplant ist und wie und bis wann man etwas geben kann. Einen festen Betrag solltest du eher weglassen, weil er die Freiwilligkeit einschränkt. Eine Ausnahme ist sinnvoll, wenn das Team vorab gemeinsam ein Sachgeschenk beschlossen hat ([working@office](https://www.workingoffice.de/korrespondenz/geschaeftsbriefe/belegschaft-mitarbeiter-kollegen/rundmail-um-geld-zu-sammeln/)).
 
-Gut zu wissen für Deutschland: Der Arbeitgeber kann seinen Beschäftigten zu persönlichen Anlässen wie Geburtstag, Hochzeit oder Geburt eines Kindes Sachgeschenke bis 60 Euro brutto steuer- und sozialversicherungsfrei machen. Geldgeschenke des Arbeitgebers gehören dagegen immer zum steuerpflichtigen Arbeitslohn (R 19.6 LStR, [lohn-info.de](https://lohn-info.de/aufmerksamkeiten.html)). Wenn sich die Firma beteiligt, ist ein Sachgeschenk oder ein Blumenstrauß deshalb oft die einfachere Lösung.
+**Vorlage zum Anpassen:**
+
+> **Betreff:** Geschenk für [Name] zum [Anlass]
+>
+> Hallo zusammen,
+>
+> [Name] feiert am [Datum] [Anlass]. Wir möchten gemeinsam [Geschenkidee] für rund [Zielbetrag] Euro schenken.
+>
+> Wer mitmachen möchte, kann bis [Datum] etwas in den Umschlag bei [Name, Ort] legen. Jeder Betrag ist willkommen und die Teilnahme ist freiwillig. Die Karte liegt ebenfalls dort. Unterschreibt gern auch, wenn ihr nichts beisteuert.
+>
+> Bitte verratet [Name] noch nichts.
+>
+> Danke und viele Grüße
+> [Dein Name]
+
+Das hilft beim Sammeln:
+
+- **Rahmen vorab klären:** Ein gemeinsam vereinbarter, angemessener Preisrahmen verhindert, dass sich jemand unter Druck gesetzt fühlt oder das Geschenk die Person überfordert ([ZWP online](https://www.zwp-online.info/zwpnews/dental-news/branchenmeldungen/oh-du-heimliche-geschenke-knigge-unter-kollegen)).
+- **Anonym sammeln:** Bei einem Umschlag oder einer Sammelbox sieht niemand, wer wie viel gegeben hat. Führe auch keine Liste der Beträge.
+- **Erst sammeln, dann kaufen:** So musst du keine Differenz aus eigener Tasche zahlen.
+
+### Lohnt sich eine Geburtstagskasse?
+
+In festen Teams kann sie einzelne Sammlungen ersetzen. Ein **hypothetisches Beispiel**: Zahlen zehn Leute je 2 Euro im Monat ein, sind das 240 Euro im Jahr, also 24 Euro pro Geburtstag.
+
+Klärt vorher, wer die Kasse führt, welche Anlässe zählen und was mit dem Guthaben passiert, wenn jemand das Team verlässt. Auch hier sollte die Teilnahme freiwillig sein.
+
+## Geschenk zum Ruhestand: Was passt?
+
+Kaiser empfiehlt, das Geschenk an den Vorlieben der Person und am Budget der Gruppe auszurichten. Hobbys sind ein guter Anhaltspunkt. Auch gesammeltes Geld in einer schönen Karte ist möglich, und wer unsicher ist, fragt einfach nach. Große Geschenke wie eine teure Uhr sollten von der Geschäftsleitung ausgehen, wenn das im Unternehmen Tradition ist ([leinetal24](https://www.leinetal24.de/wirtschaft/geschenk-rente-finden-selbstgemacht-diy-geld-lustig-knigge-expertin-kollege-arbeit-freund-zr-92573853.html)).
+
+## Wenn sich der Arbeitgeber beteiligt
+
+In Deutschland bleiben Sachgeschenke des Arbeitgebers zu persönlichen Anlässen wie Geburtstag, Hochzeit oder Dienstjubiläum bis **60 Euro brutto je Anlass** steuerfrei. Dieser Wert wird auch für 2027 genannt ([Mittelstand Anzeiger, Stand Dezember 2026](https://www.mittelstand-anzeiger.de/sachbezug-2027/)).
+
+Es handelt sich um eine Freigrenze: Liegt der Wert darüber, ist das gesamte Geschenk steuer- und beitragspflichtig. Geld vom Arbeitgeber zählt immer zum Arbeitslohn, auch bei kleinen Beträgen. Weihnachten gilt nicht als persönlicher Anlass ([lohn-info.de](https://lohn-info.de/aufmerksamkeiten.html)).
+
+## Kleine Beträge fürs Jahr einplanen
+
+Ein **hypothetisches Beispiel**: 20 Geburtstage und vier weitere Anlässe zu je 5 Euro ergeben 120 Euro im Jahr, also 10 Euro im Monat.
+
+Leg dafür ein kleines Budget wie „Büro-Soziales“ fest. In [Monee](https://monee-app.com/) kannst du dafür kostenlos eine eigene Kategorie mit Budget anlegen und nicht genutztes Geld in den nächsten Zeitraum übertragen. Ist das Budget aufgebraucht, unterschreibst du beim nächsten Mal nur die Karte.
+
+Für andere Kosten rund um den Job helfen dir eine [Kostenobergrenze pro Bürotag](https://monee-app.com/de/blog/so-budgetierst-du-ruckkehr-ins-buro-tage-mit-einer-kostenobergrenze-pro-burotag/) und ein [Budget für Arbeitskleidung](https://monee-app.com/de/blog/arbeitskleidung-budgetieren-ohne-zu-viel-zu-kaufen/).
 
 ## Das Wichtigste in Kürze
 
-- 5 bis 10 Euro reichen für die meisten Sammlungen. Bei großen Anlässen sind bis etwa 20 Euro angemessen.
-- Deinen Beitrag bestimmen deine Nähe zur Person, der Anlass, die Größe des Teams und dein Budget, nicht dein Gehalt.
-- Weniger zu geben oder auszusetzen ist legitim. Eine herzliche Karte zählt auch.
-- Über das Jahr summieren sich kleine Beträge. Plane sie deshalb fest mit ein.
+- 5 bis 10 Euro reichen für die meisten Sammlungen, zum Geburtstag oft auch 2 bis 5 Euro.
+- Bei Hochzeit, Abschied oder Ruhestand sind bis etwa 20 Euro passend, wenn du der Person nahestehst.
+- Nähe, Anlass, Gruppengröße und dein Budget bestimmen den Betrag.
+- Niemand muss mitmachen. Eine unterschriebene Karte ist auch eine schöne Geste.
+
+## Quellen
+
+- [desired.de: Geburtstag im Büro feiern – Dos and Don'ts](https://www.desired.de/karriere/geburtstag-im-buero-feiern-dos-and-don-ts--01HF6PA653AF1BR1V6CT2GR1MD)
+- [Wishlist: Geld sammeln für Kollegen (2026)](https://wishlist.de/blog/geld-sammeln-fuer-kollegen-komplett-guide)
+- [Teamkarte: Geschenke für Kollegen – Wie viel Geld ist angemessen?](https://teamkarte.de/geschenke-kollegen-wieviel-geld/)
+- [inFranken.de: Geldgeschenke zur Hochzeit](https://www.infranken.de/ratgeber/feiertage-tradition/hochzeit-wie-viel-geld-verschenke-ich-freunden-kollegen-verwandten-art-5059486)
+- [leinetal24: Geschenke zur Rente für Freunde und Kollegen](https://www.leinetal24.de/wirtschaft/geschenk-rente-finden-selbstgemacht-diy-geld-lustig-knigge-expertin-kollege-arbeit-freund-zr-92573853.html)
+- [working@office: Rundmail zum Geldsammeln formulieren](https://www.workingoffice.de/korrespondenz/geschaeftsbriefe/belegschaft-mitarbeiter-kollegen/rundmail-um-geld-zu-sammeln/)
+- [ZWP online: Geschenke-Knigge unter Kollegen](https://www.zwp-online.info/zwpnews/dental-news/branchenmeldungen/oh-du-heimliche-geschenke-knigge-unter-kollegen)
+- [Mittelstand Anzeiger: Sachbezug 2027](https://www.mittelstand-anzeiger.de/sachbezug-2027/)
+- [lohn-info.de: Aufmerksamkeiten](https://lohn-info.de/aufmerksamkeiten.html)
