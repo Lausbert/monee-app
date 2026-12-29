@@ -17,7 +17,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/blog/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/"/>
@@ -75,7 +75,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/de/blog/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -133,7 +133,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/fr/blog/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -191,7 +191,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/es/blog/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -249,7 +249,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/pt/blog/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -307,7 +307,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/it/blog/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -365,7 +365,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/ru/blog/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -423,7 +423,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/hi/blog/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -7033,6 +7033,19 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-funzionano-gli-sconti-digitali-al-supermercato/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-rabotayut-tsifrovye-skidki-v-supermarketah/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-do-digital-supermarket-discounts-work/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/blog/should-you-count-savings-as-an-expense-in-your-budget/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/solltest-du-ersparnisse-im-budget-als-ausgabe-zahlen/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/lepargne-est-elle-une-depense-dans-votre-budget/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/el-ahorro-es-un-gasto-como-incluirlo-en-tu-presupuesto/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/poupanca-e-despesa-como-inclui-la-no-orcamento/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/i-risparmi-vanno-considerati-una-spesa-nel-budget/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/sberezheniya-eto-rashod-kak-uchityvat-ih-v-byudzhete/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/should-you-count-savings-as-an-expense-in-your-budget/"/>
   </url>
   <url>
     <loc>https://monee-app.com/blog/how-to-reconcile-cash-cards-and-transfers-without-double-counting/</loc>
@@ -14112,6 +14125,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-do-digital-supermarket-discounts-work/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/de/blog/solltest-du-ersparnisse-im-budget-als-ausgabe-zahlen/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/should-you-count-savings-as-an-expense-in-your-budget/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/lepargne-est-elle-une-depense-dans-votre-budget/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/el-ahorro-es-un-gasto-como-incluirlo-en-tu-presupuesto/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/poupanca-e-despesa-como-inclui-la-no-orcamento/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/i-risparmi-vanno-considerati-una-spesa-nel-budget/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/sberezheniya-eto-rashod-kak-uchityvat-ih-v-byudzhete/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/should-you-count-savings-as-an-expense-in-your-budget/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/de/blog/wie-du-bargeld-karten-und-uberweisungen-ohne-doppelzahlung-abgleichst/</loc>
     <lastmod>2025-10-06</lastmod>
     <changefreq>monthly</changefreq>
@@ -21180,6 +21206,19 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-funzionano-gli-sconti-digitali-al-supermercato/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-rabotayut-tsifrovye-skidki-v-supermarketah/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-do-digital-supermarket-discounts-work/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/fr/blog/lepargne-est-elle-une-depense-dans-votre-budget/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/should-you-count-savings-as-an-expense-in-your-budget/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/solltest-du-ersparnisse-im-budget-als-ausgabe-zahlen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/el-ahorro-es-un-gasto-como-incluirlo-en-tu-presupuesto/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/poupanca-e-despesa-como-inclui-la-no-orcamento/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/i-risparmi-vanno-considerati-una-spesa-nel-budget/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/sberezheniya-eto-rashod-kak-uchityvat-ih-v-byudzhete/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/should-you-count-savings-as-an-expense-in-your-budget/"/>
   </url>
   <url>
     <loc>https://monee-app.com/fr/blog/comment-rapprocher-especes-cartes-et-transferts-sans-double-comptabilisation/</loc>
@@ -28252,6 +28291,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-do-digital-supermarket-discounts-work/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/es/blog/el-ahorro-es-un-gasto-como-incluirlo-en-tu-presupuesto/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/should-you-count-savings-as-an-expense-in-your-budget/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/solltest-du-ersparnisse-im-budget-als-ausgabe-zahlen/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/lepargne-est-elle-une-depense-dans-votre-budget/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/poupanca-e-despesa-como-inclui-la-no-orcamento/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/i-risparmi-vanno-considerati-una-spesa-nel-budget/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/sberezheniya-eto-rashod-kak-uchityvat-ih-v-byudzhete/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/should-you-count-savings-as-an-expense-in-your-budget/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/es/blog/como-conciliar-efectivo-tarjetas-y-transferencias-sin-doble-contabilizacion/</loc>
     <lastmod>2025-10-06</lastmod>
     <changefreq>monthly</changefreq>
@@ -35322,6 +35374,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-do-digital-supermarket-discounts-work/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/pt/blog/poupanca-e-despesa-como-inclui-la-no-orcamento/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/should-you-count-savings-as-an-expense-in-your-budget/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/solltest-du-ersparnisse-im-budget-als-ausgabe-zahlen/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/lepargne-est-elle-une-depense-dans-votre-budget/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/el-ahorro-es-un-gasto-como-incluirlo-en-tu-presupuesto/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/i-risparmi-vanno-considerati-una-spesa-nel-budget/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/sberezheniya-eto-rashod-kak-uchityvat-ih-v-byudzhete/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/should-you-count-savings-as-an-expense-in-your-budget/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/pt/blog/como-conciliar-dinheiro-cartoes-e-transferencias-sem-dupla-contagem/</loc>
     <lastmod>2025-10-06</lastmod>
     <changefreq>monthly</changefreq>
@@ -41691,7 +41756,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/it/blog/come-scrivere-una-lettera-per-chiedere-uno-sconto/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-to-write-a-request-letter-for-a-discount-on-fees/"/>
@@ -42390,6 +42455,19 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/como-funcionam-os-descontos-digitais-de-supermercado/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-rabotayut-tsifrovye-skidki-v-supermarketah/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-do-digital-supermarket-discounts-work/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/it/blog/i-risparmi-vanno-considerati-una-spesa-nel-budget/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/should-you-count-savings-as-an-expense-in-your-budget/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/solltest-du-ersparnisse-im-budget-als-ausgabe-zahlen/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/lepargne-est-elle-une-depense-dans-votre-budget/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/el-ahorro-es-un-gasto-como-incluirlo-en-tu-presupuesto/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/poupanca-e-despesa-como-inclui-la-no-orcamento/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/sberezheniya-eto-rashod-kak-uchityvat-ih-v-byudzhete/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/should-you-count-savings-as-an-expense-in-your-budget/"/>
   </url>
   <url>
     <loc>https://monee-app.com/it/blog/come-riconciliare-contanti-carte-e-trasferimenti-senza-doppio-conteggio/</loc>
@@ -49462,6 +49540,19 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-do-digital-supermarket-discounts-work/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/ru/blog/sberezheniya-eto-rashod-kak-uchityvat-ih-v-byudzhete/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/should-you-count-savings-as-an-expense-in-your-budget/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/solltest-du-ersparnisse-im-budget-als-ausgabe-zahlen/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/lepargne-est-elle-une-depense-dans-votre-budget/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/el-ahorro-es-un-gasto-como-incluirlo-en-tu-presupuesto/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/poupanca-e-despesa-como-inclui-la-no-orcamento/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/i-risparmi-vanno-considerati-una-spesa-nel-budget/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/should-you-count-savings-as-an-expense-in-your-budget/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/ru/blog/kak-sveryat-nalichnye-karty-i-perevody-bez-dvoynogo-uchyota/</loc>
     <lastmod>2025-10-06</lastmod>
     <changefreq>monthly</changefreq>
@@ -56519,6 +56610,19 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/como-funcionam-os-descontos-digitais-de-supermercado/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-funzionano-gli-sconti-digitali-al-supermercato/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-rabotayut-tsifrovye-skidki-v-supermarketah/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/hi/blog/should-you-count-savings-as-an-expense-in-your-budget/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/should-you-count-savings-as-an-expense-in-your-budget/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/solltest-du-ersparnisse-im-budget-als-ausgabe-zahlen/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/lepargne-est-elle-une-depense-dans-votre-budget/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/el-ahorro-es-un-gasto-como-incluirlo-en-tu-presupuesto/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/poupanca-e-despesa-como-inclui-la-no-orcamento/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/i-risparmi-vanno-considerati-una-spesa-nel-budget/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/sberezheniya-eto-rashod-kak-uchityvat-ih-v-byudzhete/"/>
   </url>
   <url>
     <loc>https://monee-app.com/hi/blog/how-to-reconcile-cash-cards-and-transfers-without-double-counting/</loc>
