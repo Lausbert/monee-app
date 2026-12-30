@@ -17,7 +17,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/blog/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/"/>
@@ -75,7 +75,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/de/blog/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -133,7 +133,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/fr/blog/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -191,7 +191,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/es/blog/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -249,7 +249,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/pt/blog/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -307,7 +307,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/it/blog/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -365,7 +365,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/ru/blog/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -423,7 +423,7 @@
   </url>
   <url>
     <loc>https://monee-app.com/hi/blog/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/"/>
@@ -7072,6 +7072,45 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-riconciliare-contanti-carte-e-trasferimenti-senza-doppio-conteggio/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-sveryat-nalichnye-karty-i-perevody-bez-dvoynogo-uchyota/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-reconcile-cash-cards-and-transfers-without-double-counting/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/blog/how-much-should-you-spend-on-a-valentines-day-gift/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/wie-viel-schenkt-man-zum-valentinstag/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/quel-budget-pour-un-cadeau-de-saint-valentin/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/cuanto-gastar-en-un-regalo-de-san-valentin/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/quanto-gastar-no-presente-de-dia-dos-namorados/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/quanto-spendere-per-un-regalo-di-san-valentino/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/skolko-potratit-na-podarok-na-14-fevralya/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-much-should-you-spend-on-a-valentines-day-gift/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/blog/how-much-money-should-you-give-for-an-18th-birthday/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/wie-viel-geld-schenkt-man-zum-18-geburtstag/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/combien-donner-pour-les-18-ans-dun-proche/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/cuanto-dinero-regalar-por-los-18-anos/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/quanto-dar-de-presente-de-18-anos-em-dinheiro/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/quanti-soldi-regalare-per-i-18-anni-di-un-nipote/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/skolko-deneg-podarit-na-18-letie/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-much-money-should-you-give-for-an-18th-birthday/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/blog/how-much-money-should-you-give-for-a-50th-birthday/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/wie-viel-geld-schenkt-man-zum-50-geburtstag-pro-person/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/combien-donner-pour-un-anniversaire-adulte/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/cuanto-gastar-en-un-regalo-de-cumpleanos-para-un-amigo/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/quanto-dar-de-presente-de-50-anos-a-um-amigo/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/quanti-soldi-regalare-per-un-compleanno-di-50-anni/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/skolko-deneg-podarit-drugu-na-50-let/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-much-money-should-you-give-for-a-50th-birthday/"/>
   </url>
   <url>
     <loc>https://monee-app.com/blog/how-to-negotiate-medical-bills-and-set-a-nointerest-payment-plan/</loc>
@@ -14177,6 +14216,45 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-reconcile-cash-cards-and-transfers-without-double-counting/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/de/blog/wie-viel-schenkt-man-zum-valentinstag/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-much-should-you-spend-on-a-valentines-day-gift/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/quel-budget-pour-un-cadeau-de-saint-valentin/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/cuanto-gastar-en-un-regalo-de-san-valentin/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/quanto-gastar-no-presente-de-dia-dos-namorados/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/quanto-spendere-per-un-regalo-di-san-valentino/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/skolko-potratit-na-podarok-na-14-fevralya/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-much-should-you-spend-on-a-valentines-day-gift/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/de/blog/wie-viel-geld-schenkt-man-zum-18-geburtstag/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-much-money-should-you-give-for-an-18th-birthday/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/combien-donner-pour-les-18-ans-dun-proche/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/cuanto-dinero-regalar-por-los-18-anos/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/quanto-dar-de-presente-de-18-anos-em-dinheiro/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/quanti-soldi-regalare-per-i-18-anni-di-un-nipote/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/skolko-deneg-podarit-na-18-letie/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-much-money-should-you-give-for-an-18th-birthday/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/de/blog/wie-viel-geld-schenkt-man-zum-50-geburtstag-pro-person/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-much-money-should-you-give-for-a-50th-birthday/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/combien-donner-pour-un-anniversaire-adulte/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/cuanto-gastar-en-un-regalo-de-cumpleanos-para-un-amigo/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/quanto-dar-de-presente-de-50-anos-a-um-amigo/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/quanti-soldi-regalare-per-un-compleanno-di-50-anni/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/skolko-deneg-podarit-drugu-na-50-let/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-much-money-should-you-give-for-a-50th-birthday/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/de/blog/wie-du-medizinische-rechnungen-verhandelst-und-einen-zinsfreien-zahlungsplan-einrichtest/</loc>
     <lastmod>2025-10-06</lastmod>
     <changefreq>monthly</changefreq>
@@ -21271,6 +21349,45 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-riconciliare-contanti-carte-e-trasferimenti-senza-doppio-conteggio/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-sveryat-nalichnye-karty-i-perevody-bez-dvoynogo-uchyota/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-reconcile-cash-cards-and-transfers-without-double-counting/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/fr/blog/quel-budget-pour-un-cadeau-de-saint-valentin/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-much-should-you-spend-on-a-valentines-day-gift/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/wie-viel-schenkt-man-zum-valentinstag/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/cuanto-gastar-en-un-regalo-de-san-valentin/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/quanto-gastar-no-presente-de-dia-dos-namorados/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/quanto-spendere-per-un-regalo-di-san-valentino/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/skolko-potratit-na-podarok-na-14-fevralya/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-much-should-you-spend-on-a-valentines-day-gift/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/fr/blog/combien-donner-pour-les-18-ans-dun-proche/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-much-money-should-you-give-for-an-18th-birthday/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/wie-viel-geld-schenkt-man-zum-18-geburtstag/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/cuanto-dinero-regalar-por-los-18-anos/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/quanto-dar-de-presente-de-18-anos-em-dinheiro/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/quanti-soldi-regalare-per-i-18-anni-di-un-nipote/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/skolko-deneg-podarit-na-18-letie/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-much-money-should-you-give-for-an-18th-birthday/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/fr/blog/combien-donner-pour-un-anniversaire-adulte/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-much-money-should-you-give-for-a-50th-birthday/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/wie-viel-geld-schenkt-man-zum-50-geburtstag-pro-person/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/cuanto-gastar-en-un-regalo-de-cumpleanos-para-un-amigo/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/quanto-dar-de-presente-de-50-anos-a-um-amigo/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/quanti-soldi-regalare-per-un-compleanno-di-50-anni/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/skolko-deneg-podarit-drugu-na-50-let/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-much-money-should-you-give-for-a-50th-birthday/"/>
   </url>
   <url>
     <loc>https://monee-app.com/fr/blog/comment-negocier-des-factures-medicales-et-mettre-en-place-un-plan-de-paiement-sans-interets/</loc>
@@ -28369,6 +28486,45 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-reconcile-cash-cards-and-transfers-without-double-counting/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/es/blog/cuanto-gastar-en-un-regalo-de-san-valentin/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-much-should-you-spend-on-a-valentines-day-gift/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/wie-viel-schenkt-man-zum-valentinstag/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/quel-budget-pour-un-cadeau-de-saint-valentin/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/quanto-gastar-no-presente-de-dia-dos-namorados/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/quanto-spendere-per-un-regalo-di-san-valentino/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/skolko-potratit-na-podarok-na-14-fevralya/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-much-should-you-spend-on-a-valentines-day-gift/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/es/blog/cuanto-dinero-regalar-por-los-18-anos/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-much-money-should-you-give-for-an-18th-birthday/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/wie-viel-geld-schenkt-man-zum-18-geburtstag/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/combien-donner-pour-les-18-ans-dun-proche/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/quanto-dar-de-presente-de-18-anos-em-dinheiro/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/quanti-soldi-regalare-per-i-18-anni-di-un-nipote/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/skolko-deneg-podarit-na-18-letie/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-much-money-should-you-give-for-an-18th-birthday/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/es/blog/cuanto-gastar-en-un-regalo-de-cumpleanos-para-un-amigo/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-much-money-should-you-give-for-a-50th-birthday/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/wie-viel-geld-schenkt-man-zum-50-geburtstag-pro-person/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/combien-donner-pour-un-anniversaire-adulte/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/quanto-dar-de-presente-de-50-anos-a-um-amigo/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/quanti-soldi-regalare-per-un-compleanno-di-50-anni/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/skolko-deneg-podarit-drugu-na-50-let/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-much-money-should-you-give-for-a-50th-birthday/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/es/blog/como-negociar-facturas-medicas-y-establecer-un-plan-de-pago-sin-intereses/</loc>
     <lastmod>2025-10-06</lastmod>
     <changefreq>monthly</changefreq>
@@ -35463,6 +35619,45 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-riconciliare-contanti-carte-e-trasferimenti-senza-doppio-conteggio/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-sveryat-nalichnye-karty-i-perevody-bez-dvoynogo-uchyota/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-reconcile-cash-cards-and-transfers-without-double-counting/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/pt/blog/quanto-gastar-no-presente-de-dia-dos-namorados/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-much-should-you-spend-on-a-valentines-day-gift/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/wie-viel-schenkt-man-zum-valentinstag/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/quel-budget-pour-un-cadeau-de-saint-valentin/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/cuanto-gastar-en-un-regalo-de-san-valentin/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/quanto-spendere-per-un-regalo-di-san-valentino/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/skolko-potratit-na-podarok-na-14-fevralya/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-much-should-you-spend-on-a-valentines-day-gift/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/pt/blog/quanto-dar-de-presente-de-18-anos-em-dinheiro/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-much-money-should-you-give-for-an-18th-birthday/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/wie-viel-geld-schenkt-man-zum-18-geburtstag/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/combien-donner-pour-les-18-ans-dun-proche/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/cuanto-dinero-regalar-por-los-18-anos/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/quanti-soldi-regalare-per-i-18-anni-di-un-nipote/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/skolko-deneg-podarit-na-18-letie/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-much-money-should-you-give-for-an-18th-birthday/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/pt/blog/quanto-dar-de-presente-de-50-anos-a-um-amigo/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-much-money-should-you-give-for-a-50th-birthday/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/wie-viel-geld-schenkt-man-zum-50-geburtstag-pro-person/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/combien-donner-pour-un-anniversaire-adulte/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/cuanto-gastar-en-un-regalo-de-cumpleanos-para-un-amigo/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/quanti-soldi-regalare-per-un-compleanno-di-50-anni/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/skolko-deneg-podarit-drugu-na-50-let/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-much-money-should-you-give-for-a-50th-birthday/"/>
   </url>
   <url>
     <loc>https://monee-app.com/pt/blog/como-negociar-contas-medicas-e-definir-um-plano-de-pagamento-sem-juros/</loc>
@@ -42561,6 +42756,45 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-reconcile-cash-cards-and-transfers-without-double-counting/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/it/blog/quanto-spendere-per-un-regalo-di-san-valentino/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-much-should-you-spend-on-a-valentines-day-gift/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/wie-viel-schenkt-man-zum-valentinstag/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/quel-budget-pour-un-cadeau-de-saint-valentin/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/cuanto-gastar-en-un-regalo-de-san-valentin/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/quanto-gastar-no-presente-de-dia-dos-namorados/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/skolko-potratit-na-podarok-na-14-fevralya/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-much-should-you-spend-on-a-valentines-day-gift/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/it/blog/quanti-soldi-regalare-per-i-18-anni-di-un-nipote/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-much-money-should-you-give-for-an-18th-birthday/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/wie-viel-geld-schenkt-man-zum-18-geburtstag/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/combien-donner-pour-les-18-ans-dun-proche/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/cuanto-dinero-regalar-por-los-18-anos/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/quanto-dar-de-presente-de-18-anos-em-dinheiro/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/skolko-deneg-podarit-na-18-letie/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-much-money-should-you-give-for-an-18th-birthday/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/it/blog/quanti-soldi-regalare-per-un-compleanno-di-50-anni/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-much-money-should-you-give-for-a-50th-birthday/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/wie-viel-geld-schenkt-man-zum-50-geburtstag-pro-person/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/combien-donner-pour-un-anniversaire-adulte/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/cuanto-gastar-en-un-regalo-de-cumpleanos-para-un-amigo/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/quanto-dar-de-presente-de-50-anos-a-um-amigo/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/skolko-deneg-podarit-drugu-na-50-let/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-much-money-should-you-give-for-a-50th-birthday/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/it/blog/come-negoziare-le-fatture-mediche-e-impostare-un-piano-di-pagamento-senza-interessi/</loc>
     <lastmod>2025-10-06</lastmod>
     <changefreq>monthly</changefreq>
@@ -49657,6 +49891,45 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-to-reconcile-cash-cards-and-transfers-without-double-counting/"/>
   </url>
   <url>
+    <loc>https://monee-app.com/ru/blog/skolko-potratit-na-podarok-na-14-fevralya/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-much-should-you-spend-on-a-valentines-day-gift/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/wie-viel-schenkt-man-zum-valentinstag/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/quel-budget-pour-un-cadeau-de-saint-valentin/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/cuanto-gastar-en-un-regalo-de-san-valentin/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/quanto-gastar-no-presente-de-dia-dos-namorados/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/quanto-spendere-per-un-regalo-di-san-valentino/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-much-should-you-spend-on-a-valentines-day-gift/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/ru/blog/skolko-deneg-podarit-na-18-letie/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-much-money-should-you-give-for-an-18th-birthday/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/wie-viel-geld-schenkt-man-zum-18-geburtstag/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/combien-donner-pour-les-18-ans-dun-proche/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/cuanto-dinero-regalar-por-los-18-anos/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/quanto-dar-de-presente-de-18-anos-em-dinheiro/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/quanti-soldi-regalare-per-i-18-anni-di-un-nipote/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-much-money-should-you-give-for-an-18th-birthday/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/ru/blog/skolko-deneg-podarit-drugu-na-50-let/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-much-money-should-you-give-for-a-50th-birthday/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/wie-viel-geld-schenkt-man-zum-50-geburtstag-pro-person/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/combien-donner-pour-un-anniversaire-adulte/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/cuanto-gastar-en-un-regalo-de-cumpleanos-para-un-amigo/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/quanto-dar-de-presente-de-50-anos-a-um-amigo/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/quanti-soldi-regalare-per-un-compleanno-di-50-anni/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://monee-app.com/hi/blog/how-much-money-should-you-give-for-a-50th-birthday/"/>
+  </url>
+  <url>
     <loc>https://monee-app.com/ru/blog/kak-dogovoritsya-po-meditsinskim-schetam-i-oformit-besprotsentnyy-plan-platezhey/</loc>
     <lastmod>2025-10-06</lastmod>
     <changefreq>monthly</changefreq>
@@ -56740,6 +57013,45 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/como-conciliar-dinheiro-cartoes-e-transferencias-sem-dupla-contagem/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/come-riconciliare-contanti-carte-e-trasferimenti-senza-doppio-conteggio/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/kak-sveryat-nalichnye-karty-i-perevody-bez-dvoynogo-uchyota/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/hi/blog/how-much-should-you-spend-on-a-valentines-day-gift/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-much-should-you-spend-on-a-valentines-day-gift/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/wie-viel-schenkt-man-zum-valentinstag/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/quel-budget-pour-un-cadeau-de-saint-valentin/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/cuanto-gastar-en-un-regalo-de-san-valentin/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/quanto-gastar-no-presente-de-dia-dos-namorados/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/quanto-spendere-per-un-regalo-di-san-valentino/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/skolko-potratit-na-podarok-na-14-fevralya/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/hi/blog/how-much-money-should-you-give-for-an-18th-birthday/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-much-money-should-you-give-for-an-18th-birthday/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/wie-viel-geld-schenkt-man-zum-18-geburtstag/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/combien-donner-pour-les-18-ans-dun-proche/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/cuanto-dinero-regalar-por-los-18-anos/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/quanto-dar-de-presente-de-18-anos-em-dinheiro/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/quanti-soldi-regalare-per-i-18-anni-di-un-nipote/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/skolko-deneg-podarit-na-18-letie/"/>
+  </url>
+  <url>
+    <loc>https://monee-app.com/hi/blog/how-much-money-should-you-give-for-a-50th-birthday/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://monee-app.com/blog/how-much-money-should-you-give-for-a-50th-birthday/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://monee-app.com/de/blog/wie-viel-geld-schenkt-man-zum-50-geburtstag-pro-person/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://monee-app.com/fr/blog/combien-donner-pour-un-anniversaire-adulte/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://monee-app.com/es/blog/cuanto-gastar-en-un-regalo-de-cumpleanos-para-un-amigo/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://monee-app.com/pt/blog/quanto-dar-de-presente-de-50-anos-a-um-amigo/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://monee-app.com/it/blog/quanti-soldi-regalare-per-un-compleanno-di-50-anni/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://monee-app.com/ru/blog/skolko-deneg-podarit-drugu-na-50-let/"/>
   </url>
   <url>
     <loc>https://monee-app.com/hi/blog/how-to-negotiate-medical-bills-and-set-a-nointerest-payment-plan/</loc>
