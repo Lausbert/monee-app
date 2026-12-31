@@ -2,6 +2,8 @@
 title: "How to Decide Annual vs Monthly Subscriptions with Break‑Even Math"
 excerpt: "A crisp rule to choose annual or monthly: compute break‑even months from the advertised discount, then add a small safety margin for uncertainty, refunds, and pauses. Visuals, examples, and pitfalls."
 keywords: "annual vs monthly, break-even months, subscription discount, budgeting rules, category caps, spending labels, churn risk, household budgeting, recurring transactions, category caps, Monee"
+seoTitle: "Annual vs Monthly Subscription: Which Saves More?"
+metaDescription: "Annual vs monthly subscription: multiply 12 by (1 − the discount) to get your break-even months. Expect to use it at least that long? Choose annual."
 ---
 Choosing an annual plan feels efficient; choosing monthly feels flexible. You don’t need a spreadsheet to decide. You need one tiny formula and a quick check for uncertainty.
 

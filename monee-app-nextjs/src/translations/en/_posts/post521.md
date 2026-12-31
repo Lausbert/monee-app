@@ -2,8 +2,8 @@
 title: "Do I Need Shipping Insurance When Selling Used Items?"
 excerpt: "For many used-item sales you don't need extra shipping insurance. Use this guide to check what your carrier and marketplace already cover, then decide what you could afford to lose."
 keywords: "shipping insurance for used items, selling used items online, do I need shipping insurance, USPS included insurance, eBay ShipCover, Mercari shipping protection, lost package seller"
-seoTitle: "Shipping Insurance for Used Items: Do You Need It?"
-metaDescription: "Shipping insurance for used items is often optional. Check what your carrier and marketplace already cover, then insure only what you can't afford to lose."
+seoTitle: "Is Shipping Insurance Worth It for Used Items?"
+metaDescription: "Often you don't need extra shipping insurance, as your label may cover the sale price. See when it's worth paying for fragile or higher-value items."
 ---
 Often you don't. For a lot of used items, the protection that comes with your label already covers the sale price, so paying for more adds cost and little else. Extra shipping insurance starts to make sense when the item is worth more than that built-in coverage, when it's fragile, or when losing the money would really hurt.
 

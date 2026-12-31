@@ -2,6 +2,8 @@
 title: "Comment suivre les cartes cadeaux et avoirs sans perdre d’argent"
 excerpt: "Les cartes cadeaux et avoirs sont de l’argent réel—jusqu’à ce qu’ils se perdent dans des tiroirs, des boîtes mail ou des retours. Utilisez ce système léger pour capter les soldes, éviter l’expiration et les appliquer là où ils comptent le plus."
 keywords: "suivi cartes cadeaux, avoir magasin, gestion bons, suivi de solde, éviter l’expiration, budget familial, exemples en EUR, politique de retours, finances du foyer, clarté des dépenses"
+seoTitle: "Solde de carte cadeau : le suivre sans rien perdre"
+metaDescription: "Suivez le solde de chaque carte cadeau et avoir avec un index simple et quelques habitudes en caisse, sans tableur lourd ni rappels compliqués."
 ---
 Les cartes cadeaux, bons et avoirs sont censés aider—jusqu’à ce qu’ils fassent fuir l’argent par oubli, règles confuses et achats non planifiés. Bonne nouvelle : vous n’avez pas besoin d’un tableur lourd ni de rappels compliqués pour les garder sous contrôle. Un simple index, quelques habitudes à la caisse et des scripts clairs pour le personnel protégeront vos euros et faciliteront vos décisions quotidiennes.
 
