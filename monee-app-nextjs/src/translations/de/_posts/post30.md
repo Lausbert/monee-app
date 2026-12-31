@@ -2,6 +2,7 @@
 title: "ADHS‑freundliches Budgetieren: Fünf‑Minuten‑Systeme, die wirklich funktionieren"
 excerpt: "Kleine Fünf‑Minuten‑Geldsysteme, die ein ADHS‑Gehirn respektieren: Ausgaben schnell erfassen, wiederkehrende Rechnungen bändigen, flexible Limits setzen und sich als Haushalt abstimmen – mit klaren EUR‑Beispielen, Checklisten und Formulierungshilfen."
 keywords: "ADHS‑Budgetierung, Fünf‑Minuten‑Systeme, EUR‑Beispiele, laufende Kosten, München, Familienbudgetierung, geteilte Ausgaben, Verhandlungsskripte, datenschutzfreundliche Budget‑App, Monee"
+modified: "2027-01-01"
 ---
 Wenn Aufmerksamkeit knapp ist, müssen Geldsysteme simpel, schnell und verzeihend sein. Das Ziel ist nicht Perfektion, sondern weniger „offene Schleifen“, damit sich Entscheidungen machbar anfühlen – selbst an chaotischen Tagen. Hier sind Fünf‑Minuten‑Budget‑Moves, die im vollen Familienalltag bestehen und kleine, echte EUR‑Gewinne ohne Scham erzeugen.
 
@@ -40,7 +41,7 @@ Beispiel‑Übersicht der wiederkehrenden Kosten (fülle deine ähnlich aus):
 | Nebenkosten (Heizung/sonst.)| 250          |                               |
 | Internet (Kabel/DSL)        | 35           |                               |
 | Mobilfunktarife (2 Anschlüsse) | 30       | 2 × 15                        |
-| Deutschlandticket (2×)      | 98           | 2 × 49                        |
+| Deutschlandticket (2×)      | 116          | 2 × 58 (2025), ab 2027: 2 × 66,80 = 133,60 |
 | Streaming A                 | 14           |                               |
 | Musik‑Familienabo           | 15           |                               |
 | Amazon Prime                | 9            |                               |
@@ -48,7 +49,7 @@ Beispiel‑Übersicht der wiederkehrenden Kosten (fülle deine ähnlich aus):
 | Hausratversicherung         | 7            |                               |
 | Fitnessstudio‑Mitgliedschaft| 25           |                               |
 | Cloud‑Speicher              | 2            |                               |
-| Summe                       | 2,291        |                               |
+| Summe                       | 2.309        | mit dem Ticketpreis ab 2027: 2.326,60 |
 
 Fünf‑Minuten‑Sparideen (wähle 1–2, nicht alles):
 - Mobil wechseln: 2 × 15 → 2 × 10 = 10 EUR sparen

@@ -1,9 +1,11 @@
 ---
-title: "Comment déclarer vos impôts gratuitement avec IRS Direct File"
+title: "IRS Direct File n’est plus disponible : comment il fonctionnait en 2025"
+slug: "comment-declarer-vos-impots-gratuitement-avec-irs-direct-file"
 excerpt: "Un guide calme, étape par étape, pour utiliser IRS Direct File en 2025 — éligibilité, documents, dates clés et courts scripts de jeu de rôle pour déclarer rapidement, gratuitement et en confiance (avec des options de repli douces si vous n’êtes pas éligible)."
 keywords: "IRS Direct File, déclaration d’impôts gratuite, impôts 2025, États participants, éligibilité, W‑2, 1099‑R, ID.me, compte en ligne de l’IRS, EITC, CTC, Crédit d’épargne (Saver’s Credit), VITA, Free File, déclaration d’État"
+modified: "2027-01-01"
 ---
-La déclaration ne devrait pas ressembler à un test. C’est une conversation — entre vous, une checklist claire et un guide bienveillant. IRS Direct File est ce guide : un outil officiel et gratuit de l’IRS pour préparer et télétransmettre votre déclaration fédérale pour l’année fiscale 2024. Pour la saison 2025, il s’est étendu à 25 États, a ajouté des importations intelligentes depuis votre compte en ligne de l’IRS et propose un chat en direct en anglais et en espagnol sur mobile ou ordinateur. Si votre situation est simple (pensez W‑2 et crédits courants), Direct File peut vous faire gagner du temps et de l’argent — sans ventes additionnelles ni confusion. 
+**À noter :** l’IRS a suspendu Direct File, vous ne pouvez donc plus l’utiliser pour une déclaration actuelle. Ce guide décrit son fonctionnement pendant la saison 2025 (année fiscale 2024). Pour déclarer gratuitement aujourd’hui, consultez [IRS Free File](https://www.irs.gov/filing/irs-free-file-do-your-taxes-for-free) : le service rouvre en janvier 2027 et s’adresse aux revenus bruts ajustés (AGI) jusqu’à 95 000 $. Une aide en personne existe aussi avec [VITA/TCE](https://www.irs.gov/individuals/irs-free-tax-return-preparation-programs).
 
 Cet article vous offre une voie simple : une vérification rapide d’éligibilité, une carte d’appel sur une page, et de courts scripts à utiliser en chat en direct quand vous souhaitez une confirmation ou rencontrez un obstacle. Un script vaut mieux que la seule volonté.
 

@@ -2,6 +2,7 @@
 title: "Wie viel solltest du für einen Tagesausflug ausgeben?"
 excerpt: "Ein sinnvoller Tagesausflug kostet häufig 40 bis 100 Euro pro Person. Entscheidend sind dein verfügbares Budget, die Anreise, geplante Aktivitäten und ein kleiner Puffer für Überraschungen."
 keywords: "Tagesausflug Kosten, Ausflug Budget, Tagestrip planen, Reisekosten sparen, Freizeitbudget, günstiger Tagesausflug"
+modified: "2027-01-01"
 ---
 Für einen Tagesausflug sind **40 bis 100 Euro pro Person** meist ein vernünftiger Planungsrahmen. Ein günstiger Tag kann mit 20 bis 40 Euro auskommen. Mit längerer Anreise, Restaurantbesuch oder teuren Eintrittskarten werden daraus schnell 100 bis 150 Euro.
 
@@ -38,9 +39,9 @@ Zum Puffer gehören keine geplanten Souvenirs. Er ist für Dinge gedacht, die ge
 
 Bei Bahnfahrten zählt nicht nur das Ticket zwischen zwei Städten. Berücksichtige auch Bus, Straßenbahn, Fahrradmitnahme und den Weg vom Bahnhof zum eigentlichen Ziel.
 
-Für Fahrten im Regionalverkehr können Gruppentickets interessant sein. Länder-Tickets sind laut Deutscher Bahn je nach Region **ab 25 Euro** erhältlich und gelten für bis zu fünf Personen. Das deutschlandweit gültige Quer-durchs-Land-Ticket kostet derzeit **51 Euro für eine Person und 99 Euro für fünf Personen**. Es gilt nur im Regionalverkehr und werktags grundsätzlich erst ab 9 Uhr ([Deutsche Bahn: regionale Tageskarten](https://www.bahn.de/angebot/regio/laender_tickets), [Quer-durchs-Land-Ticket](https://www.bahn.de/angebot/regio/quer-durchs-land-ticket)).
+Für Fahrten im Regionalverkehr können Gruppentickets interessant sein. Länder-Tickets sind laut Deutscher Bahn je nach Region **ab 25 Euro** erhältlich und gelten für bis zu fünf Personen. Das deutschlandweit gültige Quer-durchs-Land-Ticket kostet **53 Euro für eine Person und 109 Euro für fünf Personen**. Es gilt nur im Regionalverkehr und werktags grundsätzlich erst ab 9 Uhr ([Deutsche Bahn: regionale Tageskarten](https://www.bahn.de/angebot/regio/laender_tickets), [Quer-durchs-Land-Ticket](https://www.bahn.de/angebot/regio/quer-durchs-land-ticket)).
 
-Hast du bereits ein Deutschlandticket, entstehen für viele Nahverkehrsfahrten keine zusätzlichen Ticketkosten. Seit Januar 2026 kostet das Abo 63 Euro monatlich; Fernverkehrszüge wie ICE und IC sind grundsätzlich nicht eingeschlossen ([Bundesregierung zum Deutschlandticket](https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/deutschlandticket-2134074)).
+Hast du bereits ein Deutschlandticket, entstehen für viele Nahverkehrsfahrten keine zusätzlichen Ticketkosten. Ab Januar 2027 kostet das Abo 66,80 Euro im Monat; in Fernverkehrszügen wie ICE und IC gilt es in der Regel nicht ([Deutsche Bahn: Deutschlandticket](https://www.bahn.de/angebot/regio/deutschland-ticket)).
 
 Beim Auto solltest du mehr als den Kraftstoff einplanen:
 

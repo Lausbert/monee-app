@@ -2,6 +2,7 @@
 title: "Wie viel solltest du beim Familienbesuch ausgeben?"
 excerpt: "Es gibt keinen festen Betrag für den Familienbesuch. Mit einem einfachen Budget aus Anreise, Beitrag vor Ort und Geschenken planst du fair und ohne böse Überraschungen auf dem Konto."
 keywords: "Familienbesuch Kosten, Budget planen, Reisekosten sparen, Gastgeschenk, Haushaltsbuch, Deutschlandticket, Geld und Familie"
+modified: "2027-01-01"
 ---
 Einen festen Betrag für den Familienbesuch gibt es nicht. Plane lieber mit einem Budget, das zu deinem Einkommen passt. Es besteht aus drei Teilen: **Anreise, dein Beitrag vor Ort und Geschenke oder Unternehmungen**. Die Anreise ist der Posten, den du nicht verhandeln kannst. Bei den anderen beiden zählt mehr, dass du dich beteiligst und etwas mitbringst. Die Höhe des Betrags ist weniger wichtig.
 
@@ -20,7 +21,7 @@ Dazu kommt, dass Mobilität gerade teurer geworden ist. Laut [Statistischem Bund
 Die Anreise ist der Posten, den du am besten planen kannst:
 
 1. **Auto:** Rechne mit der Strecke hin und zurück, dem Verbrauch deines Autos und dem aktuellen Spritpreis. Plane einen Puffer ein, denn die Preise schwanken gerade stark.
-2. **Regionalverkehr:** Das [Deutschlandticket kostet seit Januar 2026 63 Euro im Monat](https://www.bundesregierung.de/breg-de/aktuelles/deutschlandticket-2134074). Wenn deine Familie mit Nahverkehr erreichbar ist und du genug Zeit hast, kann sich das Ticket schon für einen einzigen Besuch lohnen. Das gilt besonders, wenn du es danach wieder kündigst. Laut [bahn.de](https://www.bahn.de/angebot/regio/deutschland-ticket) ist es ein monatlich kündbares Abo.
+2. **Regionalverkehr:** Das Deutschlandticket kostet ab Januar 2027 66,80 Euro im Monat. Wenn deine Familie mit Nahverkehr erreichbar ist und du genug Zeit hast, kann sich das Ticket schon für einen einzigen Besuch lohnen. Das gilt besonders, wenn du es danach wieder kündigst. Laut [bahn.de](https://www.bahn.de/angebot/regio/deutschland-ticket) ist es ein monatlich kündbares Abo.
 3. **Fernverkehr oder Flug:** Hier hängt der Preis stark davon ab, wann du buchst. Je früher du deine Reisetermine festlegst, desto besser kannst du vergleichen.
 
 ### 2. Dein Beitrag vor Ort: fair, nicht perfekt

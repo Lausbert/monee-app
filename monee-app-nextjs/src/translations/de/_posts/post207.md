@@ -2,6 +2,7 @@
 title: "Wie du einen Starttermin für deinen Budget-Monat wählst, der Gebühren spart"
 excerpt: "Mit dem richtigen Startdatum für deinen Budget-Monat vermeidest du Dispo-Zinsen, Rücklastschrift- und Mahngebühren. Hier ist ein simples System, um Zahlungsdaten an Gehalt, Fixkosten und Puffer auszurichten."
 keywords: "Budget Monat Startdatum, Zahlungsdaten optimieren, Mahngebühren vermeiden, Rücklastschrift Gebühren, Dispozinsen reduzieren, Fixkosten Fälligkeit, Haushaltsbudget Deutschland, SEPA Lastschrift Termin"
+modified: "2027-01-01"
 ---
 Viele Gebühren entstehen nicht, weil „zu wenig Geld“ da ist – sondern weil *Geld und Abbuchungen zeitlich aneinander vorbeilaufen*. Wenn der Strom am 2. abgebucht wird, das Gehalt aber erst am 5. eingeht, rutschst du kurz ins Minus. Das kann Dispo-Zinsen, Rücklastschriftgebühren oder Mahngebühren auslösen – selbst wenn dein Monat insgesamt locker passt.
 
@@ -41,8 +42,8 @@ Du brauchst keine perfekte Tabelle. Nimm ein Blatt oder Notizen-App und schreibe
 
 **A) Geld rein (Datum + Betrag)**
 - 28.: Gehalt Partner: **2.400 €**
-- 1.: Kindergeld: **500 €**
 - 3.: Gehalt: **2.100 €**
+- 5.: Kindergeld für zwei Kinder: **518 €** (der genaue Tag hängt von der Endziffer eurer Kindergeldnummer ab)
 
 **B) Fixkosten raus (Fälligkeit/Abbuchung + Betrag)**
 - 1.: Miete: **1.650 €** (Überweisung/Dauerauftrag)
@@ -50,7 +51,7 @@ Du brauchst keine perfekte Tabelle. Nimm ein Blatt oder Notizen-App und schreibe
 - 5.: Kita: **310 €** (SEPA)
 - 7.: Internet: **45 €** (SEPA)
 - 10.: Versicherungen: **68 €** (SEPA)
-- 12.: ÖPNV/Deutschlandticket: **98 €** (SEPA)
+- 12.: ÖPNV/zwei Deutschlandtickets: **133,60 €** (SEPA, Preis ab Januar 2027)
 - 15.: Handy: **29 €** (SEPA)
 - 20.: Streaming: **17 €** (Karte/PayPal)
 

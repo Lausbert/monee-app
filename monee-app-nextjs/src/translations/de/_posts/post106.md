@@ -1,9 +1,11 @@
 ---
-title: "So geben Sie Ihre Steuererklärung kostenlos mit IRS Direct File ab"
+title: "IRS Direct File ist ausgesetzt: So funktionierte die Abgabe 2025"
+slug: "so-geben-sie-ihre-steuererklarung-kostenlos-mit-irs-direct-file-ab"
 excerpt: "Ein ruhiger, Schritt‑für‑Schritt‑Leitfaden zur Nutzung von IRS Direct File im Jahr 2025 – Berechtigung, Unterlagen, wichtige Termine und kurze Rollenspiel‑Skripte, damit Sie schnell, kostenlos und selbstbewusst einreichen (mit sanften Backup‑Optionen, falls Sie nicht berechtigt sind)."
 keywords: "IRS Direct File, kostenlose Steuererklärung, Steuern 2025, teilnehmende Bundesstaaten, Berechtigung, W‑2, 1099‑R, ID.me, IRS Online-Konto, EITC, CTC, Saver’s Credit, VITA, Free File, Bundesstaatensteuererklärung"
+modified: "2027-01-01"
 ---
-Einreichen sollte sich nicht wie eine Prüfung anfühlen. Es ist ein Gespräch – zwischen Ihnen, einer klaren Checkliste und einer unterstützenden Anleitung. IRS Direct File ist diese Anleitung: ein offizielles, kostenloses IRS‑Tool zur Erstellung und elektronischen Übermittlung Ihrer Bundessteuererklärung für das Steuerjahr 2024. In der Steuersaison 2025 wurde es auf 25 Bundesstaaten ausgeweitet, hat smarte Importe aus Ihrem IRS Online‑Konto hinzugefügt und unterstützt Live‑Chat auf Englisch und Spanisch – mobil wie am Desktop. Wenn Ihre Situation überschaubar ist (denken Sie an W‑2s und gängige Gutschriften), kann Direct File Zeit und Geld sparen – ohne Upselling oder Verwirrung.
+**Hinweis:** Der IRS hat Direct File ausgesetzt. Für eine aktuelle Steuererklärung können Sie das Tool nicht mehr nutzen. Diese Anleitung beschreibt die Steuersaison 2025 (Steuerjahr 2024). Kostenlos abgeben können Sie heute über [IRS Free File](https://www.irs.gov/filing/irs-free-file-do-your-taxes-for-free): Es öffnet wieder im Januar 2027 und gilt bis zu einem AGI von 95.000 $. Persönliche Hilfe gibt es bei [VITA/TCE](https://www.irs.gov/individuals/irs-free-tax-return-preparation-programs).
 
 Dieser Beitrag gibt Ihnen einen einfachen Weg: einen schnellen Berechtigungs‑Check, eine Call‑Map auf einer Seite und kurze Skripte, die Sie im Live‑Chat nutzen können, wenn Sie Sicherheit möchten oder auf ein Hindernis stoßen. Skript schlägt Willenskraft.
 

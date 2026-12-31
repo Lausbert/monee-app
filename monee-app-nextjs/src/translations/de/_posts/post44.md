@@ -2,6 +2,7 @@
 title: "Wie du ein Baseline‑Budget erstellst, um Lifestyle‑Creep zu bekämpfen"
 excerpt: "Ein ruhiger, praxisnaher Leitfaden, um ein Baseline‑Budget ohne Schuldgefühle festzulegen, das das Wesentliche schützt, „undichte“ Kosten sichtbar macht und Lifestyle‑Creep im Zaum hält—mit klaren EUR‑Beispielen, einfacher Mathematik und Copy‑Paste‑Skripten."
 keywords: "Baseline‑Budget, Lifestyle‑Creep, EUR‑Beispiele, Kosten in München, Familienbudgetierung, Abonnements, Versorger, Miete, Lebensmittel, Verhandlungsskripte, Dienste kündigen, wiederkehrende Kosten, geteilte Haushalte, Monee, Datenschutz"
+modified: "2027-01-01"
 ---
 # Wie du ein Baseline‑Budget erstellst, um Lifestyle‑Creep zu bekämpfen
 
@@ -74,17 +75,17 @@ Beispiel‑Baseline (München, zwei Erwachsene + ein Kind, Sept. 2025):
 | Strom                                     | 70           |
 | Internet                                  | 30           |
 | Mobilfunk (2 Verträge)                    | 40           |
-| ÖPNV (2 Deutschlandtickets)               | 98           |
+| ÖPNV (2 Deutschlandtickets im September 2025) | 116 |
 | Kita‑Beitrag & Mittagessen                | 120          |
 | Haftpflicht + Hausratversicherung         | 20           |
 | Lebensmittel (Basis, zu Hause kochen)     | 520          |
 | Haushaltsgrundbedarf (Waschmittel, Papier)| 30           |
 | Gesundheitszuzahlungen/Medikamente        | 20           |
-| Summe Wesentliches                        | 2.748        |
+| Summe Wesentliches                        | 2.766        |
 
 Optional „als Rechnung behandeln“: Sparen:
 - Baseline‑Sparüberweisung: 200
-- Baseline + Sparen: 2.948
+- Baseline + Sparen: 2.966
 
 Zusatz, wenn ihr ein Auto besitzt (auf euren Fall anpassen):
 - Versicherung: 60
@@ -93,7 +94,7 @@ Zusatz, wenn ihr ein Auto besitzt (auf euren Fall anpassen):
 - Kfz‑Steuer & Prüfungen (anteilig): 20
 - Wartungsrücklage: 30
 - Auto‑Zusatz gesamt: 280
-- Baseline + Auto: 3.028 (oder 3.228 mit der 200‑Sparüberweisung)
+- Baseline + Auto: 3.046 (oder 3.246 mit der 200‑Sparüberweisung)
 
 Warum Lebensmittel in der Baseline? Weil jeder essen muss, und ein realistisches „zu Hause kochen“-Niveau verhindert Wunschdenken. „Extras“ wie Take‑away, Liefergebühren und Snacks separat tracken.
 
@@ -186,14 +187,14 @@ Angenommen, diese „Leck‑Fixes“ von oben:
 - Cloud‑Speicher: 4 → 2 (spart 2)
 
 Neue Baseline, wenn Streaming zu „flexibel“ wechselt:
-- Zwischensumme Wesentliches: 2.748
+- Zwischensumme Wesentliches: 2.766
 - Ersparnis aus Lecks: 73
-- Neue Zwischensumme Wesentliches: 2.675
-- Wenn du die 200‑Sparüberweisung beibehältst: 2.875
+- Neue Zwischensumme Wesentliches: 2.693
+- Wenn du die 200‑Sparüberweisung beibehältst: 2.893
 
 Rechenbeispiel:
-- 2.748 − 73 = 2.675
-- 2.675 + 200 = 2.875
+- 2.766 − 73 = 2.693
+- 2.693 + 200 = 2.893
 
 Wenn zusätzliches Einkommen kommt (Bonus, Steuererstattung), kannst du es bewusst aufteilen:
 - 40 % in den Notgroschen

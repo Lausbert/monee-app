@@ -4,6 +4,7 @@ excerpt: "So planst du Urlaub zu Hause mit einem festen Tageslimit: Budget festl
 keywords: "Staycation, Urlaub zu Hause, Budget Staycation, tägliches Ausgabenlimit, Urlaubsbudget, Tagesbudget, Geld teilen Paar, günstig Urlaub machen"
 seoTitle: "Staycation mit Budget: So planst du ein Tageslimit"
 metaDescription: "So planst du eine Staycation mit Tagesbudget: Budget festlegen, Fixkosten abziehen, durch die Tage teilen. Dazu gibt es Tipps für Geldfragen zu zweit."
+modified: "2027-01-01"
 ---
 Eine günstige Staycation planst du in drei Schritten. Du legst ein Gesamtbudget fest und ziehst davon die Kosten ab, die schon feststehen. Was übrig bleibt, teilst du durch die Zahl der Urlaubstage. Heraus kommt ein **tägliches Ausgabenlimit**, also ein fester Betrag pro Tag. Damit genießt du jeden Tag, ohne am Ende des Urlaubs aufs Konto zu schauen und kurz die Augen zu schließen.
 
@@ -19,7 +20,7 @@ Bei einer Staycation fallen Flug und Hotel weg. Gerade deshalb rutschen die Ausg
 
 Manche Ausgaben stehen schon fest, bevor der erste Urlaubstag beginnt. Zieh sie vom Gesamtbudget ab, damit sie nicht dein Tageslimit auffressen. Typisch sind zum Beispiel:
 
-- **Mobilität:** In Deutschland kostet das Deutschlandticket seit Januar 2026 63 Euro im Monat ([ZDFheute](https://www.zdfheute.de/politik/deutschlandticket-dticket-verkehr-nahverkehr-preis-erhoehung-100.html), [bahn.de](https://www.bahn.de/faq/gk/angebot/zeitkarten/deutschland-ticket/kauf)). Wenn du es ohnehin hast, sind Ausflüge im Regionalverkehr schon bezahlt. Fährst du mit dem Auto, plane Parken und Maut separat ein, etwa mit der Methode aus [Wie du Parken und Maut mit einem Wochenlimit budgetierst](https://monee-app.com/de/blog/wie-du-parken-und-maut-mit-einem-wochenlimit-budgetierst/).
+- **Mobilität:** In Deutschland kostet das Deutschlandticket ab Januar 2027 66,80 Euro im Monat ([bahn.de](https://www.bahn.de/angebot/regio/deutschland-ticket)). Wenn du es ohnehin hast, sind Ausflüge im Regionalverkehr schon bezahlt. Fährst du mit dem Auto, plane Parken und Maut separat ein, etwa mit der Methode aus [Wie du Parken und Maut mit einem Wochenlimit budgetierst](https://monee-app.com/de/blog/wie-du-parken-und-maut-mit-einem-wochenlimit-budgetierst/).
 - **Gebuchte Tickets:** Konzert, Therme oder Kletterhalle, die schon bezahlt sind.
 - **Eine Übernachtung**, falls du dir mitten in der Woche eine Nacht woanders gönnst.
 

@@ -1,9 +1,11 @@
 ---
-title: "Cómo presentar tus impuestos gratis con IRS Direct File"
+title: "IRS Direct File ya no está disponible: así funcionaba en 2025"
+slug: "como-presentar-tus-impuestos-gratis-con-irs-direct-file"
 excerpt: "Una guía tranquila y paso a paso para usar IRS Direct File en 2025: elegibilidad, documentos, fechas clave y breves guiones de rol para que declares rápido, gratis y con confianza (con opciones alternativas si no eres elegible)."
 keywords: "IRS Direct File, presentación de impuestos gratuita, impuestos 2025, estados participantes, elegibilidad, W‑2, 1099‑R, ID.me, Cuenta en línea del IRS, EITC, CTC, Crédito del Ahorrador, VITA, Free File, declaración estatal"
+modified: "2027-01-01"
 ---
-Declarar no debería sentirse como un examen. Es una conversación: entre tú, una lista de verificación clara y un guía que te acompaña. IRS Direct File es ese guía: una herramienta oficial y gratuita del IRS para preparar y presentar electrónicamente tu declaración federal del año fiscal 2024. En la Temporada de Presentación 2025 se amplió a 25 estados, añadió importaciones inteligentes desde tu Cuenta en línea del IRS y ofrece chat en vivo en inglés y español en móvil o escritorio. Si tu situación es sencilla (piensa en W‑2 y créditos comunes), Direct File puede ahorrarte tiempo y dinero—sin ventas adicionales ni confusión. 
+**Nota:** El IRS ha suspendido Direct File, así que ya no puedes usarlo para una declaración actual. Esta guía describe cómo funcionaba en la temporada de 2025 (año fiscal 2024). Para declarar gratis ahora, consulta [IRS Free File](https://www.irs.gov/filing/irs-free-file-do-your-taxes-for-free): vuelve a abrir en enero de 2027 y sirve para un ingreso bruto ajustado (AGI) de hasta $95,000. También hay ayuda en persona con [VITA/TCE](https://www.irs.gov/individuals/irs-free-tax-return-preparation-programs).
 
 Esta publicación te da un camino simple: una verificación rápida de elegibilidad, un mapa de llamada en una sola pantalla y guiones cortos que puedes usar en el chat en vivo cuando quieras confirmación o te topes con un obstáculo. El guion supera la fuerza de voluntad.
 

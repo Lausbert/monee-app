@@ -2,6 +2,7 @@
 title: "Abo‑Schleichwuchs stoppen: Wiederkehrende Kosten mit Monee verfolgen"
 excerpt: "Abo‑Schleichwuchs versteckt sich in aller Öffentlichkeit. So erfasse, tagge und glätte ich wiederkehrende Abbuchungen – über Währungen und Städte hinweg – mit Monee, damit Monatsbudgets ohne Tabellen oder Stress planbar bleiben."
 keywords: "Abo‑Schleichwuchs, wiederkehrende Abbuchungen, Budgetverfolgung, Monee‑App, Mehrwährung, EUR, Lissabon, Frankfurt, geteilte Haushalte, Kategorien, wiederkehrende Transaktionen, monatlicher Übertrag, Reisepuffer, Datenexport, Datenschutz"
+modified: "2027-01-01"
 ---
 Ich bin Marco, ein Expat aus Frankfurt mit Wohnsitz in Lissabon. Ich verfolge tägliche Ausgaben über Städte und Währungen hinweg, und ein leiser Budgetkiller taucht überall auf: wiederkehrende Abbuchungen. Hier ein Streamingdienst, dort ein Cloud‑Upgrade, eine „kostenlose Testphase“, die zu weiteren 7,99 € wurde – Abo‑Schleichwuchs ist langweilig, nicht dramatisch, und genau deshalb gewinnt er.
 
@@ -99,14 +100,14 @@ Beispielzahlen (illustrativ, EUR/Monat):
 - Frankfurt
   - Miete: 1.000 € (ähnlicher Standard)
   - Essen: 360 €
-  - Transport: 49 € (Deutschlandticket)
+  - Transport: 66,80 € (Deutschlandticket ab Januar 2027)
   - Abos—Unterhaltung: 30 €
   - Cloud/Tools: 15 €
   - Telefon & Internet: 40 €
   - Fitness/Lernen: 40 €
   - Reisepuffer: 25 €
   - Wechselkurs‑Puffer: 3 €
-  - Gesamt ≈ 1.562 €
+  - Gesamt ≈ 1.580 €
 
 Die Anker‑Methode hält Vergleiche praktisch und weniger emotional. Abos stehen bei „Fixen Extras“, sodass du dir über die Basis nichts vormachst.
 

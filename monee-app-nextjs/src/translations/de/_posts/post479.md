@@ -4,6 +4,7 @@ excerpt: "Geschenkpapier und Grußkarten kosten übers Jahr oft mehr als gedacht
 keywords: "Geschenkpapier sparen, Grußkarten günstig, Geschenke verpacken günstig, Geschenkpapier Alternativen, Porto Grußkarte, nachhaltig verpacken, Geschenkbudget"
 seoTitle: "Geschenkpapier & Grußkarten günstiger: Spartipps"
 metaDescription: "Geschenkpapier und Grußkarten günstiger machen: Wiederverwenden, neutral auf Vorrat kaufen, Karten selbst gestalten und beim Porto sparen."
+modified: "2027-01-01"
 ---
 Bei Geschenkpapier und Grußkarten sparen Sie vor allem dann, wenn Sie nicht mehr spontan zu jedem Anlass einzeln kaufen. Legen Sie einen kleinen, neutralen Vorrat an, verwenden Sie Verpackung wieder, setzen Sie bei Karten auf Qualität statt Menge und verschicken Sie nur dort per Post, wo es wirklich zählt. Ein Einzelkauf fällt kaum ins Gewicht, über ein ganzes Jahr mit Geburtstagen, Hochzeiten und Feiertagen kommt aber schnell ein spürbarer Betrag zusammen.
 
@@ -11,7 +12,7 @@ Bei Geschenkpapier und Grußkarten sparen Sie vor allem dann, wenn Sie nicht meh
 
 Einzeln wirken Geschenkpapier, Schleifen und Karten wie Kleinkram. Teuer wird es durch die Kombination aus Häufigkeit und Spontankauf: Wer kurz vor der Feier an der Supermarktkasse oder im Bahnhofsshop kauft, zahlt meist den höchsten Preis und bekommt die kleinste Menge.
 
-**Hypothetisches Beispiel:** Angenommen, Sie verschicken im Jahr 20 Karten zu je etwa 3,50 € und frankieren jede mit 0,95 €. Das wären rund 89 €, ohne Papier, Band und Geschenktüten. Wie hoch der Betrag bei Ihnen tatsächlich ist, hängt stark von Ihren Gewohnheiten ab. Die Rechnung zeigt nur, wo sich das Nachrechnen lohnt.
+**Hypothetisches Beispiel:** Angenommen, Sie verschicken im Jahr 20 Karten zu je etwa 3,50 € und frankieren jede mit 1,15 €. Das wären rund 93 €, ohne Papier, Band und Geschenktüten. Wie hoch der Betrag bei Ihnen tatsächlich ist, hängt stark von Ihren Gewohnheiten ab. Die Rechnung zeigt nur, wo sich das Nachrechnen lohnt.
 
 Am einfachsten planen Sie diese Nebenkosten gleich mit, wenn Sie ein [jährliches Geschenkbudget festlegen](https://monee-app.com/de/blog/geburtstags-budget-ein-jahrliches-geschenkbudget-festlegen-ohne-zu-raten/). Verpackung und Karten sind dann ein eigener kleiner Posten und keine Überraschung mehr.
 
@@ -64,7 +65,7 @@ E-Mail, Messenger-Grüße oder digitale Karten kosten wenig oder nichts. Für Ko
 
 ## Porto: der unterschätzte Kostenpunkt
 
-In Deutschland kosten eine Postkarte und ein Standardbrief im Inland laut [Deutscher Post](https://www.deutschepost.de/dpag/de/b/briefe-in-deutschland.html) derzeit jeweils 0,95 €, ein Kompaktbrief bis 50 g 1,10 €. Diese Preise gelten nach Angaben der Post seit dem 1. Januar 2025 und bis zum 31. Dezember 2026. Für 2027 kündigt die Post neue Formatregeln an, Preise standen bei Redaktionsschluss noch nicht fest ([monsterdealz](https://www.monsterdealz.de/magazin/brief-porto)). Prüfen Sie die aktuellen Preise also vor größeren Versandaktionen.
+Ab Januar 2027 kosten eine Postkarte und ein Standardbrief bis 20 g im Inland laut [Deutscher Post](https://www.deutschepost.de/de/a/aenderungen2027.html) jeweils 1,15 €, ein Kompaktbrief bis 50 g 1,25 €. Karten in Sonderformaten können teurer sein. Prüfen Sie das Format also vor größeren Versandaktionen.
 
 Darauf sollten Sie beim Porto achten:
 

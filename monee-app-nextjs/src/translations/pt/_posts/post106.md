@@ -1,9 +1,11 @@
 ---
-title: "Como declarar seus impostos gratuitamente com o IRS Direct File"
+title: "O IRS Direct File não está mais disponível: como funcionava em 2025"
+slug: "como-declarar-seus-impostos-gratuitamente-com-o-irs-direct-file"
 excerpt: "Um guia calmo e passo a passo para usar o IRS Direct File em 2025—elegibilidade, documentos, datas‑chave e roteiros curtos de fala para você declarar rápido, grátis e com confiança (com opções de backup gentis se você não for elegível)."
 keywords: "IRS Direct File, declaração de impostos gratuita, impostos de 2025, estados participantes, elegibilidade, W‑2, 1099‑R, ID.me, Conta Online do IRS, EITC, CTC, Crédito do Poupador, VITA, Free File, declaração estadual"
+modified: "2027-01-01"
 ---
-Declarar não deveria parecer uma prova. É uma conversa—entre você, uma lista de verificação clara e um guia de apoio. O IRS Direct File é esse guia: uma ferramenta oficial e gratuita do IRS para preparar e enviar eletronicamente sua declaração federal do ano fiscal de 2024. Na Temporada de Declaração de 2025, ele se expandiu para 25 estados, adicionou importações inteligentes da sua Conta Online do IRS e oferece chat ao vivo em inglês e espanhol no celular ou no computador. Se sua situação é simples (pense em W‑2s e créditos comuns), o Direct File pode economizar tempo e dinheiro—sem vendas adicionais ou confusão. 
+**Nota:** o IRS suspendeu o Direct File, então você não pode mais usá‑lo para uma declaração atual. Este guia descreve como ele funcionava na temporada de 2025 (ano fiscal de 2024). Para declarar de graça agora, veja o [IRS Free File](https://www.irs.gov/filing/irs-free-file-do-your-taxes-for-free): ele reabre em janeiro de 2027 e vale para renda bruta ajustada (AGI) de até $95,000. Também há ajuda presencial pelo [VITA/TCE](https://www.irs.gov/individuals/irs-free-tax-return-preparation-programs).
 
 Este post entrega um caminho simples: uma checagem rápida de elegibilidade, um mapa de ligação em uma tela e roteiros curtos que você pode usar no chat ao vivo quando quiser confirmação ou topar com um obstáculo. Roteiro vence força de vontade.
 

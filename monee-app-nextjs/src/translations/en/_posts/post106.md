@@ -1,9 +1,11 @@
 ---
-title: "How to File Your Taxes for Free with IRS Direct File"
+title: "IRS Direct File Is Gone: How It Worked in 2025 and Free Options Now"
+slug: "how-to-file-your-taxes-for-free-with-irs-direct-file"
 excerpt: "A calm, step‑by‑step playbook to use IRS Direct File in 2025—eligibility, documents, key dates, and short role‑play scripts so you file fast, free, and confidently (with gentle backup options if you’re ineligible)."
 keywords: "IRS Direct File, free tax filing, 2025 taxes, participating states, eligibility, W-2, 1099-R, ID.me, IRS Online Account, EITC, CTC, Saver’s Credit, VITA, Free File, state return"
+modified: "2027-01-01"
 ---
-Filing shouldn’t feel like a test. It’s a conversation—between you, a clear checklist, and a supportive guide. IRS Direct File is that guide: an official, free IRS tool to prepare and e‑file your federal return for the 2024 tax year. In Filing Season 2025 it expanded to 25 states, added smart imports from your IRS Online Account, and supports live chat in English and Spanish on mobile or desktop. If your situation is straightforward (think W‑2s and common credits), Direct File can save time and money—without upsells or confusion. 
+**Note:** The IRS has suspended Direct File, so you can’t use it for a current tax return. This guide describes how it worked in the 2025 filing season (tax year 2024). To file for free now, look at [IRS Free File](https://www.irs.gov/filing/irs-free-file-do-your-taxes-for-free): it reopens in January 2027 and covers adjusted gross income up to $95,000. In‑person help is available through [VITA/TCE](https://www.irs.gov/individuals/irs-free-tax-return-preparation-programs).
 
 This post gives you a simple path: a quick eligibility check, a one‑screen call map, and short scripts you can use in live chat when you want reassurance or run into a roadblock. Script beats willpower.
 

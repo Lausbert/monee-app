@@ -1,9 +1,11 @@
 ---
-title: "Come presentare gratuitamente la dichiarazione dei redditi con IRS Direct File"
+title: "IRS Direct File non è più disponibile: come funzionava nel 2025"
+slug: "come-presentare-gratuitamente-la-dichiarazione-dei-redditi-con-irs-direct-file"
 excerpt: "Un manuale calmo e passo‑passo per usare IRS Direct File nel 2025—idoneità, documenti, date chiave e brevi copioni di role‑play per inviare rapidamente, gratis e con sicurezza (con opzioni di riserva semplici se non sei idoneo)."
 keywords: "IRS Direct File, dichiarazione dei redditi gratuita, tasse 2025, stati partecipanti, idoneità, W‑2, 1099‑R, ID.me, Account online IRS, EITC, CTC, Credito del risparmiatore, VITA, Free File, dichiarazione statale"
+modified: "2027-01-01"
 ---
-Dichiarare non dovrebbe sembrare un esame. È una conversazione—tra te, una checklist chiara e una guida di supporto. IRS Direct File è quella guida: uno strumento ufficiale e gratuito dell’IRS per preparare e inviare elettronicamente la tua dichiarazione federale per l’anno d’imposta 2024. Nella stagione dichiarativa 2025 si è esteso a 25 stati, ha aggiunto importazioni intelligenti dal tuo Account online IRS e offre chat dal vivo in inglese e spagnolo su mobile o desktop. Se la tua situazione è semplice (pensa a W‑2 e crediti comuni), Direct File può farti risparmiare tempo e denaro—senza vendite aggiuntive né confusione. 
+**Nota:** l’IRS ha sospeso Direct File, quindi non puoi più usarlo per una dichiarazione attuale. Questa guida descrive come funzionava nella stagione 2025 (anno fiscale 2024). Per presentare la dichiarazione gratis oggi, guarda [IRS Free File](https://www.irs.gov/filing/irs-free-file-do-your-taxes-for-free): riapre a gennaio 2027 e vale per un reddito lordo rettificato (AGI) fino a $95,000. Per un aiuto di persona ci sono i centri [VITA/TCE](https://www.irs.gov/individuals/irs-free-tax-return-preparation-programs).
 
 Questo post ti offre un percorso semplice: un rapido controllo dell’idoneità, una mappa di chiamata in una sola schermata e brevi copioni che puoi usare in chat dal vivo quando vuoi rassicurazioni o incontri un ostacolo. Lo script batte la forza di volontà.
 

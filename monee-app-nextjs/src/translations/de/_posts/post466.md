@@ -4,6 +4,7 @@ excerpt: "Wie viel Kostgeld ist fair, wenn erwachsene Kinder noch zu Hause wohne
 keywords: "Kostgeld, erwachsene Kinder zu Hause, Kostgeld Azubi, Kostgeld Höhe, Unterhalt volljährige Kinder, Kindergeld volljährig, Düsseldorfer Tabelle 2026, Hotel Mama"
 seoTitle: "Kostgeld: Was erwachsene Kinder zu Hause zahlen"
 metaDescription: "Wie viel Kostgeld erwachsene Kinder zu Hause zahlen sollten: Rechtslage, einfache Rechenmethode und Richtwerte für Azubis, Studierende und Berufstätige."
+modified: "2027-01-01"
 ---
 Einen gesetzlich festgelegten Betrag für das Kostgeld gibt es in Deutschland nicht. Den Rahmen setzen zwei Dinge: Ihre Unterhaltspflicht und die tatsächlichen Kosten im Haushalt. Es gibt drei typische Fälle:
 
@@ -15,7 +16,7 @@ Sie stehen damit nicht allein da. Laut [Statistischem Bundesamt](https://www.des
 
 ## Was das Gesetz in Deutschland vorgibt
 
-Das Wichtigste zuerst: Eltern müssen ihre Kinder grundsätzlich bis zum Ende der ersten Berufsausbildung oder des Studiums unterstützen, auch nach dem 18. Geburtstag. Wie hoch der Unterhalt ist, ergibt sich aus der Düsseldorfer Tabelle. Wohnt ein volljähriges Kind noch zu Hause, gilt seit dem 1. Januar 2026 die 4. Altersstufe. Der Bedarf beginnt in der niedrigsten Einkommensgruppe bei rund 698 € im Monat und steigt mit dem Einkommen der Eltern ([steuertipps.de zur Düsseldorfer Tabelle 2026](https://www.steuertipps.de/eltern-familie-ehe/duesseldorfer-tabelle-2026-neue-unterhaltssaetze); Originaltabelle beim [OLG Düsseldorf](https://www.olg-duesseldorf.nrw.de/infos/Duesseldorfer_Tabelle/Tabelle-2026/index.php)). Bei volljährigen Kindern wird das Kindergeld vollständig auf diesen Bedarf angerechnet.
+Das Wichtigste zuerst: Eltern müssen ihre Kinder grundsätzlich bis zum Ende der ersten Berufsausbildung oder des Studiums unterstützen, auch nach dem 18. Geburtstag. Wie hoch der Unterhalt ist, ergibt sich aus der Düsseldorfer Tabelle. Wohnt ein volljähriges Kind noch zu Hause, gilt die 4. Altersstufe. Ab Januar 2027 beginnt der Bedarf in der niedrigsten Einkommensgruppe bei 714 € im Monat und steigt mit dem Einkommen der Eltern ([OLG Düsseldorf: Düsseldorfer Tabelle 2027](https://www.olg-duesseldorf.nrw.de/infos/Duesseldorfer_Tabelle/Tabelle-2027/DT_2027.pdf)). Bei volljährigen Kindern wird das Kindergeld vollständig auf diesen Bedarf angerechnet.
 
 Drei Zahlen helfen Ihnen bei der Einordnung:
 
