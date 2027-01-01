@@ -1,120 +1,176 @@
 ---
 title: "Bollette divise quando un coinquilino trasloca a metà mese"
-excerpt: "Un coinquilino se ne va a metà mese? Ecco come dividere affitto e bollette in modo equo: calcolo a giorni, consumi variabili, conguagli e accordi scritti per evitare discussioni."
-keywords: "dividere bollette coinquilini, coinquilino trasloca a metà mese, calcolo pro rata affitto, spese condivise casa, conguaglio bollette, gestione spese coinquilini, budget casa condivisa"
+excerpt: "Un coinquilino se ne va a metà mese? Ecco come dividere affitto e bollette in Italia con calcolo a giorni, letture dei contatori, conguagli e accordi scritti, più due esempi con i conti già fatti."
+keywords: "dividere bollette coinquilini, come dividere le spese tra coinquilini, coinquilino trasloca a metà mese, calcolo pro rata affitto, conguaglio bollette, lettura contatore trasloco, autolettura Iren"
+seoTitle: "Dividere le bollette se un coinquilino trasloca (2027)"
+metaDescription: "Per dividere le bollette tra coinquilini dopo un trasloco a metà mese, ripartite le quote fisse a giorni e i consumi con la lettura del contatore."
+modified: "2027-01-01"
 ---
-La soluzione più semplice ed equa è dividere le spese **in proporzione ai giorni** in cui ciascuno ha vissuto in casa. Chi se ne va paga fino al giorno di uscita, chi arriva paga dal giorno di ingresso. Per le bollette a consumo, come luce o gas, si può usare la lettura del contatore del giorno del trasloco. Il resto dipende da cosa avete concordato e da cosa prevede il vostro contratto.
+Dividete le quote fisse delle bollette **in proporzione ai giorni** vissuti in casa e i consumi di luce, gas e acqua con la **lettura del contatore** del giorno del trasloco. Chi esce paga fino all'ultimo giorno, chi entra dal primo. Se non avete la lettura, usate i giorni anche per i consumi.
 
-Sembra complicato, ma bastano un calendario, una calcolatrice e un po' di pazienza. Un po' come organizzare la settimana con i bambini: il caos si sistema con un metodo chiaro.
+L'affitto segue una logica diversa. Tra voi potete calcolarlo a giorni, ma verso il proprietario contano il contratto e il preavviso. Le regole citate qui valgono per l'Italia.
 
-## Prima di tutto: separate le spese fisse da quelle variabili
+| Spesa | Metodo consigliato |
+|---|---|
+| Internet e quote fisse | Giorni-persona |
+| Luce, gas e acqua a consumo | Lettura del contatore o, in mancanza, giorni-persona |
+| Affitto | Quota della stanza × giorni ÷ giorni del mese |
+| Canone RAI | Accordo a parte, fuori dal calcolo dei consumi |
+| Detersivi e scorte | Saldo alla data di uscita |
 
-Non tutte le bollette funzionano allo stesso modo. Conviene dividerle in due gruppi.
+## Separate le quote fisse dai consumi
 
-**Spese fisse**: costano più o meno lo stesso a prescindere da quanto le usate. Per esempio l'affitto, internet e le quote fisse che compaiono in alcune bollette.
+Per luce e gas la divisione è già in bolletta. Lo [Scontrino dell'energia](https://www.arera.it/nuova-bolletta) distingue la **quota consumi**, che dipende dall'energia usata, dalla **quota fissa**, che si paga comunque. Per l'elettricità c'è anche la **quota potenza**, da trattare come una spesa fissa.
 
-**Spese variabili**: dipendono dal consumo. Per esempio elettricità, gas e acqua, se misurati con un contatore.
+Ripartite le imposte in proporzione alle voci a cui si riferiscono. Se è troppo laborioso, concordate un criterio unico.
 
-Per le spese fisse funziona bene il calcolo a giorni. Per quelle variabili potete scegliere tra il calcolo a giorni e la lettura del contatore.
+### Attenzione al canone RAI
+
+Nella bolletta della luce può esserci anche il canone TV, che non dipende dai consumi. Al 21 dicembre 2026 l'importo indicato per il 2027 era ancora di [90 € l'anno, in dieci rate da 9 € da gennaio a ottobre](https://www.blogsicilia.it/oltrelostretto/canone-rai-2027/1350652/). La riduzione a 70 € di cui si è parlato non era ancora legge.
+
+Il canone è dovuto [una sola volta per famiglia anagrafica](https://www.agenziaentrate.gov.it/portale/schede/agevolazioni/canone-tv/faq-canone-tv). Toglietelo dal totale prima di fare i conti e decidete insieme se e come dividerlo.
 
 ## Come fare il calcolo a giorni
 
-Il metodo è sempre lo stesso:
+1. Contate i giorni vissuti in casa da ciascuno nel periodo fatturato.
+2. Sommateli: ottenete i **giorni-persona**.
+3. Dividete l'importo per il totale dei giorni-persona.
+4. Moltiplicate il risultato per i giorni di ciascuno.
 
-1. Dividete l'importo della bolletta per il numero di giorni del periodo fatturato. Ottenete il **costo giornaliero**.
-2. Contate quanti giorni ogni persona ha vissuto in casa in quel periodo.
-3. Sommate i "giorni-persona" di tutti i coinquilini.
-4. Dividete la bolletta in proporzione ai giorni-persona di ciascuno.
+Usate il periodo di fornitura indicato in bolletta, non la data di emissione. Decidete anche a chi spetta il giorno del trasloco, così non lo contate due volte.
 
-### Esempio ipotetico
+### Esempio ipotetico: internet
 
-Immaginate un appartamento con tre coinquilini e una bolletta internet di 30 € per un mese di 30 giorni. Luca se ne va il giorno 15, mentre Sara e Giulia restano tutto il mese.
+Una bolletta di 30 € copre 30 giorni. Luca esce il giorno 15, mentre Sara e Giulia restano tutto il mese.
 
-- Giorni-persona di Luca: 15
-- Giorni-persona di Sara: 30
-- Giorni-persona di Giulia: 30
-- Totale: 75 giorni-persona
+I giorni-persona sono 15 + 30 + 30 = 75, quindi il costo unitario è 30 € ÷ 75 = 0,40 €.
 
-Il costo per giorno-persona è 30 € ÷ 75 = 0,40 €.
+- Luca: 15 × 0,40 € = **6 €**
+- Sara: 30 × 0,40 € = **12 €**
+- Giulia: 30 × 0,40 € = **12 €**
 
-- Luca paga 15 × 0,40 € = **6 €**
-- Sara paga 30 × 0,40 € = **12 €**
-- Giulia paga 30 × 0,40 € = **12 €**
+Se il giorno 16 arriva una nuova persona, aggiungete i suoi 15 giorni. Il totale sale a 90 e il costo unitario scende a circa 0,33 €.
 
-Se al posto di Luca arriva qualcuno il giorno 16, si aggiungono i suoi giorni al totale e si rifà lo stesso calcolo.
+## Come dividere i consumi con il contatore
 
-## Bollette a consumo: la lettura del contatore
+Il calcolo a giorni è comodo, ma non distingue una settimana di riscaldamento acceso da una in cui la casa era quasi vuota. Per essere più precisi:
 
-Per luce, gas e acqua il calcolo a giorni è comodo, ma non sempre rispecchia i consumi reali. D'inverno, per esempio, il riscaldamento può pesare molto di più in certe settimane.
+- **fotografate ogni contatore** il giorno del trasloco e annotate data e valore;
+- dividete i consumi **precedenti** tra chi viveva in casa fino a quel giorno;
+- dividete i consumi **successivi** tra chi è rimasto o è arrivato;
+- ripartite le quote fisse a giorni.
 
-Se volete più precisione:
+Per la luce annotate anche le fasce F1, F2 e F3, se il prezzo cambia in base all'orario.
 
-- **Fotografate il contatore** il giorno del trasloco, con data visibile.
-- Dividete i consumi **prima** di quella lettura tra chi c'era prima.
-- Dividete i consumi **dopo** tra chi è rimasto o è arrivato.
+### Esempio ipotetico: luce
 
-Le quote fisse della bolletta, invece, si possono comunque dividere a giorni.
+La bolletta è di 60 €: 12 € di quote fisse e 48 € per 160 kWh, cioè 0,30 € per kWh. Per semplicità, le imposte sono già incluse. Alla lettura del giorno 15 risultano consumati 100 kWh. Gli altri 60 kWh sono successivi.
+
+| | Quote fisse | Primi 100 kWh | Ultimi 60 kWh | Totale |
+|---|---|---|---|---|
+| Luca | 2,40 € | 10 € | 0 € | **12,40 €** |
+| Sara | 4,80 € | 10 € | 9 € | **23,80 €** |
+| Giulia | 4,80 € | 10 € | 9 € | **23,80 €** |
+
+### Se avete dimenticato la lettura
+
+L'intestatario di luce o gas può consultare il [Portale Consumi](https://arera.it/consumatori/il-portale-consumi) con SPID. Il portale mostra letture e consumi fino a 36 mesi indietro. Per l'elettricità il dettaglio può arrivare ai 15 minuti, secondo i dati disponibili.
+
+Se non trovate un dato utile, tornate al calcolo a giorni. Per i mesi successivi può servirvi la guida su [come evitare bollette stimate controllando i contatori](https://monee-app.com/it/blog/come-evitare-bollette-stimate-controllando-i-contatori/).
+
+## Ho Iren: come comunico la lettura?
+
+Per luce e gas, Iren accetta l'[autolettura](https://www.irenlucegas.it/consigli-utili/bolletta/autolettura) dall'area personale IrenYou, dall'app o al numero verde 800 608060. Tenete a portata di mano il codice contratto, che trovate in bolletta.
+
+- **Gas:** inviate la lettura nella finestra indicata in bolletta. Fuori da quei giorni vale solo come lettura di controllo.
+- **Luce:** con un contatore elettronico o telegestito di solito non serve inviarla, perché i dati sono raccolti a distanza.
+- **Acqua:** dove Iren gestisce il servizio, potete usare anche [lo sportello o un SMS](https://www.gruppoiren.it/it/i-nostri-servizi/servizio-idrico-integrato/per-i-clienti/autolettura.html).
+
+Se il trasloco cade fuori dalla finestra, fotografate comunque il contatore: la foto vi serve per i conti interni. Con altri fornitori, controllate canali e date in bolletta.
 
 ## E se la bolletta arriva dopo il trasloco?
 
-Succede spesso: la bolletta che copre il periodo del trasloco arriva settimane dopo, quando il coinquilino è già altrove. Ecco alcune strade possibili:
+Scegliete una di queste soluzioni prima della partenza:
 
-- **Accordatevi prima della partenza** su come verrà calcolata la sua quota e su come la pagherà.
-- **Stimate un acconto** basato sulle bollette precedenti e fate un conguaglio quando arriva quella vera.
-- **Scambiatevi i contatti** e un metodo di pagamento che funzioni anche a distanza.
+- **Acconto con conguaglio:** stimate la quota dalle bollette precedenti e correggetela quando arriva quella reale.
+- **Pagamento all'arrivo:** chi è uscito riceve copia della bolletta e del calcolo, poi paga entro una data concordata.
+- **Saldo definitivo:** accettate una stima e rinunciate a correzioni successive.
 
-Un acconto con conguaglio evita di dover rincorrere qualcuno mesi dopo.
+Per stimare l'acconto potete usare un [intervallo minimo-massimo per le bollette variabili](https://monee-app.com/it/blog/come-fare-budget-per-bollette-variabili-con-un-intervallo-minmax/).
 
-## Affitto e deposito cauzionale
+Controllate anche se la bolletta contiene ricalcoli di periodi passati: vanno divisi tra chi abitava in casa **allora**. In Italia, per luce, gas e acqua si può eccepire la prescrizione degli importi relativi a [consumi più vecchi di due anni](https://www.arera.it/comunicati-stampa/dettaglio/it/com-stampa/20/200527).
 
-L'affitto si divide di solito con lo stesso calcolo a giorni. Tuttavia, cosa succede quando un coinquilino se ne va dipende dal vostro contratto e dagli accordi con il proprietario. Chi è intestatario, chi risponde dei pagamenti, come viene gestita la cauzione: sono aspetti che vanno verificati direttamente sul contratto o chiesti al proprietario.
+## Se chi parte è l'intestatario
 
-Tra coinquilini, però, potete mettere in chiaro alcune cose:
+Dividere il conto non cambia il contratto di fornitura. Se l'utenza è intestata a chi se ne va, concordate una **voltura**, cioè il passaggio del contratto attivo a un'altra persona.
 
-- chi versa la quota di chi è uscito, se nessuno lo sostituisce subito;
-- come e quando il coinquilino uscente recupera la sua parte di cauzione;
-- chi si occupa di trovare un sostituto, se serve.
+Chiedete prima i costi, perché [dipendono anche dal contratto](https://www.arera.it/atlante-per-il-consumatore/gas/il-contratto/voltura-e-subentro/quanto-costa-effettuare-una-voltura-o-un-subentro). Annotate la lettura usata per il passaggio e aggiornate l'eventuale addebito automatico. Non fate disattivare la fornitura se in casa resta qualcuno.
 
-## Le spese comuni della casa
+## Affitto: il calcolo interno non basta
 
-Non dimenticate le piccole spese condivise: detersivi, carta igienica, prodotti per la pulizia, magari una scorta comune in dispensa.
+Se ognuno paga una quota per la propria stanza, la formula è:
 
-Due approcci semplici:
+**quota mensile × giorni di permanenza ÷ giorni del mese**
 
-- **Si azzera tutto**: ognuno salda la sua parte fino al giorno del trasloco, e ciò che resta in casa rimane a chi ci vive.
-- **Si compensa**: se il coinquilino uscente ha appena comprato una scorta grossa, gli altri gli rimborsano la parte che non userà.
+In un esempio ipotetico, con una quota di 400 € e 15 giorni su 30, la parte di chi esce è di 200 €. Restano da coprire altri 200 €: dovete stabilire se li paga chi parte, chi subentra o chi resta.
 
-L'importante è deciderlo insieme, non dare per scontato.
+Il trasloco non fa terminare da solo l'obbligo di pagare. Verificate questi punti:
+
+- **Preavviso:** nei contratti abitativi, la legge consente il recesso per gravi motivi con [sei mesi di preavviso](https://www.brocardi.it/legge-locazioni-abitative/capo-i/art3.html). Controllate se il vostro contratto prevede altre condizioni.
+- **Studenti universitari:** il contratto tipo consente il recesso per gravi motivi [anche a un solo firmatario, con almeno tre mesi di preavviso](https://www.canoniconcordati.it/allegato-c-locazione-transitoria-studenti-universitari-dm-16-gennaio-2017.html).
+- **Contratto unico con obbligo solidale:** secondo la Cassazione, se un conduttore recede, [chi resta deve comunque l'intero canone](https://miolegale.it/massime/recesso-di-un-solo-conduttore/). Gli accordi interni sulle quote non vincolano il proprietario.
+- **Contratti separati per stanza:** in genere [ogni rapporto è autonomo](https://fiscomania.com/contratto-locazione-studenti-universitari/) e l'uscita di uno non incide sugli altri.
+
+Chi paga anche la parte altrui di un debito solidale può [chiedere a ciascuno la rispettiva quota](https://www.brocardi.it/codice-civile/libro-quarto/titolo-i/capo-vii/sezione-iii/art1299.html). Se il problema è un ritardo, leggete [cosa fare se un coinquilino paga tardi l'affitto](https://monee-app.com/it/blog/cosa-fare-se-un-coinquilino-paga-tardi-laffitto/).
+
+### Nuovo coinquilino e cauzione
+
+Se qualcuno subentra nel contratto, coinvolgete il proprietario e mettete l'accordo per iscritto. Per la cessione senza corrispettivo è prevista un'[imposta di registro fissa di 67 €, da versare entro 30 giorni](https://www.agenziaentrate.gov.it/portale/aree-tematiche/casa/affitto/risoluzione-cessione-e-proroga-dei-contratti). Decidete chi la paga.
+
+La cauzione serve a garantire il proprietario, che in genere la [restituisce dopo il rilascio dell'immobile](https://www.brocardi.it/legge-equo-canone/titolo-i/capo-i/art11.html). Se la casa resta occupata, concordate con lui se rimborsare subito chi esce o se sarà il nuovo coinquilino a versargli la sua parte. Annotate importi ed eventuali danni già presenti.
+
+## Come dividere le altre spese tra coinquilini
+
+Anche nei mesi senza traslochi conviene fissare un criterio per ogni voce:
+
+- **parti uguali** per internet, pulizie e prodotti comuni;
+- **quote diverse** per l'affitto, se le stanze hanno dimensioni o comfort differenti;
+- **persone e giorni** per i consumi, se le presenze cambiano molto;
+- **spese personali escluse** dal conto comune.
+
+Se in casa si ferma spesso un'altra persona, valutate anche [quando il partner di un coinquilino dovrebbe contribuire](https://monee-app.com/it/blog/il-partner-del-coinquilino-deve-contribuire-alle-spese/).
+
+Per detersivi e scorte, chiudete i conti alla data di uscita. Se chi parte ha appena fatto un acquisto importante, rimborsategli la parte che non userà.
 
 ## Mettete tutto per iscritto
 
-Anche tra amici, un accordo scritto evita malintesi. Non serve niente di formale: basta un messaggio condiviso o un documento con:
+Basta un messaggio condiviso con:
 
-- data di uscita e di eventuale ingresso;
-- letture dei contatori con foto;
-- elenco delle bollette ancora da ricevere;
+- data di uscita e di ingresso;
+- letture e foto dei contatori;
 - metodo di calcolo scelto;
-- quote già pagate e quote da pagare;
-- modalità e tempi dei conguagli.
+- bollette ancora da ricevere e periodi coperti;
+- acconti versati e quote da saldare;
+- scadenza dei conguagli;
+- accordi su affitto, cauzione e voltura.
 
-Un foglio di calcolo condiviso è utile per vedere tutto a colpo d'occhio e rifare i conti se arriva una bolletta inattesa.
+Per i conti va bene un foglio di calcolo. Per tenere traccia delle spese potete usare anche [Monee](https://monee-app.com): gestite insieme le finanze della casa e segnate ogni movimento come saldato o da saldare. È gratuita e funziona su iPhone e Android, anche con account condivisi tra i due sistemi.
 
-## Errori da evitare
+## Riferimenti
 
-- **Dividere tutto a metà senza pensarci**: chi è rimasto metà mese non dovrebbe pagare un mese intero, e viceversa.
-- **Dimenticare le bollette in ritardo**: segnatevi quali periodi restano scoperti.
-- **Non fotografare i contatori**: senza una lettura, il calcolo sui consumi diventa una stima.
-- **Lasciare tutto a voce**: dopo qualche settimana i ricordi non coincidono mai.
-- **Rimandare il discorso**: parlarne prima del trasloco è molto più facile che dopo.
-
-## In sintesi
-
-Per dividere le bollette quando un coinquilino trasloca a metà mese:
-
-- usate il **calcolo a giorni** per affitto e spese fisse;
-- usate la **lettura del contatore** per i consumi, se volete più precisione;
-- prevedete un **acconto con conguaglio** per le bollette che arriveranno dopo;
-- controllate il **contratto** per affitto e cauzione;
-- mettete **tutto per iscritto**.
-
-Con un metodo chiaro e condiviso, il cambio di coinquilino diventa solo un passaggio organizzativo, non un motivo di tensione in casa.
+- [ARERA: la nuova bolletta](https://www.arera.it/nuova-bolletta)
+- [ARERA: il Portale Consumi](https://arera.it/consumatori/il-portale-consumi)
+- [ARERA: prescrizione di due anni](https://www.arera.it/comunicati-stampa/dettaglio/it/com-stampa/20/200527)
+- [ARERA: costi di voltura e subentro](https://www.arera.it/atlante-per-il-consumatore/gas/il-contratto/voltura-e-subentro/quanto-costa-effettuare-una-voltura-o-un-subentro)
+- [BlogSicilia: canone RAI 2027](https://www.blogsicilia.it/oltrelostretto/canone-rai-2027/1350652/)
+- [Agenzia delle Entrate: domande frequenti sul canone TV](https://www.agenziaentrate.gov.it/portale/schede/agevolazioni/canone-tv/faq-canone-tv)
+- [Agenzia delle Entrate: risoluzione, cessione e proroga dei contratti](https://www.agenziaentrate.gov.it/portale/aree-tematiche/casa/affitto/risoluzione-cessione-e-proroga-dei-contratti)
+- [Iren: autolettura di luce e gas](https://www.irenlucegas.it/consigli-utili/bolletta/autolettura)
+- [Iren: autolettura dell'acqua](https://www.gruppoiren.it/it/i-nostri-servizi/servizio-idrico-integrato/per-i-clienti/autolettura.html)
+- [Brocardi: legge 431/1998, articolo 3](https://www.brocardi.it/legge-locazioni-abitative/capo-i/art3.html)
+- [Brocardi: legge 392/1978, articolo 11](https://www.brocardi.it/legge-equo-canone/titolo-i/capo-i/art11.html)
+- [Brocardi: Codice civile, articolo 1299](https://www.brocardi.it/codice-civile/libro-quarto/titolo-i/capo-vii/sezione-iii/art1299.html)
+- [MioLegale: Cassazione, 27 luglio 2024, n. 21051](https://miolegale.it/massime/recesso-di-un-solo-conduttore/)
+- [Canoni Concordati: contratto tipo per studenti universitari, D.M. 16 gennaio 2017](https://www.canoniconcordati.it/allegato-c-locazione-transitoria-studenti-universitari-dm-16-gennaio-2017.html)
+- [Fiscomania: contratto di locazione per studenti universitari](https://fiscomania.com/contratto-locazione-studenti-universitari/)
+- [Monee](https://monee-app.com)
