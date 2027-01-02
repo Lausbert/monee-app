@@ -1,44 +1,79 @@
 ---
 title: "Haushaltsbudget erstellen, an das sich alle halten"
-excerpt: "Ein Haushaltsbudget funktioniert, wenn alle mitplanen. So erstellt ihr Schritt für Schritt einen Plan mit klaren Regeln, freiem Taschengeld für jeden und einer kurzen festen Routine, die zu eurem Alltag passt."
-keywords: "Haushaltsbudget erstellen, Haushaltsplan Familie, Haushaltsbuch führen, Budget für Paare, gemeinsame Finanzen, Familienbudget, Haushaltskasse"
-seoTitle: "Haushaltsbudget erstellen: So halten sich alle daran"
-metaDescription: "Haushaltsbudget erstellen, das alle mittragen: gemeinsam planen, wenige Kategorien, freies Geld für jeden und ein kurzer Check jede Woche und jeden Monat."
+excerpt: "Ein Haushaltsbudget funktioniert, wenn alle mitplanen. So legt ihr in sieben Schritten euer Monatsbudget fest, verteilt unregelmäßige Ausgaben auf zwölf Monate und bleibt mit einer kurzen Routine dran."
+keywords: "Haushaltsbudget erstellen, Monatsbudget festlegen, unregelmäßige Ausgaben planen, Haushaltsausgaben erfassen, Familienbudget, Haushaltskasse, Haushaltsbuch"
+seoTitle: "Haushaltsbudget erstellen in 7 Schritten mit Beispiel"
+metaDescription: "Für euer Haushaltsbudget zieht ihr Fixkosten und Rücklagen von den sicheren Einnahmen ab und teilt den Rest in Wochenbudgets auf."
+modified: "2027-01-02"
 ---
-Ein Haushaltsbudget, an das sich alle halten, entsteht nicht am Schreibtisch einer einzelnen Person. Es funktioniert, wenn alle Betroffenen mitplanen, wenn der Plan einfach bleibt, wenn jede Person etwas Geld hat, über das sie niemandem Rechenschaft schuldet, und wenn ihr regelmäßig kurz draufschaut. Der Plan muss nicht perfekt sein. Er muss zu eurem Alltag passen.
+Ein Haushaltsbudget erstellt ihr so: Zieht von euren sicheren Monatseinnahmen die Fixkosten und die Rücklagen für unregelmäßige Ausgaben ab. Plant dann freies Geld für jede Person und einen Sparbetrag ein. Was übrig bleibt, ist euer Budget für Lebensmittel, Mobilität und Freizeit, am besten in Wochenbeträge aufgeteilt.
 
-Hier erfährst du Schritt für Schritt, wie ihr dahin kommt.
+Damit sich alle daran halten, braucht es außerdem gemeinsame Regeln, wenige Kategorien und einen kurzen festen Termin. Der Plan muss nicht perfekt sein. Er muss zu eurem Alltag passen.
+
+## Beispiel: So sieht ein Monatsbudget aus
+
+Die Zahlen sind hypothetisch und keine Richtwerte. Sie zeigen nur den Rechenweg für einen Haushalt mit zwei Erwachsenen:
+
+| Posten | Betrag pro Monat |
+|---|---:|
+| Sichere Einnahmen | 3.600 € |
+| − Fixkosten | 2.250 € |
+| − Rücklage für unregelmäßige Ausgaben | 150 € |
+| − Freies Geld (2 × 75 €) | 150 € |
+| − Sparen und Puffer | 250 € |
+| **= Budget für variable Ausgaben** | **800 €** |
 
 ## Warum Haushaltsbudgets oft scheitern
 
-Meist liegt es nicht an fehlender Disziplin. Viele Pläne scheitern an ihrem Aufbau:
+Es muss nicht an fehlender Disziplin liegen. Oft passt der Aufbau nicht:
 
-- **Eine Person plant, die anderen sollen sich daran halten.** Dann fühlt sich das Budget wie eine Vorschrift an und nicht wie eine Abmachung.
-- **Zu viele Kategorien.** Wer 25 Töpfe pflegen muss, gibt nach drei Wochen auf.
-- **Unregelmäßige Kosten fehlen.** Die Kfz-Versicherung oder die Klassenfahrt kommen dann „überraschend“ und werfen den ganzen Plan um.
-- **Es gibt keinen Spielraum.** Wenn jeder Kaffee unterwegs gerechtfertigt werden muss, wird bald heimlich ausgegeben.
-
-Die folgenden Schritte setzen genau dort an.
+- **Eine Person plant, die anderen sollen sich daran halten.** Dann wirkt das Budget wie eine Vorschrift und nicht wie eine Abmachung.
+- **Es gibt zu viele Kategorien.** Wer jeden Einkauf auf 25 Töpfe verteilen muss, verliert schnell die Lust.
+- **Unregelmäßige Kosten fehlen.** Die Kfz-Versicherung oder die Klassenfahrt kommt dann „überraschend“.
+- **Es fehlt Spielraum.** Wenn jeder Kaffee gerechtfertigt werden muss, wird eher heimlich ausgegeben.
 
 ## Schritt 1: Gemeinsam Kassensturz machen
 
-Setzt euch zusammen, mit allen Erwachsenen im Haushalt und, je nach Alter, auch mit den Kindern. Die Verbraucherzentrale in Deutschland empfiehlt, vorher Kontoauszüge, Gehaltsabrechnungen, Versicherungsunterlagen und Verträge zu sammeln ([Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/haushaltsbuch-fuehren-ueberblick-ueber-ihre-finanzen-52179)).
+Setzt euch mit allen Erwachsenen zusammen und, je nach Alter, auch mit den Kindern. Die Verbraucherzentrale in Deutschland empfiehlt, vorab Kontoauszüge, Verdienstbescheinigungen, Versicherungsunterlagen und Verträge bereitzulegen ([Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/haushaltsbuch-fuehren-ueberblick-ueber-ihre-finanzen-52179)).
 
-Ein wichtiger Punkt: Plant nur mit **sicheren Einnahmen**, also etwa Lohn oder Kindergeld. Geldgeschenke zum Geburtstag oder ein Weihnachtsgeld, das nicht garantiert ist, gehören laut Verbraucherzentrale nicht in die feste Rechnung ([Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/haushaltsbuch-fuehren-ueberblick-ueber-ihre-finanzen-52179)). Kommt trotzdem etwas dazu, ist das ein Bonus.
+Plant nur mit **sicheren Einnahmen**, etwa Lohn oder Kindergeld. Geldgeschenke und Weihnachtsgeld lasst ihr nach derselben Empfehlung außen vor. Kommt etwas dazu, ist das ein Bonus.
 
-Wenn das Geld trotzdem nicht reicht, ist das kein Versagen. Ihr wisst dann, wo ihr ansetzen müsst.
+Schwankt euer Einkommen, könnt ihr vorsichtig mit dem Betrag eines schwächeren Monats rechnen. Was in besseren Monaten darüber liegt, stärkt den Puffer.
 
-## Schritt 2: Fixkosten und unregelmäßige Ausgaben erfassen
+## Schritt 2: Fixkosten auflisten
 
-Listet zuerst alles auf, was regelmäßig abgeht: Miete, Energie, Handy, Versicherungen, Mitgliedsbeiträge, Kita-Gebühren. Für Haushalte in Deutschland lohnt sich das besonders beim Wohnen. Laut der Einkommens- und Verbrauchsstichprobe 2023 des Statistischen Bundesamts entfielen im Schnitt 38 Prozent der Konsumausgaben aufs Wohnen und 14 Prozent auf Lebensmittel ([Retail-News zur Destatis-EVS](https://retail-news.de/haushalte-ausgaben-freizeit-sport-kultur-2024/); [VDIV zu Destatis](https://vdiv.de/news-details/destatis-bei-niedrigen-einkommen-fliessen-64-prozent-der-ausgaben-in-wohnen-und-lebensmittel)).
+Notiert alles, was regelmäßig abgeht: Miete oder Kreditrate, Energie, Internet, Handy, Versicherungen, Mitgliedsbeiträge, Abos und Kita-Gebühren.
 
-Danach kommen die Kosten, die nur ein- oder zweimal im Jahr anfallen. Die Verbraucherzentrale rät, solche Beträge auf den Monat umzurechnen und jeden Monat zurückzulegen ([Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/haushaltsbuch-fuehren-ueberblick-ueber-ihre-finanzen-52179)). Ein Beispiel: 600 Euro Jahresbeitrag ergeben 50 Euro im Monat.
+Zur Einordnung: Haushalte in Deutschland gaben 2025 im Schnitt 3.318 Euro pro Monat für den Konsum aus. Davon entfielen 36,2 Prozent auf Wohnen, Energie und Instandhaltung sowie 14,1 Prozent auf Nahrungsmittel, Getränke und Tabakwaren ([Statistisches Bundesamt](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Konsumausgaben-Lebenshaltungskosten/Tabellen/privater-konsum-d-lwr.html)). Das sind Durchschnittswerte über alle Haushalte, keine Zielvorgaben für euren.
 
-Für größere planbare Posten helfen eigene Rücklagen, zum Beispiel ein [Sinking Fund für Zahnbehandlungen](https://monee-app.com/de/blog/budget-fur-zahnbehandlungen-ein-behandlungsplan-sinking-fund/) oder ein eigener Topf für das [Budget zum Schulstart](https://monee-app.com/de/blog/budget-zum-schulstart-materialien-gebuhren-lunchplan/).
+## Schritt 3: Unregelmäßige Ausgaben ins Monatsbudget einplanen
 
-## Schritt 3: Wenige Kategorien, klare Grenzen
+Kosten, die nur ein- oder zweimal im Jahr anfallen, rechnet ihr auf den Monat um und legt den Betrag regelmäßig zurück. Das rät auch die [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/haushaltsbuch-fuehren-ueberblick-ueber-ihre-finanzen-52179).
 
-Für die schwankenden Ausgaben reichen fünf bis acht Kategorien völlig aus. Zum Beispiel:
+**So geht ihr vor:**
+
+1. Geht die Kontoauszüge der letzten zwölf Monate durch und markiert alles, was nicht monatlich kommt.
+2. Ergänzt, was im nächsten Jahr neu ansteht, und schätzt Posten ohne festen Preis.
+3. Teilt die Summe durch zwölf.
+4. Führt das Ergebnis wie eine Fixkosten-Position und haltet das Geld getrennt vom Alltagsbudget.
+
+Ein hypothetisches Beispiel, passend zur Rechnung oben:
+
+| Ausgabe | Pro Jahr | Pro Monat |
+|---|---:|---:|
+| Kfz-Versicherung | 600 € | 50 € |
+| Reparaturen und Ersatzgeräte | 540 € | 45 € |
+| Geschenke und Feste | 360 € | 30 € |
+| Klassenfahrt | 300 € | 25 € |
+| **Summe** | **1.800 €** | **150 €** |
+
+**Wird eine Rechnung früher fällig?** Dann teilt ihr sie durch die verbleibenden Monate. Sind die 600 Euro schon in vier Monaten zu zahlen, braucht ihr bis dahin 150 Euro im Monat. Danach reichen 50 Euro für die nächste Jahresrechnung.
+
+Für größere planbare Posten hilft ein eigener Topf, zum Beispiel ein [Sinking Fund für Zahnbehandlungen](https://monee-app.com/de/blog/budget-fur-zahnbehandlungen-ein-behandlungsplan-sinking-fund/) oder ein [Budget zum Schulstart](https://monee-app.com/de/blog/budget-zum-schulstart-materialien-gebuhren-lunchplan/).
+
+## Schritt 4: Variable Ausgaben in wenige Kategorien teilen
+
+Für den Anfang genügen etwa fünf bis acht Kategorien:
 
 | Kategorie | Was dazugehört |
 |---|---|
@@ -46,53 +81,75 @@ Für die schwankenden Ausgaben reichen fünf bis acht Kategorien völlig aus. Zu
 | Mobilität | Tanken, Tickets, Fahrrad |
 | Kinder | Kleidung, Ausflüge, Hobbys |
 | Freizeit & Essen gehen | Restaurant, Kino, Lieferdienst |
-| Haushalt | Reparaturen, Kleingeräte |
-| Persönliches Geld | Frei verfügbar pro Person |
+| Haushalt | Putzmittel, kleine Anschaffungen |
 
-Je kleiner die Zahl der Kategorien, desto leichter könnt ihr den Plan durchhalten. Wenn ein bestimmter Bereich immer wieder aus dem Ruder läuft, könnt ihr ihn gezielt herauslösen, etwa mit einem eigenen [Snackbudget für den Haushalt](https://monee-app.com/de/blog/wie-du-ein-snackbudget-fur-den-haushalt-erstellst/).
+**Wie hoch sollen die Beträge sein?** Nehmt als Startwert, was ihr in den letzten zwei bis drei Monaten tatsächlich ausgegeben habt. Liegt die Summe über dem verfügbaren Budget, kürzt gezielt in ein oder zwei Kategorien.
 
-## Schritt 4: Freies Geld für jede Person einplanen
+Läuft ein Bereich immer wieder aus dem Ruder, könnt ihr ihn herauslösen, etwa mit einem [Snackbudget für den Haushalt](https://monee-app.com/de/blog/wie-du-ein-snackbudget-fur-den-haushalt-erstellst/). Wer lieber mit festen Töpfen arbeitet, kann ein [bargeldloses Umschlagsystem](https://monee-app.com/de/blog/so-erstellen-sie-ein-bargeldloses-umschlagsystem-das-wirklich-funktioniert/) nutzen.
 
-Das ist vermutlich der wichtigste Punkt, damit sich alle an das Budget halten. Jede erwachsene Person bekommt einen festen Betrag, über den sie frei verfügen kann, ohne Nachfragen und ohne Rechtfertigung. Bei Kindern übernimmt das Taschengeld diese Rolle.
+## Schritt 5: Freies Geld für jede Person einplanen
 
-Wie hoch der Betrag ist, entscheidet ihr gemeinsam. Er darf auch klein sein. Entscheidend ist, dass er sicher ist. So entsteht kein Druck, „heimlich“ Geld auszugeben, und Diskussionen über einzelne Käufe werden seltener.
+Jede erwachsene Person bekommt einen festen Betrag, über den sie ohne Nachfragen und ohne Rechtfertigung verfügt. Bei Kindern kann das Taschengeld diese Rolle übernehmen.
 
-## Schritt 5: Regeln für gemeinsame Kosten festlegen
+Die Höhe entscheidet ihr gemeinsam. Der Betrag darf klein sein, sollte aber verlässlich sein. So müsst ihr nicht über jeden einzelnen Kauf diskutieren.
 
-Gerade bei Paaren oder in WGs sorgen gemeinsame Ausgaben für Reibung. Legt deshalb ausdrücklich fest:
+## Schritt 6: Regeln für die Haushaltskasse festlegen
 
-- **Wer zahlt was?** Gängig sind drei Modelle: ein gemeinsames Konto für alle Haushaltskosten, eine Aufteilung nach dem Verhältnis der Einkommen oder halbe-halbe. Keins davon ist das „richtige“. Wichtig ist, dass alle das gewählte Modell fair finden.
-- **Ab welchem Betrag wird vorher gesprochen?** Eine Grenze, zum Beispiel 100 Euro, verhindert böse Überraschungen.
-- **Wie werden Vorräte geteilt?** Dafür eignet sich eine [Split-Obergrenze für gemeinsame Haushaltsvorräte](https://monee-app.com/de/blog/so-plant-ihr-euer-budget-fur-gemeinsame-haushaltsvorrate-mit-einer-split-obergrenze/).
-- **Was passiert bei größeren Anschaffungen?** Eine Waschmaschine oder ein Sofa lässt sich [fair über die Zeit aufteilen](https://monee-app.com/de/blog/wie-man-einmalige-haushaltsanschaffungen-fair-uber-die-zeit-aufteilt/).
+Die Haushaltskasse ist das Geld, aus dem ihr gemeinsame Ausgaben bezahlt, ob in bar oder über ein Konto. Klärt vor allem diese Fragen:
 
-Schreibt diese Regeln kurz auf. Eine halbe Seite genügt.
+- **Wer zahlt wie viel?** Ihr könnt alles aus einem gemeinsamen Topf zahlen, nach Einkommen aufteilen oder halbe-halbe machen. Entscheidend ist, dass alle das Modell fair finden.
+- **Ab welchem Betrag sprecht ihr vorher?** Legt eine Grenze fest, zum Beispiel 100 Euro.
+- **Was gilt für Vorräte?** In WGs und bei Paaren hilft eine [Split-Obergrenze für gemeinsame Haushaltsvorräte](https://monee-app.com/de/blog/so-plant-ihr-euer-budget-fur-gemeinsame-haushaltsvorrate-mit-einer-split-obergrenze/).
+- **Was passiert bei größeren Anschaffungen?** Staubsauger oder Sofa lassen sich [fair über die Zeit aufteilen](https://monee-app.com/de/blog/wie-man-einmalige-haushaltsanschaffungen-fair-uber-die-zeit-aufteilt/).
 
-## Schritt 6: Wochenbudget statt Monatsbudget
+**Beispiel für die Aufteilung nach Einkommen (hypothetisch):** Verdient eine Person 2.160 Euro und die andere 1.440 Euro, trägt die erste 60 und die zweite 40 Prozent. Bei 2.000 Euro gemeinsamen Kosten sind das 1.200 und 800 Euro.
 
-Ein Monat ist lang, und am 20. ist das Geld oft schon knapp. Die Verbraucherzentrale schlägt vor, das Monatsbudget für variable Kosten durch vier zu teilen. So seht ihr, wie viel pro Woche zur Verfügung steht ([Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/haushaltsbuch-fuehren-ueberblick-ueber-ihre-finanzen-52179)).
+Schreibt die Regeln auf. Eine halbe Seite genügt.
 
-**Ein hypothetisches Beispiel:** Ein Haushalt hat nach Fixkosten und Rücklagen 800 Euro für variable Ausgaben. Das sind 200 Euro pro Woche. Wer in Woche eins nur 170 Euro ausgibt, hat in Woche zwei etwas Luft. Wer 230 Euro ausgibt, weiß sofort, dass er in der nächsten Woche bremsen sollte, und nicht erst am Monatsende.
+## Schritt 7: Wochenbudget festlegen und dranbleiben
 
-## Schritt 7: Eine kurze, feste Routine
+Die Verbraucherzentrale schlägt vor, das Geld für veränderliche Ausgaben durch vier zu teilen ([Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/haushaltsbuch-fuehren-ueberblick-ueber-ihre-finanzen-52179)). Aus 800 Euro werden so 200 Euro pro Woche. Wer in der ersten Woche 230 Euro ausgibt, merkt sofort, dass in der nächsten 30 Euro weniger drin sind.
 
-Ein Budget lebt von der Regelmäßigkeit, nicht vom Aufwand. Bewährt hat sich ein Rhythmus mit zwei Terminen:
+Vier Wochen sind allerdings nur 28 Tage. Für die übrigen zwei bis drei Tage der meisten Monate könnt ihr genauer rechnen: 800 Euro ÷ 30 Tage × 7 Tage ergibt rund 187 Euro pro Woche.
 
-- **Wöchentlich (10 Minuten):** Belege und Ausgaben eintragen. Kartenzahlungen und kleine Barbeträge nicht vergessen, sonst geht die Rechnung nicht auf ([Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/haushaltsbuch-fuehren-ueberblick-ueber-ihre-finanzen-52179)).
-- **Monatlich (30 Minuten):** Gemeinsam Bilanz ziehen, was gut lief und was ihr anpassen wollt. Eine strukturierte Vorlage bietet die [Checkliste für den 30-minütigen Monatsabschluss](https://monee-app.com/de/blog/haushaltsabschluss-zum-monatsende-checkliste-fur-eine-30minutige-budgetuberprufung/).
+### Haushaltsausgaben erfassen: eine einfache Routine
 
-Macht das Monatsgespräch zu etwas Angenehmem, mit Tee und ohne Vorwürfe. Es geht um den Plan, nicht um Schuld.
+- **Direkt beim Bezahlen:** Tragt den Betrag sofort ein oder hebt den Beleg auf. Gibt es keinen Beleg, genügt eine kurze Notiz.
+- **Wöchentlich, etwa 10 Minuten:** Ergänzt fehlende Ausgaben und prüft das Wochenbudget. Auch Kartenzahlungen, die erst später abgebucht werden, gehören dazu ([Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/haushaltsbuch-fuehren-ueberblick-ueber-ihre-finanzen-52179)).
+- **Monatlich, etwa 30 Minuten:** Besprecht, was gut lief und welche Beträge ihr anpasst. Dabei hilft die [Checkliste für den Monatsabschluss](https://monee-app.com/de/blog/haushaltsabschluss-zum-monatsende-checkliste-fur-eine-30minutige-budgetuberprufung/).
 
-## Das passende Werkzeug wählen
+Erfasst jede Ausgabe nur einmal. Zahlt ihr eine Jahresrechnung aus der Rücklage, belastet sie nicht zusätzlich das Wochenbudget.
 
-Ob Papier, Tabelle oder App: Das beste Werkzeug ist das, das alle tatsächlich benutzen. Ein gedrucktes Haushaltsbuch hat den Vorteil, dass keine sensiblen Daten online liegen. Digitale Lösungen machen es leichter, wenn mehrere Personen eintragen.
+Führt das Monatsgespräch ohne Vorwürfe. Es geht um den Plan, nicht um Schuld.
 
-Eine Möglichkeit ist die Haushaltsbuch-App **Monee**. Sie ist kostenlos, ohne Abo, ohne In-App-Käufe, ohne Werbung und ohne Tracking. Mehrere Personen können gemeinsam Geld verwalten, was die App für Familien oder WGs eignet. Wiederkehrende Einnahmen und Ausgaben werden automatisch berücksichtigt. Es gibt keine Bankanbindung, alle Einträge macht ihr selbst ([Monee](https://monee-app.com/de/)). Ob das ein Vor- oder Nachteil ist, hängt von euch ab: Manuelles Eintragen kostet etwas Zeit, sorgt aber oft für ein bewussteres Gefühl beim Ausgeben.
+## Haushaltsbudget mit Monee führen
 
-## Wenn es mal nicht klappt
+Ob Papier, Tabelle oder App: Das beste Werkzeug ist das, das alle tatsächlich benutzen. Mit der Haushaltsbuch-App [Monee](https://monee-app.com/de/) setzt ihr die Schritte so um:
 
-Kein Budget hält den ersten Monat unverändert durch. Das ist normal. Passt die Beträge an die Realität an, statt euch an Zahlen zu klammern, die nicht funktionieren. Wer dauerhaft über die Kategorien hinausgeht, hat meist ein unrealistisches Budget und kein Disziplinproblem.
+- **Ausgaben erfassen:** Betrag eingeben, Kategorie wählen, bei Bedarf eine Notiz ergänzen. Ihr tragt Ausgaben selbst ein oder importiert sie per CSV-Datei. Eine Verbindung zum Bankkonto gibt es nicht.
+- **Budgets setzen:** Ein Budget kann für eine oder mehrere Kategorien und für verschiedene Zeiträume gelten. Überschüsse und Fehlbeträge lassen sich in den nächsten Zeitraum übertragen.
+- **Unregelmäßige Ausgaben vorbereiten:** Für Rücklagen legt ihr ein eigenes Konto in der App an und bucht den Monatsbetrag als wiederkehrende Umbuchung. Das echte Geld überweist ihr bei eurer Bank.
+- **Gemeinsam nutzen:** Ihr ladet andere in den Haushalt ein. Das funktioniert auch zwischen iPhone und Android.
 
-Bleibt am Monatsende etwas übrig, legt es für einen Notgroschen, größere Anschaffungen oder die Altersvorsorge zurück. Fehlt regelmäßig Geld, lohnt sich ein Blick auf Verträge, die ihr nicht mehr braucht. Kleine Hebel wie [Haushaltsprodukte sparsamer zu nutzen](https://monee-app.com/de/blog/haushaltsprodukte-sparsamer-nutzen-und-geld-sparen/) helfen ebenfalls. Reicht das alles nicht, empfiehlt die Verbraucherzentrale, frühzeitig eine kostenlose Schuldnerberatung in Anspruch zu nehmen ([Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/haushaltsbuch-fuehren-ueberblick-ueber-ihre-finanzen-52179)).
+Monee ist kostenlos, ohne Abo, Werbung, Tracking oder Registrierung. In den App-Stores gibt es optionale In-App-Käufe mit dem Namen „Support“. Die App läuft auf iPhone, iPad, Mac mit Apple-Chip, Apple Vision Pro und Android-Smartphones.
 
-Ein Haushaltsbudget, an das sich alle halten, ist am Ende vor allem eine gemeinsame Abmachung: einfach, fair und mit Spielraum für alle. Wenn ihr es so aufbaut, wird es mit jedem Monat leichter.
+Wenn ihr noch überlegt, welche Funktionen euer Haushalt braucht, hilft der Ratgeber zur [Haushaltsbudget-App für die Familie](https://monee-app.com/de/blog/haushaltsbudget-app-fur-die-familie-richtig-auswahlen/).
+
+## Wenn das Budget nicht aufgeht
+
+Im ersten Monat müssen die Beträge noch nicht stimmen. Passt sie an, statt an Zahlen festzuhalten, die nicht funktionieren.
+
+- **Eine Kategorie ist ständig überzogen:** Erhöht den Betrag und kürzt dafür an anderer Stelle, oder vereinbart eine konkrete Änderung.
+- **Am Monatsende bleibt etwas übrig:** Legt es für den Notgroschen, Anschaffungen oder die Vorsorge zurück.
+- **Es fehlt regelmäßig Geld:** Prüft zuerst Verträge und Abos. Auch [sparsamer genutzte Haushaltsprodukte](https://monee-app.com/de/blog/haushaltsprodukte-sparsamer-nutzen-und-geld-sparen/) können etwas entlasten.
+- **Euer Einkommen sinkt absehbar:** Erstellt rechtzeitig ein [Notfallbudget](https://monee-app.com/de/blog/notfallbudget-erstellen-bevor-das-geld-knapp-wird/).
+
+Übersteigen die festen Ausgaben dauerhaft die Einnahmen und hilft nichts mehr, nutzt in Deutschland früh eine kostenlose Schuldnerberatung. Angebote gibt es etwa bei Verbraucherzentralen, der freien Wohlfahrtspflege und Kommunen ([Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/haushaltsbuch-fuehren-ueberblick-ueber-ihre-finanzen-52179)).
+
+Am Ende ist ein Haushaltsbudget vor allem eine gemeinsame Abmachung: einfach, fair und mit Spielraum für alle.
+
+## Quellen
+
+- [Verbraucherzentrale: Haushaltsbuch führen – Überblick über Ihre Finanzen (Stand: 6. August 2026)](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/haushaltsbuch-fuehren-ueberblick-ueber-ihre-finanzen-52179)
+- [Statistisches Bundesamt: Konsumausgaben privater Haushalte in Deutschland, Laufende Wirtschaftsrechnungen 2025 (Stand: 10. Dezember 2026)](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Konsumausgaben-Lebenshaltungskosten/Tabellen/privater-konsum-d-lwr.html)
+- [Monee: Haushaltsbuch-App](https://monee-app.com/de/)
